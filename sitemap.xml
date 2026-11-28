@@ -1105,4 +1105,225 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/maps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/maps/"/>
   </url>
+  <url>
+    <loc>https://fogforge.app/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/de/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/fr/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/es/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/it/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/pt/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/pl/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/ru/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/tr/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/nl/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/zh/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/ja/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
+  <url>
+    <loc>https://fogforge.app/ko/pactbound/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fogforge.app/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fogforge.app/de/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fogforge.app/fr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fogforge.app/es/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://fogforge.app/it/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://fogforge.app/pt/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://fogforge.app/pl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://fogforge.app/ru/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://fogforge.app/tr/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://fogforge.app/nl/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fogforge.app/zh/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fogforge.app/ja/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fogforge.app/ko/pactbound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fogforge.app/pactbound/"/>
+  </url>
 </urlset>
