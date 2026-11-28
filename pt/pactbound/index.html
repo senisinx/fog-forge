@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound, um novo jogo single-player de fantasia sombria em desenvolvimento inicial: você e suas criaturas sobrevivem a noites amaldiçoadas enquanto um Hunter caça vocês.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/pt/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">O reino de Vael está mergulhado numa noite sem fim. Seu último rei fez um pacto com a escuridão para nunca morrer, e o pacto distorce toda criatura que toca.</p>
       <p class="lede">Você é um Pactbound, um dos poucos que ainda conseguem vincular essas criaturas. Com até três delas ao seu lado, você atravessa uma noite amaldiçoada após a outra, enquanto um Hunter te persegue no escuro.</p>
-      <p class="stamp">Graybox · sem data de lançamento</p>
+      <p class="stamp">Graybox · primeiro teste visual · sem data de lançamento</p>
       <span class="small meta">Single-player · terceira pessoa · fantasia sombria · PC, mouse e teclado ou controle</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>Início</td><td>Você e seu Familiar principal, com os itens que trouxe</td><td>Patrulha, escuta</td></tr>
             <tr><td>Selo 1</td><td>Uma criatura do tipo do selo é libertada e se junta a você</td><td>Fica mais rápido e ouve mais longe</td></tr>
             <tr><td>Selo 2</td><td>Uma segunda se junta: um grupo de três</td><td>Segunda fase, novos ataques</td></tr>
-            <tr><td>Selo 3</td><td>Pact Surge: todos os seus Familiars assumem uma forma mais forte para o final</td><td>Seu fragmento do pacto fica exposto</td></tr>
+            <tr><td>Selo 3</td><td>Você escolhe: Pact Surge dá a todos os seus Familiars uma forma mais forte, Fusion os derrama em você por pouco tempo</td><td>Seu fragmento do pacto fica exposto</td></tr>
             <tr><td>Final</td><td>Mate o Hunter, ou toque o sino da alvorada e aguente até ele parar de soar</td><td>Luta com força total, e pode morrer</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>Selos com tipo</dt><dd>Cada selo tem um tipo. Golpeie-o com um Familiar do tipo forte e ele quebra rápido. Golpes pesados são rápidos, mas barulhentos; leves, lentos, mas silenciosos.</dd></div>
         <div><dt>Como você quebra decide quem se junta</dt><dd>A criatura libertada é selvagem após golpes barulhentos, silenciosa após golpes leves e desafiadora se o Hunter estava por perto.</dd></div>
-        <div><dt>Ser visto significa luta de chefe</dt><dd>Quando o Hunter te encontra, você luta com rolamentos, ataques leves e pesados e as técnicas do seu Familiar. Fira-o o bastante e ele recua por um tempo.</dd></div>
+        <div><dt>Ser visto significa luta de chefe</dt><dd>Quando o Hunter te encontra, você luta com rolamentos, ataques leves e pesados e as técnicas do seu Familiar. O Bellwarden varre com o martelo, golpeia com o sino e açoita com uma corrente; na segunda fase ele se torna Ember. Fira-o o bastante e ele recua por um tempo.</dd></div>
         <div><dt>Deixe um para trás</dt><dd>Mande um Familiar segurar o Hunter enquanto você volta aos selos. Você ouve a luta ao longe. Se ele cair, você terá de recuperar a essência dele no santuário do Hunter.</dd></div>
         <div><dt>Um som próprio, não um batimento</dt><dd>Cada Hunter se anuncia com seu próprio motivo: sinos, fios rangendo, mastigação. Quanto mais perto ele chega, mais o pavor pesa sobre você.</dd></div>
         <div><dt>Relíquias nas ruínas</dt><dd>Runas, brasas e amuletos encantam seus Familiars e sua arma pelo resto da noite, sem pausar o jogo.</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Onde está</h2>
-        <p>Pactbound é feito em Unity 6, um marco de cada vez. Seis estão prontos: a noite pode ser jogada do início ao final, com formas provisórias no lugar da arte.</p>
+        <p>Pactbound é feito em Unity 6, um marco de cada vez. Oito estão prontos: a noite pode ser jogada do início ao final, e o primeiro Hunter luta como um chefe de verdade. Agora um primeiro teste visual mostra como o jogo poderia ficar.</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>Uma noite completa: selos com tipo, o final, motivo e pavor</td><td>pronto</td></tr>
             <tr class="done"><td>M4</td><td>O Familiar principal: segue, luta, segura o Hunter</td><td>pronto</td></tr>
             <tr class="done"><td>M5</td><td>Criaturas dos selos, a lanterna, técnicas, essência e santuário</td><td>pronto</td></tr>
-            <tr class="next"><td>M6</td><td>Relíquias, encantamentos e o resultado de uma noite</td><td>próximo</td></tr>
-            <tr><td>M7</td><td>O primeiro Hunter como chefe de verdade, com fases e troca de tipo</td><td>planejado</td></tr>
+            <tr class="done"><td>M6</td><td>Relíquias, encantamentos e o resultado de uma noite</td><td>pronto</td></tr>
+            <tr class="done"><td>M7</td><td>O primeiro Hunter como chefe de verdade, com fases e troca de tipo</td><td>pronto</td></tr>
+            <tr class="next"><td>M7.5</td><td>Teste visual: uma ruína com texturas reais, luar, névoa e primeiros modelos</td><td>em andamento</td></tr>
             <tr><td>M8</td><td>O Refúgio: melhorias, ascensão, bestiário</td><td>planejado</td></tr>
             <tr><td>M9</td><td>Uma primeira fatia jogável: um Hunter, um mapa, três linhagens de Familiars, com arte e som</td><td>planejado</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="O Bellwarden no graybox: blocos cinza, chão verde e plano, céu azul"></div><p>Antes: o Bellwarden no graybox</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="O Bellwarden à noite num caminho de pedras, brilhando como brasas, entre rochas e plantas secas"></div><p>Depois: calçamento, rochas, luar e um brilho de brasa</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Por cima do ombro de uma figura encapuzada diante do Bellwarden"></div><p>Um primeiro modelo do protagonista diante do Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Um monge encapuzado em vestes escuras com runas azuis brilhantes, uma lanterna no cinto"></div><p>Outra tentativa de protagonista: um monge andarilho com a lanterna</p></div>
+        </div>
+        <figcaption>O teste visual, em 28 de novembro de 2026. Os modelos são modelos de teste rápidos feitos com o Meshy, uma ferramenta de IA, e as texturas vêm do Poly Haven. Servem para avaliar o clima, não são arte final.</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="O santuário do Hunter"></div><p>O santuário do Hunter</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>Mais do primeiro mapa, em 28 de novembro de 2026.</figcaption>
       </figure>
-      <p class="small">Tudo nas imagens é graybox: blocos cinza e personagens provisórios, feitos para testar o jogo, não para ficar bonitos. A arte chega com a primeira fatia jogável.</p>
+      <p class="small">O mapa ainda é graybox: blocos cinza e personagens provisórios, feitos para testar o jogo, não para ficar bonitos. O teste visual decide como a arte será feita: com quais ferramentas, de quais fontes e como as criaturas serão construídas. A arte final chega com a primeira fatia jogável.</p>
     </section>
   </div>
 </main>

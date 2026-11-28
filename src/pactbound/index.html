@@ -9,10 +9,10 @@
 <meta property="og:description" content="Pactbound, a new singleplayer dark fantasy game in early development: you and your creature companions survive cursed nights while a Hunter stalks you.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -23,11 +23,11 @@
 <!-- fonts:head -->
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -64,7 +64,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">The kingdom of Vael lies in an endless night. Its last king made a pact with the darkness so that he would never die, and the pact twists every creature it touches.</p>
       <p class="lede">You are a Pactbound, one of the few who can still bind these creatures. With up to three of them at your side you cross one cursed night after another, while a Hunter stalks you through the dark.</p>
-      <p class="stamp">Graybox · no release date</p>
+      <p class="stamp">Graybox · first look test · no release date</p>
       <span class="small meta">Singleplayer · third person · dark fantasy · PC, mouse and keyboard or gamepad</span>
     </div>
     <figure>
@@ -103,7 +103,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>Start</td><td>You and your lead Familiar, with the items you brought</td><td>Patrols, listens</td></tr>
             <tr><td>Seal 1</td><td>A creature of the seal's type is set free and joins you</td><td>Grows faster and hears further</td></tr>
             <tr><td>Seal 2</td><td>A second one joins: a party of three</td><td>Second phase, new attacks</td></tr>
-            <tr><td>Seal 3</td><td>Pact Surge: all your Familiars take on a stronger form for the finale</td><td>Its fragment of the pact lies open</td></tr>
+            <tr><td>Seal 3</td><td>You choose: Pact Surge gives all your Familiars a stronger form, Fusion pours them into you for a short time</td><td>Its fragment of the pact lies open</td></tr>
             <tr><td>Finale</td><td>Kill the Hunter, or ring the dawn bell and hold out until it stops tolling</td><td>Fights at full strength, and can die</td></tr>
           </tbody>
         </table>
@@ -118,7 +118,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>Typed seals</dt><dd>Every seal has a type. Strike it with a Familiar of the strong type and it breaks fast. Heavy strikes are quick but loud, light strikes slow but quiet.</dd></div>
         <div><dt>How you break it decides who joins</dt><dd>The freed creature is savage after loud strikes, silent after quiet ones, and defiant if the Hunter was close by.</dd></div>
-        <div><dt>Spotted means a boss fight</dt><dd>When the Hunter finds you, you fight it with dodge rolls, light and heavy attacks and your Familiar's techniques. Hurt it enough and it retreats for a while.</dd></div>
+        <div><dt>Spotted means a boss fight</dt><dd>When the Hunter finds you, you fight it with dodge rolls, light and heavy attacks and your Familiar's techniques. The Bellwarden sweeps its hammer, slams its bell and lashes out with a chain; in its second phase it turns Ember. Hurt it enough and it retreats for a while.</dd></div>
         <div><dt>Leave one behind</dt><dd>Order a Familiar to hold the Hunter while you run back to the seals. You hear the fight in the distance. If it falls, you have to win its essence back from the Hunter's shrine.</dd></div>
         <div><dt>Its own sound, not a heartbeat</dt><dd>Each Hunter announces itself with its own motif: bells, creaking threads, chewing. The closer it gets, the more the dread weighs on you.</dd></div>
         <div><dt>Relics in the ruins</dt><dd>Runes, embers and charms enchant your Familiars and your weapon for the rest of the night, without pausing the game.</dd></div>
@@ -182,7 +182,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Where it stands</h2>
-        <p>Pactbound is built in Unity 6, one milestone at a time. Six are done: the night can be played from start to finale, with placeholder shapes instead of art.</p>
+        <p>Pactbound is built in Unity 6, one milestone at a time. Eight are done: the night can be played from start to finale, and the first Hunter fights as a real boss. Now a first look test shows how the game could look.</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -194,13 +194,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>A complete night: typed seals, the finale, motif and dread</td><td>done</td></tr>
             <tr class="done"><td>M4</td><td>The lead Familiar: follows, fights, holds the Hunter back</td><td>done</td></tr>
             <tr class="done"><td>M5</td><td>Creatures from the seals, the Lantern, techniques, essence and shrine</td><td>done</td></tr>
-            <tr class="next"><td>M6</td><td>Relics, enchanting and the results of a night</td><td>next</td></tr>
-            <tr><td>M7</td><td>The first Hunter as a real boss, with phases and a type change</td><td>planned</td></tr>
+            <tr class="done"><td>M6</td><td>Relics, enchanting and the results of a night</td><td>done</td></tr>
+            <tr class="done"><td>M7</td><td>The first Hunter as a real boss, with phases and a type change</td><td>done</td></tr>
+            <tr class="next"><td>M7.5</td><td>Look test: one ruin with real textures, moonlight, fog and first models</td><td>now</td></tr>
             <tr><td>M8</td><td>The Sanctuary: upgrades, ascension, bestiary</td><td>planned</td></tr>
             <tr><td>M9</td><td>A first playable slice: one Hunter, one map, three Familiar lines, with art and sound</td><td>planned</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="The Bellwarden in the graybox: grey blocks, flat green ground, a blue sky"></div><p>Before: the Bellwarden in the graybox</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="The Bellwarden on a cobbled path at night, glowing like embers, between rocks and dry plants"></div><p>After: cobblestones, rocks, moonlight and an ember glow</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Over the shoulder of a hooded figure facing the Bellwarden"></div><p>A first protagonist model facing the Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="A hooded monk in dark robes with glowing blue runes, a lantern on his belt"></div><p>Another try at the protagonist: a wandering monk with the Lantern</p></div>
+        </div>
+        <figcaption>The look test, as of 28 November 2026. The models are quick test models made with Meshy, an AI tool, and the textures come from Poly Haven. They are there to judge the mood, not final art.</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="The Hunter's shrine"></div><p>The Hunter's shrine</p></div>
@@ -209,7 +219,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>More of the first map, as of 28 November 2026.</figcaption>
       </figure>
-      <p class="small">Everything in the pictures is graybox: grey blocks and placeholder figures, made to test the game, not to look good. Art comes with the first playable slice.</p>
+      <p class="small">The map is still graybox: grey blocks and placeholder figures, made to test the game, not to look good. The look test decides how the art is made: which tools, which sources, and how the creatures are built. Finished art comes with the first playable slice.</p>
     </section>
   </div>
 </main>

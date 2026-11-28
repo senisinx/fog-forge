@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound は開発初期のシングルプレイ・ダークファンタジーの新作です。Hunter に追われながら、あなたとクリーチャーたちは呪われた夜を生き延びます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/ja/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">王国 Vael は終わらない夜に沈んでいます。最後の王は決して死なないために闇と契約を結び、その契約は触れたあらゆるクリーチャーを歪めてしまいました。</p>
       <p class="lede">あなたは Pactbound。今もこのクリーチャーたちと契りを結べる数少ない者のひとりです。最大三体を連れて呪われた夜をひとつずつ越えていく間、Hunter が闇の中であなたを追います。</p>
-      <p class="stamp">グレーボックス · 発売日未定</p>
+      <p class="stamp">グレーボックス · 最初のルックテスト · 発売日未定</p>
       <span class="small meta">シングルプレイ · 三人称 · ダークファンタジー · PC、マウスとキーボードまたはゲームパッド</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>開始</td><td>あなたと先頭の Familiar、持ち込んだアイテム</td><td>巡回し、耳を澄ます</td></tr>
             <tr><td>封印 1</td><td>封印と同じタイプのクリーチャーが解放され、仲間になる</td><td>速くなり、より遠くの音を聞く</td></tr>
             <tr><td>封印 2</td><td>二体目が加わり、三体のパーティに</td><td>第二フェーズ、新しい攻撃</td></tr>
-            <tr><td>封印 3</td><td>Pact Surge：すべての Familiar が終局のあいだ強い姿になる</td><td>その身の契約の欠片がむき出しになる</td></tr>
+            <tr><td>封印 3</td><td>選択：Pact Surge ですべての Familiar が強い姿になるか、Fusion で短いあいだ彼らをあなた自身に宿すか</td><td>その身の契約の欠片がむき出しになる</td></tr>
             <tr><td>終局</td><td>Hunter を倒すか、夜明けの鐘を鳴らして鳴り終わるまで耐え抜く</td><td>全力で戦い、倒すこともできる</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>タイプを持つ封印</dt><dd>封印にはそれぞれタイプがあります。有利なタイプの Familiar で叩けばすぐに壊れます。重い打撃は速いが音が大きく、軽い打撃は遅いが静かです。</dd></div>
         <div><dt>壊し方で仲間が変わる</dt><dd>解放されたクリーチャーは、大きな音で壊せば獰猛に、静かに壊せば寡黙に、Hunter が近くにいれば不屈になります。</dd></div>
-        <div><dt>見つかればボス戦</dt><dd>Hunter に見つかったら、回避ローリング、弱攻撃と強攻撃、Familiar の技で戦います。十分に傷を負わせれば、しばらく退きます。</dd></div>
+        <div><dt>見つかればボス戦</dt><dd>Hunter に見つかったら、回避ローリング、弱攻撃と強攻撃、Familiar の技で戦います。Bellwarden はハンマーを薙ぎ払い、鐘を叩きつけ、鎖で打ちつけてきます。第二フェーズでは Ember に変わります。十分に傷を負わせれば、しばらく退きます。</dd></div>
         <div><dt>一体を残していく</dt><dd>Familiar に Hunter を食い止めさせ、その間に封印へ戻ります。遠くで戦いの音が聞こえます。倒れたら、その精髄を Hunter の祠から取り戻さなければなりません。</dd></div>
         <div><dt>心音ではなく固有の音</dt><dd>Hunter はそれぞれ固有のモチーフで近づきを告げます。鐘、軋む糸、咀嚼音。近づくほど恐怖が重くのしかかります。</dd></div>
         <div><dt>廃墟の遺物</dt><dd>ルーン、残り火、護符が、ゲームを止めずにその夜のあいだ Familiar と武器に付与されます。</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">現在の進み具合</h2>
-        <p>Pactbound は Unity 6 で、マイルストーンをひとつずつ積み上げて作っています。六つが完了し、アートの代わりに仮の形状で、夜を開始から終局まで遊べます。</p>
+        <p>Pactbound は Unity 6 で、マイルストーンをひとつずつ積み上げて作っています。八つが完了し、夜を開始から終局まで遊べ、最初の Hunter は本物のボスとして戦います。いまは最初のルックテストで、ゲームの見た目の可能性を確かめています。</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>一夜の完成：タイプを持つ封印、終局、モチーフと恐怖</td><td>完了</td></tr>
             <tr class="done"><td>M4</td><td>先頭の Familiar：追従し、戦い、Hunter を食い止める</td><td>完了</td></tr>
             <tr class="done"><td>M5</td><td>封印のクリーチャー、ランタン、技、精髄と祠</td><td>完了</td></tr>
-            <tr class="next"><td>M6</td><td>遺物、付与、そして一夜の結果</td><td>次</td></tr>
-            <tr><td>M7</td><td>フェーズとタイプ変化を持つ、本物のボスとしての最初の Hunter</td><td>予定</td></tr>
+            <tr class="done"><td>M6</td><td>遺物、付与、そして一夜の結果</td><td>完了</td></tr>
+            <tr class="done"><td>M7</td><td>フェーズとタイプ変化を持つ、本物のボスとしての最初の Hunter</td><td>完了</td></tr>
+            <tr class="next"><td>M7.5</td><td>ルックテスト：本物のテクスチャ、月明かり、霧、最初のモデルを入れた廃墟ひとつ</td><td>進行中</td></tr>
             <tr><td>M8</td><td>聖域：強化、昇華、図鑑</td><td>予定</td></tr>
             <tr><td>M9</td><td>最初の遊べる切り出し版：Hunter 一体、マップ一つ、Familiar 三系統、アートとサウンド付き</td><td>予定</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="グレーボックスの Bellwarden：灰色のブロック、平らな緑の地面、青い空"></div><p>前：グレーボックスの Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="夜の石畳の道に立つ Bellwarden。岩と枯れ草のあいだで、熾火のように光っている"></div><p>後：石畳、岩、月明かり、熾火の輝き</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Bellwarden と向き合うフードの人物の肩越しの視点"></div><p>Bellwarden と向き合う、主人公の最初のモデル</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="青く光るルーンの入った暗い衣をまとうフードの僧。腰にランタン"></div><p>主人公のもうひとつの試作：ランタンを持つ放浪の僧</p></div>
+        </div>
+        <figcaption>ルックテスト、2026年11月28日時点。モデルは AI ツール Meshy で作った簡易テストモデルで、テクスチャは Poly Haven のものです。雰囲気を判断するためのもので、完成したアートではありません。</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Hunter の祠"></div><p>Hunter の祠</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>第一マップのその他の場所。2026年11月28日時点。</figcaption>
       </figure>
-      <p class="small">画像はすべてグレーボックスです。灰色のブロックと仮のキャラクターで、見た目ではなくゲームを試すためのもの。アートは最初の遊べる切り出し版で入ります。</p>
+      <p class="small">マップはまだグレーボックスです。灰色のブロックと仮のキャラクターで、見た目ではなくゲームを試すためのもの。アートをどう作るか（どのツールで、どの素材から、クリーチャーをどう作るか）はルックテストで決めます。完成したアートは最初の遊べる切り出し版で入ります。</p>
     </section>
   </div>
 </main>

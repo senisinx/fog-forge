@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound, geliştirmenin erken aşamasında yeni bir tek oyunculu karanlık fantastik oyun: Bir Hunter sizi avlarken sen ve yaratıkların lanetli gecelerden sağ çıkmaya çalışırsınız.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/tr/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">Vael krallığı sonsuz bir gecenin içinde. Son kralı hiç ölmemek için karanlıkla bir pakt yaptı ve pakt dokunduğu her yaratığı çarpıtıyor.</p>
       <p class="lede">Sen bir Pactbound'sun, bu yaratıkları hâlâ kendine bağlayabilen az sayıdaki kişiden birisin. Yanında en fazla üç tanesiyle lanetli geceleri birbiri ardına geçiyorsun, bu sırada bir Hunter seni karanlıkta avlıyor.</p>
-      <p class="stamp">Graybox · çıkış tarihi yok</p>
+      <p class="stamp">Graybox · ilk görünüm testi · çıkış tarihi yok</p>
       <span class="small meta">Tek oyunculu · üçüncü şahıs · karanlık fantastik · PC, fare ve klavye ya da oyun kumandası</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>Başlangıç</td><td>Sen ve öncü Familiar'ın, yanında getirdiğin eşyalarla</td><td>Devriye gezer, dinler</td></tr>
             <tr><td>Mühür 1</td><td>Mührün türünden bir yaratık serbest kalır ve sana katılır</td><td>Hızlanır ve daha uzağı duyar</td></tr>
             <tr><td>Mühür 2</td><td>İkincisi katılır: üç kişilik bir grup</td><td>İkinci aşama, yeni saldırılar</td></tr>
-            <tr><td>Mühür 3</td><td>Pact Surge: Tüm Familiar'ların final için daha güçlü bir biçime bürünür</td><td>Paktın ondaki parçası açığa çıkar</td></tr>
+            <tr><td>Mühür 3</td><td>Sen seçersin: Pact Surge tüm Familiar'larına daha güçlü bir biçim verir, Fusion onları kısa bir süre senin içine akıtır</td><td>Paktın ondaki parçası açığa çıkar</td></tr>
             <tr><td>Final</td><td>Hunter'ı öldür ya da şafak çanını çal ve susana kadar dayan</td><td>Tüm gücüyle savaşır ve ölebilir</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>Türlü mühürler</dt><dd>Her mührün bir türü vardır. Güçlü türden bir Familiar ile vurursan çabuk kırılır. Ağır vuruşlar hızlı ama gürültülü, hafif vuruşlar yavaş ama sessizdir.</dd></div>
         <div><dt>Nasıl kırdığın kimin katılacağını belirler</dt><dd>Serbest kalan yaratık gürültülü vuruşlardan sonra vahşi, sessiz vuruşlardan sonra sessiz, Hunter yakındaysa meydan okuyan olur.</dd></div>
-        <div><dt>Görülmek boss savaşı demek</dt><dd>Hunter seni bulduğunda onunla kaçış yuvarlanmaları, hafif ve ağır saldırılar ve Familiar'ının teknikleriyle savaşırsın. Yeterince yaralarsan bir süre geri çekilir.</dd></div>
+        <div><dt>Görülmek boss savaşı demek</dt><dd>Hunter seni bulduğunda onunla kaçış yuvarlanmaları, hafif ve ağır saldırılar ve Familiar'ının teknikleriyle savaşırsın. Bellwarden çekicini savurur, çanını yere indirir ve zincirle kamçılar; ikinci aşamasında Ember'e dönüşür. Yeterince yaralarsan bir süre geri çekilir.</dd></div>
         <div><dt>Birini geride bırak</dt><dd>Sen mühürlere geri koşarken bir Familiar'a Hunter'ı tutmasını emret. Savaşı uzaktan duyarsın. Düşerse özünü Hunter'ın tapınağından geri almalısın.</dd></div>
         <div><dt>Kalp atışı değil, kendine has bir ses</dt><dd>Her Hunter kendine has bir motifle gelişini duyurur: çanlar, gıcırdayan iplikler, çiğneme sesleri. Yaklaştıkça dehşet üzerine daha çok çöker.</dd></div>
         <div><dt>Harabelerde kalıntılar</dt><dd>Rünler, közler ve tılsımlar oyunu durdurmadan Familiar'larını ve silahını gecenin geri kalanı için büyüler.</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Ne durumda</h2>
-        <p>Pactbound Unity 6 ile kilometre taşı kilometre taşı geliştiriliyor. Altısı tamam: Gece, grafik yerine geçici şekillerle baştan finale oynanabiliyor.</p>
+        <p>Pactbound Unity 6 ile kilometre taşı kilometre taşı geliştiriliyor. Sekizi tamam: Gece baştan finale oynanabiliyor ve ilk Hunter gerçek bir boss olarak savaşıyor. Şimdi ilk görünüm testi oyunun nasıl görünebileceğini gösteriyor.</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>Tam bir gece: türlü mühürler, final, motif ve dehşet</td><td>tamam</td></tr>
             <tr class="done"><td>M4</td><td>Öncü Familiar: takip eder, savaşır, Hunter'ı tutar</td><td>tamam</td></tr>
             <tr class="done"><td>M5</td><td>Mühürlerden gelen yaratıklar, fener, teknikler, öz ve tapınak</td><td>tamam</td></tr>
-            <tr class="next"><td>M6</td><td>Kalıntılar, büyüleme ve bir gecenin sonucu</td><td>sıradaki</td></tr>
-            <tr><td>M7</td><td>Aşamaları ve tür değişimiyle gerçek bir boss olarak ilk Hunter</td><td>planlandı</td></tr>
+            <tr class="done"><td>M6</td><td>Kalıntılar, büyüleme ve bir gecenin sonucu</td><td>tamam</td></tr>
+            <tr class="done"><td>M7</td><td>Aşamaları ve tür değişimiyle gerçek bir boss olarak ilk Hunter</td><td>tamam</td></tr>
+            <tr class="next"><td>M7.5</td><td>Görünüm testi: gerçek dokular, ay ışığı, sis ve ilk modellerle tek bir harabe</td><td>sürüyor</td></tr>
             <tr><td>M8</td><td>Sığınak: geliştirmeler, yükseliş, canavarlar kitabı</td><td>planlandı</td></tr>
             <tr><td>M9</td><td>İlk oynanabilir dilim: bir Hunter, bir harita, üç Familiar soyu, grafik ve sesle</td><td>planlandı</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Graybox&#x27;taki Bellwarden: gri bloklar, düz yeşil zemin, mavi gökyüzü"></div><p>Önce: graybox'taki Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Gece taş döşeli bir yolda, kayalar ve kuru bitkiler arasında kor gibi parlayan Bellwarden"></div><p>Sonra: parke taşları, kayalar, ay ışığı ve bir kor ışıltısı</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Bellwarden&#x27;ın karşısındaki kukuletalı bir figürün omzunun üzerinden"></div><p>Bellwarden'ın karşısında ana karakterin ilk modeli</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Mavi parlayan rünlerle süslü koyu cüppeli, kukuletalı bir keşiş, belinde bir fener"></div><p>Ana karakter için başka bir deneme: feneriyle gezgin bir keşiş</p></div>
+        </div>
+        <figcaption>Görünüm testi, 28 Kasım 2026 itibarıyla. Modeller, bir yapay zekâ aracı olan Meshy ile yapılmış hızlı test modelleri; dokular Poly Haven'dan geliyor. Atmosferi değerlendirmek için oradalar, son grafik değiller.</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Hunter&#x27;ın tapınağı"></div><p>Hunter'ın tapınağı</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>İlk haritadan biraz daha, 28 Kasım 2026 itibarıyla.</figcaption>
       </figure>
-      <p class="small">Görsellerdeki her şey graybox: oyunu test etmek için yapılmış gri bloklar ve geçici figürler, güzel görünmek için değil. Grafikler ilk oynanabilir dilimle gelecek.</p>
+      <p class="small">Harita hâlâ graybox: oyunu test etmek için yapılmış gri bloklar ve geçici figürler, güzel görünmek için değil. Grafiklerin nasıl yapılacağına görünüm testi karar veriyor: hangi araçlarla, hangi kaynaklardan ve yaratıkların nasıl yapılacağı. Son grafikler ilk oynanabilir dilimle gelecek.</p>
     </section>
   </div>
 </main>

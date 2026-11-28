@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound，一款处于早期开发中的单人黑暗奇幻新游戏：你和你的生物伙伴要在被诅咒的夜晚中活下来，而 Hunter 一直在追猎你们。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/zh/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">Vael 王国陷入了无尽的黑夜。它的最后一位国王为了永生与黑暗立下契约，而契约扭曲了它触及的每一个生物。</p>
       <p class="lede">你是一名 Pactbound，少数仍能缚约这些生物的人之一。最多三只伴你左右，你穿越一个又一个被诅咒的夜晚，而 Hunter 在黑暗中追猎着你。</p>
-      <p class="stamp">灰盒阶段 · 暂无发售日期</p>
+      <p class="stamp">灰盒阶段 · 首次外观测试 · 暂无发售日期</p>
       <span class="small meta">单人 · 第三人称 · 黑暗奇幻 · PC，键鼠或手柄</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>开始</td><td>你和你的首发 Familiar，带着你带来的物品</td><td>巡逻、聆听</td></tr>
             <tr><td>封印 1</td><td>一只与封印同类型的生物被释放并加入你</td><td>变得更快，听得更远</td></tr>
             <tr><td>封印 2</td><td>第二只加入：三者成队</td><td>第二阶段，新的攻击</td></tr>
-            <tr><td>封印 3</td><td>Pact Surge：你所有的 Familiar 在终局中化为更强的形态</td><td>它所持的契约碎片暴露出来</td></tr>
+            <tr><td>封印 3</td><td>由你选择：Pact Surge 让你所有的 Familiar 化为更强的形态，Fusion 让它们短时间内融入你自身</td><td>它所持的契约碎片暴露出来</td></tr>
             <tr><td>终局</td><td>杀死 Hunter，或敲响黎明之钟并坚守到钟声停止</td><td>以全力战斗，并且可以被杀死</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>有类型的封印</dt><dd>每道封印都有类型。用克制类型的 Familiar 敲击，它很快就会碎裂。重击快但响，轻击慢但静。</dd></div>
         <div><dt>怎样打破，决定谁会加入</dt><dd>被释放的生物在响亮的重击后会变得凶猛，在轻击后变得安静，若 Hunter 就在附近则变得不屈。</dd></div>
-        <div><dt>被发现就是首领战</dt><dd>Hunter 找到你时，你要用翻滚闪避、轻重攻击和 Familiar 的技巧与它战斗。伤它够深，它会暂时撤退。</dd></div>
+        <div><dt>被发现就是首领战</dt><dd>Hunter 找到你时，你要用翻滚闪避、轻重攻击和 Familiar 的技巧与它战斗。Bellwarden 会横扫铁锤、砸下钟、甩出锁链；进入第二阶段后它会变成 Ember。伤它够深，它会暂时撤退。</dd></div>
         <div><dt>留下一只</dt><dd>命令一只 Familiar 拖住 Hunter，你则跑回封印处。你能听见远处的战斗。若它倒下，你必须从 Hunter 的神龛夺回它的精魄。</dd></div>
         <div><dt>专属的声音，而非心跳</dt><dd>每个 Hunter 都以自己的旋律宣告到来：钟声、吱嘎作响的丝线、咀嚼声。它越近，恐惧就越沉重地压在你身上。</dd></div>
         <div><dt>废墟中的遗物</dt><dd>符文、余烬和护符会在当夜剩余时间里为你的 Familiar 和武器附魔，无需暂停游戏。</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">当前进度</h2>
-        <p>Pactbound 使用 Unity 6 开发，一个里程碑接一个里程碑。已完成六个：一整夜可以从开始玩到终局，美术暂由占位形状代替。</p>
+        <p>Pactbound 使用 Unity 6 开发，一个里程碑接一个里程碑。已完成八个：一整夜可以从开始玩到终局，第一个 Hunter 也作为真正的首领战斗。现在，首次外观测试展示游戏可能呈现的样子。</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>完整的一夜：有类型的封印、终局、旋律与恐惧</td><td>已完成</td></tr>
             <tr class="done"><td>M4</td><td>首发 Familiar：跟随、战斗、拖住 Hunter</td><td>已完成</td></tr>
             <tr class="done"><td>M5</td><td>封印中的生物、提灯、技巧、精魄和神龛</td><td>已完成</td></tr>
-            <tr class="next"><td>M6</td><td>遗物、附魔和一夜的结算</td><td>下一步</td></tr>
-            <tr><td>M7</td><td>第一个真正的首领 Hunter，带有阶段和类型变化</td><td>计划中</td></tr>
+            <tr class="done"><td>M6</td><td>遗物、附魔和一夜的结算</td><td>已完成</td></tr>
+            <tr class="done"><td>M7</td><td>第一个真正的首领 Hunter，带有阶段和类型变化</td><td>已完成</td></tr>
+            <tr class="next"><td>M7.5</td><td>外观测试：一处带有真实纹理、月光、雾气和首批模型的废墟</td><td>进行中</td></tr>
             <tr><td>M8</td><td>圣所：强化、升华、图鉴</td><td>计划中</td></tr>
             <tr><td>M9</td><td>第一个可玩切片：一个 Hunter、一张地图、三条 Familiar 系列，配有美术和音效</td><td>计划中</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="灰盒中的 Bellwarden：灰色方块、平坦的绿色地面、蓝色天空"></div><p>之前：灰盒中的 Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="夜晚石板路上的 Bellwarden，在岩石与枯草之间如余烬般发光"></div><p>之后：石板路、岩石、月光和余烬的光芒</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="越过一个戴兜帽的身影的肩膀，看向 Bellwarden"></div><p>主角的第一个模型，面对 Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="一位戴兜帽的僧人，身穿带有蓝色发光符文的深色长袍，腰间挂着提灯"></div><p>主角的另一次尝试：带着提灯的游方僧人</p></div>
+        </div>
+        <figcaption>外观测试，截至 2026 年 11 月 28 日。模型是用 AI 工具 Meshy 制作的快速测试模型，纹理来自 Poly Haven。它们用来判断氛围，并非最终美术。</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Hunter 的神龛"></div><p>Hunter 的神龛</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>第一张地图的更多画面，截至 2026 年 11 月 28 日。</figcaption>
       </figure>
-      <p class="small">图中一切都是灰盒：灰色方块和占位角色，用来测试游戏，而不是为了好看。美术会随第一个可玩切片到来。</p>
+      <p class="small">地图仍是灰盒：灰色方块和占位角色，用来测试游戏，而不是为了好看。美术如何制作——用哪些工具、取自哪些来源、生物如何构建——由外观测试决定。最终美术会随第一个可玩切片到来。</p>
     </section>
   </div>
 </main>
