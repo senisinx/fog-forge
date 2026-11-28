@@ -55,7 +55,7 @@ LANGS = {
 KEEP = {
     "Fog Forge", "Fog", "Forge", "Scout", "Translate", "Fog Scout", "Fog Translate", "GitHub", "Discord", "Claude", "Gemini", "Ollama",
     "senisin", "github.com/senisinx", "hens333.com/callouts", "DBD Map Overlay", "fog-scout", "fog-translate", "Fig. 1", "Fig. 2", "Fig. 3", "Fig. 4", "MAX", "A", "B", "C", "D",
-    "Pactbound", "M0", "M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9",
+    "Pactbound", "M0", "M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M7.5",
 }
 # Keys that are not text in src/ but made by this build.
 # The six map styles of Fog Scout, in the order of data/maps.json "styles"; named as in the app.

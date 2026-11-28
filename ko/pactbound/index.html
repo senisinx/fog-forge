@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound는 초기 개발 중인 싱글플레이 다크 판타지 신작입니다. Hunter가 쫓아오는 동안 당신과 크리처들은 저주받은 밤을 살아남아야 합니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/ko/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">Vael 왕국은 끝없는 밤에 잠겨 있습니다. 마지막 왕은 죽지 않으려고 어둠과 계약을 맺었고, 그 계약은 닿는 모든 크리처를 뒤틀어 놓습니다.</p>
       <p class="lede">당신은 Pactbound, 아직 이 크리처들과 계약할 수 있는 몇 안 되는 사람입니다. 최대 셋을 곁에 두고 저주받은 밤을 하나씩 건너는 동안 Hunter가 어둠 속에서 당신을 쫓습니다.</p>
-      <p class="stamp">그레이박스 · 출시일 미정</p>
+      <p class="stamp">그레이박스 · 첫 룩 테스트 · 출시일 미정</p>
       <span class="small meta">싱글플레이 · 3인칭 · 다크 판타지 · PC, 마우스와 키보드 또는 게임패드</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>시작</td><td>당신과 선두 Familiar, 그리고 가져온 아이템</td><td>순찰하며 귀를 기울임</td></tr>
             <tr><td>봉인 1</td><td>봉인과 같은 타입의 크리처가 풀려나 합류</td><td>더 빨라지고 더 멀리 들음</td></tr>
             <tr><td>봉인 2</td><td>두 번째가 합류: 셋으로 이뤄진 파티</td><td>2페이즈, 새로운 공격</td></tr>
-            <tr><td>봉인 3</td><td>Pact Surge: 모든 Familiar가 피날레 동안 더 강한 모습이 됨</td><td>그가 지닌 계약의 조각이 드러남</td></tr>
+            <tr><td>봉인 3</td><td>선택: Pact Surge는 모든 Familiar에게 더 강한 모습을 주고, Fusion은 잠시 동안 그들을 당신 안에 흘려 넣음</td><td>그가 지닌 계약의 조각이 드러남</td></tr>
             <tr><td>피날레</td><td>Hunter를 처치하거나, 새벽 종을 울리고 종소리가 그칠 때까지 버팀</td><td>전력으로 싸우며, 죽일 수 있음</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>타입이 있는 봉인</dt><dd>봉인마다 타입이 있습니다. 유리한 타입의 Familiar로 치면 금방 깨집니다. 강타는 빠르지만 시끄럽고, 약타는 느리지만 조용합니다.</dd></div>
         <div><dt>깨는 방식이 합류할 크리처를 정한다</dt><dd>풀려난 크리처는 시끄럽게 깨면 사나워지고, 조용히 깨면 고요해지며, Hunter가 가까이 있었다면 굴하지 않는 성격이 됩니다.</dd></div>
-        <div><dt>들키면 보스전</dt><dd>Hunter에게 들키면 회피 구르기, 약공격과 강공격, Familiar의 기술로 싸웁니다. 충분히 피해를 주면 잠시 물러납니다.</dd></div>
+        <div><dt>들키면 보스전</dt><dd>Hunter에게 들키면 회피 구르기, 약공격과 강공격, Familiar의 기술로 싸웁니다. Bellwarden은 망치를 휘두르고, 종을 내리치고, 사슬로 후려칩니다. 두 번째 페이즈에서는 Ember가 됩니다. 충분히 피해를 주면 잠시 물러납니다.</dd></div>
         <div><dt>하나를 남겨 두기</dt><dd>Familiar에게 Hunter를 붙잡아 두라고 명령하고, 그동안 봉인으로 돌아갑니다. 멀리서 싸우는 소리가 들립니다. 쓰러지면 Hunter의 사당에서 그 정수를 되찾아야 합니다.</dd></div>
         <div><dt>심장 소리가 아닌 고유의 소리</dt><dd>Hunter는 저마다 고유한 모티프로 다가옴을 알립니다. 종소리, 삐걱이는 실, 씹는 소리. 가까워질수록 공포가 더 무겁게 짓누릅니다.</dd></div>
         <div><dt>폐허 속 유물</dt><dd>룬, 잉걸불, 부적이 게임을 멈추지 않고 그날 밤 동안 Familiar와 무기에 마법을 부여합니다.</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">진행 상황</h2>
-        <p>Pactbound는 Unity 6로 마일스톤 하나씩 만들어지고 있습니다. 여섯 개가 끝나서, 아트 대신 임시 도형으로 한 밤을 시작부터 피날레까지 플레이할 수 있습니다.</p>
+        <p>Pactbound는 Unity 6로 마일스톤 하나씩 만들어지고 있습니다. 여덟 개가 끝나서, 한 밤을 시작부터 피날레까지 플레이할 수 있고 첫 Hunter가 진짜 보스로 싸웁니다. 이제 첫 룩 테스트로 게임이 어떻게 보일 수 있는지 확인하고 있습니다.</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>완전한 한 밤: 타입이 있는 봉인, 피날레, 모티프와 공포</td><td>완료</td></tr>
             <tr class="done"><td>M4</td><td>선두 Familiar: 따라오고, 싸우고, Hunter를 붙잡음</td><td>완료</td></tr>
             <tr class="done"><td>M5</td><td>봉인의 크리처, 랜턴, 기술, 정수와 사당</td><td>완료</td></tr>
-            <tr class="next"><td>M6</td><td>유물, 마법 부여, 한 밤의 결과</td><td>다음</td></tr>
-            <tr><td>M7</td><td>페이즈와 타입 변화가 있는 진짜 보스로서의 첫 Hunter</td><td>예정</td></tr>
+            <tr class="done"><td>M6</td><td>유물, 마법 부여, 한 밤의 결과</td><td>완료</td></tr>
+            <tr class="done"><td>M7</td><td>페이즈와 타입 변화가 있는 진짜 보스로서의 첫 Hunter</td><td>완료</td></tr>
+            <tr class="next"><td>M7.5</td><td>룩 테스트: 실제 텍스처, 달빛, 안개, 첫 모델을 넣은 폐허 하나</td><td>진행 중</td></tr>
             <tr><td>M8</td><td>성소: 강화, 승화, 도감</td><td>예정</td></tr>
             <tr><td>M9</td><td>첫 플레이 가능한 슬라이스: Hunter 하나, 맵 하나, Familiar 세 계열, 아트와 사운드 포함</td><td>예정</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="그레이박스 속 Bellwarden: 회색 블록, 평평한 초록 바닥, 파란 하늘"></div><p>이전: 그레이박스 속 Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="밤의 돌길 위 Bellwarden, 바위와 마른 풀 사이에서 잉걸불처럼 빛남"></div><p>이후: 돌길, 바위, 달빛, 잉걸불의 빛</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Bellwarden과 마주한 후드 쓴 인물의 어깨 너머 시점"></div><p>Bellwarden과 마주한 주인공의 첫 모델</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="푸르게 빛나는 룬이 새겨진 어두운 옷을 입은 후드 쓴 수도승, 허리에 랜턴"></div><p>주인공의 또 다른 시도: 랜턴을 든 떠돌이 수도승</p></div>
+        </div>
+        <figcaption>룩 테스트, 2026년 11월 28일 기준. 모델은 AI 도구 Meshy로 만든 간단한 테스트 모델이고, 텍스처는 Poly Haven에서 가져왔습니다. 분위기를 판단하기 위한 것으로, 완성된 아트가 아닙니다.</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Hunter의 사당"></div><p>Hunter의 사당</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>첫 번째 맵의 다른 모습, 2026년 11월 28일 기준.</figcaption>
       </figure>
-      <p class="small">이미지 속 모든 것은 그레이박스입니다. 보기 좋게가 아니라 게임을 시험하려고 만든 회색 블록과 임시 캐릭터입니다. 아트는 첫 플레이 가능한 슬라이스와 함께 들어갑니다.</p>
+      <p class="small">맵은 아직 그레이박스입니다. 보기 좋게가 아니라 게임을 시험하려고 만든 회색 블록과 임시 캐릭터입니다. 아트를 어떻게 만들지(어떤 도구로, 어떤 소스에서, 크리처를 어떻게 만들지)는 룩 테스트로 정합니다. 완성된 아트는 첫 플레이 가능한 슬라이스와 함께 들어갑니다.</p>
     </section>
   </div>
 </main>

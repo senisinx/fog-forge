@@ -10,10 +10,10 @@
 <meta property="og:description" content="Pactbound, een nieuwe singleplayer dark-fantasygame in vroege ontwikkeling: jij en je wezens overleven vervloekte nachten terwijl een Hunter op jullie jaagt.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/nl/pactbound/">
-<meta property="og:image" content="https://fogforge.app/img/pactbound-map.webp">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:image:alt" content="The first map from above at night: ruined walls, dead trees and pillars inside a forest ring, with glowing seals and torches.">
+<meta property="og:image" content="https://fogforge.app/img/pactbound-look-hero.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A hooded figure faces the Bellwarden, a horned knight glowing like embers, on a cobbled path at night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1418">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
@@ -61,11 +61,11 @@
 </style>
 <link rel="stylesheet" href="/css/site.css?v=1">
 <style>
-/* Pactbound: the game is graybox, so the page shows the night, the types, the milestones and pictures from the editor. */
+/* Pactbound: the game is graybox with a first look test, so the page shows the night, the types, the milestones and pictures from the editor. */
 .stamp { display: inline-block; margin-top: 1.4rem; padding: .35rem .7rem; border: 1px solid var(--ember); border-radius: 6px; font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
 .kicker { margin-bottom: 1rem; font-size: .875rem; font-weight: 600; letter-spacing: .04em; color: var(--mist-2); }
 .page-head .lede + .lede { margin-top: 1rem; }
-figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-top: clamp(2rem, 4vw, 3rem); }
+figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + figure { margin-top: clamp(2rem, 4vw, 3rem); }
 .pair p, .trio p { margin-top: .5rem; font-size: .875rem; color: var(--mist-2); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .types { padding: clamp(1rem, 3vw, 2.5rem); background: var(--slate); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -102,7 +102,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <h1>Pactbound</h1>
       <p class="lede">Het koninkrijk Vael ligt in een eindeloze nacht. De laatste koning sloot een pact met de duisternis om nooit te sterven, en het pact verwringt elk wezen dat het aanraakt.</p>
       <p class="lede">Jij bent een Pactbound, een van de weinigen die deze wezens nog kunnen binden. Met maximaal drie van hen aan je zijde trek je door de ene vervloekte nacht na de andere, terwijl een Hunter je door het donker achtervolgt.</p>
-      <p class="stamp">Graybox · geen releasedatum</p>
+      <p class="stamp">Graybox · eerste looktest · geen releasedatum</p>
       <span class="small meta">Singleplayer · third person · dark fantasy · pc, muis en toetsenbord of gamepad</span>
     </div>
     <figure>
@@ -141,7 +141,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr><td>Start</td><td>Jij en je leidende Familiar, met de spullen die je meenam</td><td>Patrouilleert, luistert</td></tr>
             <tr><td>Zegel 1</td><td>Een wezen van het type van het zegel wordt bevrijd en sluit zich bij je aan</td><td>Wordt sneller en hoort verder</td></tr>
             <tr><td>Zegel 2</td><td>Een tweede sluit aan: een groep van drie</td><td>Tweede fase, nieuwe aanvallen</td></tr>
-            <tr><td>Zegel 3</td><td>Pact Surge: al je Familiars nemen voor de finale een sterkere vorm aan</td><td>Zijn stuk van het pact ligt bloot</td></tr>
+            <tr><td>Zegel 3</td><td>Jij kiest: Pact Surge geeft al je Familiars een sterkere vorm, Fusion laat ze kort in jou opgaan</td><td>Zijn stuk van het pact ligt bloot</td></tr>
             <tr><td>Finale</td><td>Dood de Hunter, of luid de dageraadsklok en houd stand tot die zwijgt</td><td>Vecht op volle kracht, en kan sterven</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
       <dl class="feats">
         <div><dt>Zegels met een type</dt><dd>Elk zegel heeft een type. Sla het met een Familiar van het sterke type en het breekt snel. Zware slagen zijn snel maar luid, lichte traag maar stil.</dd></div>
         <div><dt>Hoe je het breekt, bepaalt wie er aansluit</dt><dd>Het bevrijde wezen is woest na luide slagen, stil na zachte en uitdagend als de Hunter vlakbij was.</dd></div>
-        <div><dt>Gezien betekent een bossgevecht</dt><dd>Vindt de Hunter je, dan vecht je met ontwijkrollen, lichte en zware aanvallen en de technieken van je Familiar. Raak hem genoeg en hij trekt zich een tijdje terug.</dd></div>
+        <div><dt>Gezien betekent een bossgevecht</dt><dd>Vindt de Hunter je, dan vecht je met ontwijkrollen, lichte en zware aanvallen en de technieken van je Familiar. De Bellwarden zwaait met zijn hamer, slaat zijn klok neer en haalt uit met een ketting; in zijn tweede fase wordt hij Ember. Raak hem genoeg en hij trekt zich een tijdje terug.</dd></div>
         <div><dt>Laat er een achter</dt><dd>Beveel een Familiar de Hunter tegen te houden terwijl jij terugrent naar de zegels. Je hoort het gevecht in de verte. Valt hij, dan moet je zijn essentie terughalen uit het heiligdom van de Hunter.</dd></div>
         <div><dt>Een eigen geluid, geen hartslag</dt><dd>Elke Hunter kondigt zich aan met een eigen motief: klokken, krakende draden, gekauw. Hoe dichterbij hij komt, hoe zwaarder de angst op je drukt.</dd></div>
         <div><dt>Relikwieën in de ruïnes</dt><dd>Runen, sintels en amuletten betoveren je Familiars en je wapen voor de rest van de nacht, zonder de game te pauzeren.</dd></div>
@@ -220,7 +220,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Hoe ver het is</h2>
-        <p>Pactbound wordt gebouwd in Unity 6, mijlpaal na mijlpaal. Zes zijn klaar: de nacht is van start tot finale speelbaar, met tijdelijke vormen in plaats van graphics.</p>
+        <p>Pactbound wordt gebouwd in Unity 6, mijlpaal na mijlpaal. Acht zijn klaar: de nacht is van start tot finale speelbaar en de eerste Hunter vecht als echte boss. Nu laat een eerste looktest zien hoe de game eruit zou kunnen zien.</p>
       </div>
       <div class="scroll">
         <table class="ms">
@@ -232,13 +232,23 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
             <tr class="done"><td>M3</td><td>Een volledige nacht: zegels met een type, de finale, motief en angst</td><td>klaar</td></tr>
             <tr class="done"><td>M4</td><td>De leidende Familiar: volgt, vecht, houdt de Hunter tegen</td><td>klaar</td></tr>
             <tr class="done"><td>M5</td><td>Wezens uit de zegels, de lantaarn, technieken, essentie en heiligdom</td><td>klaar</td></tr>
-            <tr class="next"><td>M6</td><td>Relikwieën, betoveren en de uitkomst van een nacht</td><td>volgende</td></tr>
-            <tr><td>M7</td><td>De eerste Hunter als echte boss, met fases en een typewissel</td><td>gepland</td></tr>
+            <tr class="done"><td>M6</td><td>Relikwieën, betoveren en de uitkomst van een nacht</td><td>klaar</td></tr>
+            <tr class="done"><td>M7</td><td>De eerste Hunter als echte boss, met fases en een typewissel</td><td>klaar</td></tr>
+            <tr class="next"><td>M7.5</td><td>Looktest: één ruïne met echte textures, maanlicht, mist en eerste modellen</td><td>bezig</td></tr>
             <tr><td>M8</td><td>Het Toevluchtsoord: upgrades, opstijging, bestiarium</td><td>gepland</td></tr>
             <tr><td>M9</td><td>Een eerste speelbaar stuk: één Hunter, één map, drie Familiar-lijnen, met graphics en geluid</td><td>gepland</td></tr>
           </tbody>
         </table>
       </div>
+      <figure>
+        <div class="pair">
+          <div><div class="shot"><img src="/img/pactbound-look-before.webp" loading="lazy" decoding="async" width="1280" height="720" alt="De Bellwarden in de graybox: grijze blokken, vlakke groene grond, blauwe lucht"></div><p>Voor: de Bellwarden in de graybox</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-after.webp" loading="lazy" decoding="async" width="1280" height="720" alt="De Bellwarden &#x27;s nachts op een geplaveid pad, gloeiend als sintels, tussen rotsen en droge planten"></div><p>Na: kasseien, rotsen, maanlicht en een sintelgloed</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-hero.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Over de schouder van een gestalte met kap tegenover de Bellwarden"></div><p>Een eerste model van de hoofdpersoon tegenover de Bellwarden</p></div>
+          <div><div class="shot"><img src="/img/pactbound-look-monk.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Een monnik met kap in donkere gewaden met blauw gloeiende runen, een lantaarn aan zijn riem"></div><p>Nog een poging voor de hoofdpersoon: een rondtrekkende monnik met de lantaarn</p></div>
+        </div>
+        <figcaption>De looktest, stand van 28 november 2026. De modellen zijn snelle testmodellen, gemaakt met Meshy, een AI-tool, en de textures komen van Poly Haven. Ze zijn er om de sfeer te beoordelen, het is geen definitieve graphics.</figcaption>
+      </figure>
       <figure>
         <div class="trio">
           <div><div class="shot"><img src="/img/pactbound-shrine.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Het heiligdom van de Hunter"></div><p>Het heiligdom van de Hunter</p></div>
@@ -247,7 +257,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure { margin-to
         </div>
         <figcaption>Meer van de eerste map, stand van 28 november 2026.</figcaption>
       </figure>
-      <p class="small">Alles op de beelden is graybox: grijze blokken en tijdelijke figuren, gemaakt om de game te testen, niet om mooi te zijn. Graphics komen met het eerste speelbare stuk.</p>
+      <p class="small">De map is nog graybox: grijze blokken en tijdelijke figuren, gemaakt om de game te testen, niet om mooi te zijn. De looktest beslist hoe de graphics gemaakt worden: met welke tools, uit welke bronnen en hoe de wezens gebouwd worden. Definitieve graphics komen met het eerste speelbare stuk.</p>
     </section>
   </div>
 </main>
