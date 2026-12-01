@@ -163,7 +163,6 @@
   "Hidden information. The callout map is a static community map, with no generators or positions. Teammates' loadouts come from the pause menu, where the game shows them to you.": "隐藏信息。报点地图是静态的社区地图，不含发电机或位置信息。队友的配装来自暂停菜单，游戏本身就会在那里显示。",
   "Changes": "修改",
   "Only if you use the server region feature: the Windows hosts file, which \"Allow all\" puts back.": "仅在使用服务器区域功能时：Windows hosts 文件，“Allow all”会将其恢复。",
-  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Set DBD to Windowed Fullscreen.": "未签名：SmartScreen 会显示“更多信息”，然后点击“仍要运行”。首次需要一次管理员权限。请将 DBD 设置为窗口化全屏。",
   "Fog Translate translates the Dead by Daylight chat while you play, from any script, in a small window above the chat. Free for Windows.": "Fog Translate 在你游戏时翻译 Dead by Daylight 的聊天，支持任何文字，并显示在聊天上方的小窗口中。Windows 免费工具。",
   "Translates the Dead by Daylight chat while you play. It reads any script, including Cyrillic, Korean, Japanese and Chinese, and shows the translation in a small click-through window on top of the game.": "在你游戏时翻译 Dead by Daylight 聊天。它能读取任何文字，包括西里尔字母、韩文、日文和中文，并在游戏上方一个可点击穿透的小窗口中显示译文。",
   "Game chat": "游戏聊天",
@@ -363,6 +362,7 @@
   "What it does and does not do →": "它做什么、不做什么 →",
   "How is it different from other callout overlays?": "它和其他报点叠加层有什么不同？",
   "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "例如 Fog Companion 运行在 Overwolf 中并需要 Discord 登录。Fog Scout 是独立程序：自己找到地图，无需 Overwolf 和账号，还提供回合计时、统计数据以及配合 OBS 的录制。",
-  "Which display mode does Fog Scout need?": "Fog Scout 需要哪种显示模式？",
-  "Windowed Fullscreen works best. Windowed works too: the map then sits next to the game window if there is room on the monitor. In exclusive Fullscreen, Windows cannot show a window on top of the game, so the map stays hidden.": "窗口化全屏效果最好。窗口模式也可以：只要显示器上有空间，地图会显示在游戏窗口旁边。在独占全屏下，Windows 无法在游戏上方显示任何窗口，因此地图不会出现。"
+  "Does it work in Fullscreen, Windowed Fullscreen and Windowed?": "全屏、窗口化全屏和窗口模式都能用吗？",
+  "Yes, in every display mode of Dead by Daylight. In Windowed, the map sits next to the game window if there is room on the monitor.": "可以，Dead by Daylight 的所有显示模式都支持。窗口模式下，只要显示器上有空间，地图会显示在游戏窗口旁边。",
+  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Works in every DBD display mode.": "未签名：SmartScreen 会显示“更多信息”，然后点击“仍要运行”。首次需要一次管理员权限。支持 DBD 的所有显示模式。"
 }

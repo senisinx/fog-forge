@@ -163,7 +163,6 @@
   "Hidden information. The callout map is a static community map, with no generators or positions. Teammates' loadouts come from the pause menu, where the game shows them to you.": "Gizli bilgi. Callout haritası, jeneratör veya konum içermeyen statik bir topluluk haritasıdır. Takım arkadaşlarının loadout'ları, oyunun sana kendisinin gösterdiği duraklatma menüsünden gelir.",
   "Changes": "Değiştirir",
   "Only if you use the server region feature: the Windows hosts file, which \"Allow all\" puts back.": "Yalnızca sunucu bölgesi özelliğini kullanırsan: Windows hosts dosyası; \"Allow all\" onu eski haline getirir.",
-  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Set DBD to Windowed Fullscreen.": "İmzasız: SmartScreen önce \"Ek bilgi\", sonra \"Yine de çalıştır\" gösterir. Bir kez yönetici izni ister. DBD'yi Pencereli Tam Ekran moduna al.",
   "Fog Translate translates the Dead by Daylight chat while you play, from any script, in a small window above the chat. Free for Windows.": "Fog Translate, sen oynarken Dead by Daylight sohbetini her yazıdan çevirir ve sohbetin üstündeki küçük bir pencerede gösterir. Windows için ücretsiz.",
   "Translates the Dead by Daylight chat while you play. It reads any script, including Cyrillic, Korean, Japanese and Chinese, and shows the translation in a small click-through window on top of the game.": "Sen oynarken Dead by Daylight sohbetini çevirir. Kiril, Korece, Japonca ve Çince dahil her alfabeyi okur ve çeviriyi oyunun üstünde küçük, click-through bir pencerede gösterir.",
   "Game chat": "Oyun sohbeti",
@@ -363,6 +362,7 @@
   "What it does and does not do →": "Ne yapar, ne yapmaz →",
   "How is it different from other callout overlays?": "Diğer callout overlay'lerinden farkı ne?",
   "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "Örneğin Fog Companion, Discord girişiyle Overwolf içinde çalışır. Fog Scout ise kendi başına bir programdır: haritayı kendisi bulur, Overwolf ve hesap olmadan çalışır, ayrıca raunt zamanlayıcısı, istatistikler ve OBS ile kayıt sunar.",
-  "Which display mode does Fog Scout need?": "Fog Scout hangi ekran modunu gerektirir?",
-  "Windowed Fullscreen works best. Windowed works too: the map then sits next to the game window if there is room on the monitor. In exclusive Fullscreen, Windows cannot show a window on top of the game, so the map stays hidden.": "En iyi Pencereli Tam Ekran'da çalışır. Pencereli mod da olur: monitörde yer varsa harita oyun penceresinin yanında durur. Özel tam ekranda Windows oyunun üstünde pencere gösteremez, bu yüzden harita görünmez."
+  "Does it work in Fullscreen, Windowed Fullscreen and Windowed?": "Tam ekran, pencereli tam ekran ve pencereli modda çalışır mı?",
+  "Yes, in every display mode of Dead by Daylight. In Windowed, the map sits next to the game window if there is room on the monitor.": "Evet, Dead by Daylight'ın her ekran modunda. Pencereli modda, monitörde yer varsa harita oyun penceresinin yanında durur.",
+  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Works in every DBD display mode.": "İmzasız: SmartScreen önce \"Ek bilgi\", sonra \"Yine de çalıştır\" gösterir. Bir kez yönetici izni ister. DBD'nin her ekran modunda çalışır."
 }

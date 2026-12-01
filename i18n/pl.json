@@ -163,7 +163,6 @@
   "Hidden information. The callout map is a static community map, with no generators or positions. Teammates' loadouts come from the pause menu, where the game shows them to you.": "Ukryte informacje. Mapa calloutów to statyczna mapa społeczności, bez generatorów i pozycji. Loadouty współgraczy pochodzą z menu pauzy, w którym gra sama je pokazuje.",
   "Changes": "Zmienia",
   "Only if you use the server region feature: the Windows hosts file, which \"Allow all\" puts back.": "Tylko jeśli używasz funkcji regionu serwera: plik hosts systemu Windows, który „Allow all” przywraca.",
-  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Set DBD to Windowed Fullscreen.": "Bez podpisu: SmartScreen pokaże „Więcej informacji”, potem „Uruchom mimo to”. Raz prosi o uprawnienia administratora. Ustaw w DBD tryb Pełny ekran w oknie.",
   "Fog Translate translates the Dead by Daylight chat while you play, from any script, in a small window above the chat. Free for Windows.": "Fog Translate tłumaczy czat Dead by Daylight, gdy grasz, z dowolnego pisma, w małym oknie nad czatem. Darmowy dla Windows.",
   "Translates the Dead by Daylight chat while you play. It reads any script, including Cyrillic, Korean, Japanese and Chinese, and shows the translation in a small click-through window on top of the game.": "Tłumaczy czat Dead by Daylight podczas gry. Czyta każdy alfabet, także cyrylicę, koreański, japoński i chiński, i pokazuje tłumaczenie w małym oknie click-through nad grą.",
   "Game chat": "Czat gry",
@@ -363,6 +362,7 @@
   "What it does and does not do →": "Co robi, a czego nie →",
   "How is it different from other callout overlays?": "Czym różni się od innych nakładek z calloutami?",
   "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "Fog Companion działa na przykład w Overwolfie z logowaniem przez Discorda. Fog Scout to osobny program: sam znajduje mapę, działa bez Overwolfa i konta, a do tego ma timer rundy, statystyki i nagrywanie z OBS.",
-  "Which display mode does Fog Scout need?": "Jakiego trybu wyświetlania potrzebuje Fog Scout?",
-  "Windowed Fullscreen works best. Windowed works too: the map then sits next to the game window if there is room on the monitor. In exclusive Fullscreen, Windows cannot show a window on top of the game, so the map stays hidden.": "Najlepiej działa pełny ekran w oknie. Tryb okna też działa: mapa pojawia się wtedy obok okna gry, jeśli na monitorze jest miejsce. W wyłącznym pełnym ekranie Windows nie może pokazać żadnego okna nad grą, więc mapa pozostaje niewidoczna."
+  "Does it work in Fullscreen, Windowed Fullscreen and Windowed?": "Czy działa w pełnym ekranie, pełnym ekranie w oknie i w oknie?",
+  "Yes, in every display mode of Dead by Daylight. In Windowed, the map sits next to the game window if there is room on the monitor.": "Tak, w każdym trybie wyświetlania Dead by Daylight. W trybie okna mapa pojawia się obok okna gry, jeśli na monitorze jest miejsce.",
+  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Works in every DBD display mode.": "Bez podpisu: SmartScreen pokaże „Więcej informacji”, potem „Uruchom mimo to”. Raz prosi o uprawnienia administratora. Działa w każdym trybie wyświetlania DBD."
 }
