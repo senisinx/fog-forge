@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: map-overlay met callout maps voor Dead by Daylight</title>
-<meta name="description" content="Fog Scout toont de callout map van de Dead by Daylight-map waarop je speelt, meteen als de match begint. Gratis voor Windows, leest alleen wat op je scherm staat.">
-<meta property="og:title" content="Fog Scout: map-overlay met callout maps voor Dead by Daylight">
-<meta property="og:description" content="Fog Scout toont de callout map van de Dead by Daylight-map waarop je speelt, meteen als de match begint. Gratis voor Windows, leest alleen wat op je scherm staat.">
+<title>Fog Scout: klok-callout-overlay voor Dead by Daylight met automatische map-herkenning</title>
+<meta name="description" content="Fog Scout herkent de Dead by Daylight-map als de match begint en toont de klok-callout-map (1–12) als overlay. Gratis voor Windows, zonder Overwolf, leest alleen wat op je scherm staat.">
+<meta property="og:title" content="Fog Scout: klok-callout-overlay voor Dead by Daylight met automatische map-herkenning">
+<meta property="og:description" content="Fog Scout herkent de Dead by Daylight-map als de match begint en toont de klok-callout-map (1–12) als overlay. Gratis voor Windows, zonder Overwolf, leest alleen wat op je scherm staat.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/nl/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Als een match begint, leest Fog Scout de mapnaam linksonder op het scherm en legt de bijbehorende callout map over het spel. Na de ronde verdwijnt de map weer.</p>
+      <p class="what">Een klok-callout-overlay voor Dead by Daylight die de map zelf vindt. Als een match begint, leest Fog Scout de mapnaam linksonder op het scherm en legt de passende callout map met het 12-uursysteem over het spel. Na de ronde verdwijnt de map weer. Een zelfstandig Windows-programma: geen Overwolf, geen account.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Fog Scout downloaden</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Statistieken</a>
       <a href="#tools">Hulpmiddelen</a>
       <a href="#app">In de app</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Fair play</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Automatische callout maps</dt><dd>56 mapafbeeldingen, varianten zoals Coal Tower II worden onderscheiden, in een click-through-venster. <a href="/nl/maps/">Bekijk de zes mapstijlen →</a></dd></div>
+          <div><dt>Automatische klok-callouts</dt><dd>56 callout maps in het kloksysteem (1–12) van hens333.com, varianten zoals Coal Tower II uit elkaar gehouden, in een venster waar klikken doorheen gaan. <a href="/nl/maps/">Bekijk de zes mapstijlen →</a></dd></div>
           <div><dt>Rondetimer en meldingen</dt><dd>Een timer onder de map zolang de ronde loopt, de zoektijd terwijl je wacht, en een geluid als de lobby gevonden is of je bloedpunten bij het maximum niet meer stijgen.</dd></div>
           <div><dt>Scoreteller</dt><dd>Telt tijdens het spelen de score events rechtsboven en telt elke categorie op: als ringen, balken of één regel naast de map. Een volle categorie toont MAX.</dd></div>
           <div><dt>Loadouts van je teamgenoten</dt><dd>Druk als overlevende één keer op Esc in de match: Fog Scout leest de perks, het item, de add-ons en het offer van de andere overlevenden uit het pauzemenu en toont ze naast elk van hen. Optioneel.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Pagina Maps van Fog Scout: alle callout maps gegroepeerd per rijk, met rondes en gemiddelde kills per map."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Vragen</h2></div>
+      <dl class="feats">
+          <div><dt>Wat zijn klok-callouts?</dt><dd>Elke map wordt verdeeld als een wijzerplaat: 12 is boven, 6 onder. ‘Gen op 3’ vertelt je team meteen waar ze heen moeten. Fog Scout gebruikt de community-callout maps van hens333.com, met toestemming.</dd></div>
+          <div><dt>Heb ik Overwolf of een account nodig?</dt><dd>Nee. Fog Scout is een zelfstandige Windows-installer. Map-herkenning en overlay werken offline, zonder ergens in te loggen.</dd></div>
+          <div><dt>Moet ik de map zelf kiezen?</dt><dd>Nee. Fog Scout leest de mapnaam uit de banner aan het begin van de match en toont zelf de juiste callout map. Je kunt elke map nog steeds met de hand tonen op de pagina Maps.</dd></div>
+          <div><dt>Kan ik ervoor gebanned worden?</dt><dd>Fog Scout leest alleen schermpixels: geen invoer naar het spel, geen geheugen lezen, geen spelbestanden. Het blijft wel onofficieel en is niet goedgekeurd door Behaviour Interactive, dus gebruik is op eigen risico. <a href="#fair-play">Wat het wel en niet doet →</a></dd></div>
+          <div><dt>Wat is het verschil met andere callout-overlays?</dt><dd>Fog Companion draait bijvoorbeeld in Overwolf met een Discord-login. Fog Scout is een eigen programma: het vindt de map zelf, werkt zonder Overwolf en account, en heeft daarnaast een rondetimer, statistieken en opnames met OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

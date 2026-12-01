@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout：Dead by Daylight 报点地图叠加层</title>
-<meta name="description" content="Fog Scout 在对局开始时，立即显示你所在 Dead by Daylight 地图的报点地图。Windows 免费工具，只读取屏幕上的内容。">
-<meta property="og:title" content="Fog Scout：Dead by Daylight 报点地图叠加层">
-<meta property="og:description" content="Fog Scout 在对局开始时，立即显示你所在 Dead by Daylight 地图的报点地图。Windows 免费工具，只读取屏幕上的内容。">
+<title>Fog Scout：Dead by Daylight 时钟报点叠加层，自动识别地图</title>
+<meta name="description" content="Fog Scout 在对局开始时识别 Dead by Daylight 地图，并以叠加层显示其时钟报点地图（1–12）。Windows 免费使用，无需 Overwolf，只读取屏幕上的内容。">
+<meta property="og:title" content="Fog Scout：Dead by Daylight 时钟报点叠加层，自动识别地图">
+<meta property="og:description" content="Fog Scout 在对局开始时识别 Dead by Daylight 地图，并以叠加层显示其时钟报点地图（1–12）。Windows 免费使用，无需 Overwolf，只读取屏幕上的内容。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/zh/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">对局开始时，Fog Scout 读取屏幕左下角的地图名称，并将对应的报点地图叠加在游戏画面上。回合结束后地图会再次消失。</p>
+      <p class="what">一个能自己找到地图的 Dead by Daylight 时钟报点叠加层。对局开始时，Fog Scout 读取屏幕左下角的地图名称，并把对应的 12 点钟制报点地图放在游戏上方。回合结束后地图会自动消失。独立的 Windows 程序：无需 Overwolf，无需账号。</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>下载 Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">统计</a>
       <a href="#tools">工具</a>
       <a href="#app">应用内部</a>
+      <a href="#faq">常见问题</a>
       <a href="#fair-play">公平游戏</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>自动报点地图</dt><dd>56 张地图图片，能区分 Coal Tower II 等不同布局，显示在可点击穿透的窗口中。 <a href="/zh/maps/">查看六种地图样式 →</a></dd></div>
+          <div><dt>自动时钟报点</dt><dd>来自 hens333.com 的 56 张时钟制（1–12）报点地图，可区分 Coal Tower II 等布局，显示在可点击穿透的窗口中。 <a href="/zh/maps/">查看六种地图样式 →</a></dd></div>
           <div><dt>回合计时与提醒</dt><dd>回合进行时地图下方显示计时，等待时显示匹配时间；找到大厅或血点到达上限不再增加时会响起提示音。</dd></div>
           <div><dt>得分统计</dt><dd>游戏时统计右上角的得分事件，并按类别累加：以圆环、条形或一行显示在地图旁。某一类别满分时显示 MAX。</dd></div>
           <div><dt>队友的配装</dt><dd>作为逃生者，在对局中按一次 Esc：Fog Scout 从暂停菜单读取其他逃生者的技能、道具、配件和祭品，并显示在每个人旁边。可选功能。</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 地图页面：所有报点地图按领域分组，显示每张地图的回合数和平均击杀。"></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">常见问题</h2></div>
+      <dl class="feats">
+          <div><dt>什么是时钟报点？</dt><dd>每张地图像表盘一样划分：12 点在上，6 点在下。“3 点有发电机”能让队友立刻知道去哪。Fog Scout 经许可使用 hens333.com 的社区报点地图。</dd></div>
+          <div><dt>需要 Overwolf 或账号吗？</dt><dd>不需要。Fog Scout 是独立的 Windows 安装程序。地图识别和叠加层离线运行，无需登录任何地方。</dd></div>
+          <div><dt>需要我自己选择地图吗？</dt><dd>不需要。Fog Scout 在对局开始时从横幅读取地图名称，并自动显示正确的报点地图。你也可以在“地图”页面手动显示任意地图。</dd></div>
+          <div><dt>使用它会被封号吗？</dt><dd>Fog Scout 只读取屏幕像素：不向游戏发送输入，不读取内存，不碰游戏文件。但它仍是非官方工具，未经 Behaviour Interactive 认可，使用风险自负。 <a href="#fair-play">它做什么、不做什么 →</a></dd></div>
+          <div><dt>它和其他报点叠加层有什么不同？</dt><dd>例如 Fog Companion 运行在 Overwolf 中并需要 Discord 登录。Fog Scout 是独立程序：自己找到地图，无需 Overwolf 和账号，还提供回合计时、统计数据以及配合 OBS 的录制。</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

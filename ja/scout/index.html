@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout：Dead by Daylight のコールアウトマップオーバーレイ</title>
-<meta name="description" content="Fog Scout は、マッチ開始と同時に今いる Dead by Daylight のマップのコールアウトマップを表示します。Windows 用の無料ツールで、画面に映っているものだけを読み取ります。">
-<meta property="og:title" content="Fog Scout：Dead by Daylight のコールアウトマップオーバーレイ">
-<meta property="og:description" content="Fog Scout は、マッチ開始と同時に今いる Dead by Daylight のマップのコールアウトマップを表示します。Windows 用の無料ツールで、画面に映っているものだけを読み取ります。">
+<title>Fog Scout：マップ自動認識つき Dead by Daylight 時計式コールアウトオーバーレイ</title>
+<meta name="description" content="Fog Scout はマッチ開始時に Dead by Daylight のマップを認識し、時計式コールアウトマップ（1–12）をオーバーレイで表示します。Windows 用で無料、Overwolf 不要、読み取るのは画面の内容だけです。">
+<meta property="og:title" content="Fog Scout：マップ自動認識つき Dead by Daylight 時計式コールアウトオーバーレイ">
+<meta property="og:description" content="Fog Scout はマッチ開始時に Dead by Daylight のマップを認識し、時計式コールアウトマップ（1–12）をオーバーレイで表示します。Windows 用で無料、Overwolf 不要、読み取るのは画面の内容だけです。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/ja/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">マッチが始まると、Fog Scout は画面左下のマップ名を読み取り、対応するコールアウトマップをゲームの上に表示します。ラウンドが終わるとマップは消えます。</p>
+      <p class="what">マップを自分で見つける、Dead by Daylight 用の時計式コールアウトオーバーレイ。マッチが始まると、Fog Scout は画面左下のマップ名を読み取り、12 時方式の対応するコールアウトマップをゲームの上に重ねます。ラウンドが終わるとマップは消えます。単独で動く Windows プログラム：Overwolf もアカウントも不要です。</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Fog Scout をダウンロード</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">統計</a>
       <a href="#tools">ツール</a>
       <a href="#app">アプリの中身</a>
+      <a href="#faq">よくある質問</a>
       <a href="#fair-play">フェアプレイ</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>自動コールアウトマップ</dt><dd>56 枚のマップ画像。Coal Tower II などのレイアウトも見分け、クリックが透過するウィンドウに表示します。 <a href="/ja/maps/">6 種類のマップスタイルを見る →</a></dd></div>
+          <div><dt>自動の時計式コールアウト</dt><dd>hens333.com の時計式（1–12）コールアウトマップ 56 枚。Coal Tower II のようなレイアウトも区別し、クリックが通り抜けるウィンドウに表示します。 <a href="/ja/maps/">6 種類のマップスタイルを見る →</a></dd></div>
           <div><dt>ラウンドタイマーと通知</dt><dd>ラウンド中はマップの下にタイマー、待機中はマッチング時間を表示。ロビーが見つかったときやブラッドポイントが上限で増えなくなったときに音で知らせます。</dd></div>
           <div><dt>スコアトラッカー</dt><dd>プレイ中に右上のスコアイベントを数え、カテゴリごとに合計します。マップの横にリング、バー、または1行で表示。カテゴリが満タンになると MAX と表示します。</dd></div>
           <div><dt>味方のロードアウト</dt><dd>サバイバーとしてマッチ中に一度 Esc を押すだけ：Fog Scout がポーズメニューからほかのサバイバーのパーク、アイテム、アドオン、オファリングを読み取り、それぞれの横に表示します。オプションです。</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout のマップページ：すべてのコールアウトマップをレルムごとにまとめ、マップごとのラウンド数と平均キル数を表示。"></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">よくある質問</h2></div>
+      <dl class="feats">
+          <div><dt>時計式コールアウトとは？</dt><dd>各マップを時計の文字盤のように分けます。12 が上、6 が下です。「3 時に発電機」と言えば、どこへ行くべきかチームにすぐ伝わります。Fog Scout は hens333.com のコミュニティ製コールアウトマップを許可を得て使っています。</dd></div>
+          <div><dt>Overwolf やアカウントは必要ですか？</dt><dd>いいえ。Fog Scout は単独の Windows インストーラーです。マップ認識とオーバーレイはオフラインで動き、どこにもログインしません。</dd></div>
+          <div><dt>マップは自分で選ぶ必要がありますか？</dt><dd>いいえ。Fog Scout はマッチ開始時のバナーからマップ名を読み取り、正しいコールアウトマップを自動で表示します。マップページから任意のマップを手動で表示することもできます。</dd></div>
+          <div><dt>使うと BAN されますか？</dt><dd>Fog Scout が読むのは画面のピクセルだけです。ゲームへの入力、メモリの読み取り、ゲームファイルへのアクセスは一切ありません。ただし非公式で Behaviour Interactive の承認も受けていないため、使用は自己責任です。 <a href="#fair-play">できること・しないこと →</a></dd></div>
+          <div><dt>ほかのコールアウトオーバーレイとの違いは？</dt><dd>たとえば Fog Companion は Discord ログインで Overwolf 内で動きます。Fog Scout は独立したプログラムで、マップを自分で見つけ、Overwolf もアカウントも不要。さらにラウンドタイマー、統計、OBS での録画も備えています。</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

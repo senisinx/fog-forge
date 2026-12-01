@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: Dead by Daylight map overlay with callout maps</title>
-<meta name="description" content="Fog Scout shows the Dead by Daylight callout map of the map you are on, right when the match starts. Free for Windows, it only reads what is on your screen.">
-<meta property="og:title" content="Fog Scout: Dead by Daylight map overlay with callout maps">
-<meta property="og:description" content="Fog Scout shows the Dead by Daylight callout map of the map you are on, right when the match starts. Free for Windows, it only reads what is on your screen.">
+<title>Fog Scout: Dead by Daylight clock callout overlay with automatic map detection</title>
+<meta name="description" content="Fog Scout detects the Dead by Daylight map when the match starts and shows its clock callout map (1–12) as an overlay. Free for Windows, no Overwolf, it only reads what is on your screen.">
+<meta property="og:title" content="Fog Scout: Dead by Daylight clock callout overlay with automatic map detection">
+<meta property="og:description" content="Fog Scout detects the Dead by Daylight map when the match starts and shows its clock callout map (1–12) as an overlay. Free for Windows, no Overwolf, it only reads what is on your screen.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">When a match starts, Fog Scout reads the map name at the bottom left of the screen and puts the matching callout map on top of the game. After the round the map goes away again.</p>
+      <p class="what">A Dead by Daylight clock callout overlay that finds the map by itself. When a match starts, Fog Scout reads the map name at the bottom left of the screen and puts the matching callout map with the 12-o'clock system on top of the game. After the round the map goes away again. A standalone Windows program: no Overwolf, no account.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Download Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Statistics</a>
       <a href="#tools">Tools</a>
       <a href="#app">Inside the app</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Fair play</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Automatic callout maps</dt><dd>56 map pictures, layouts like Coal Tower II told apart, in a click-through window. <a href="/maps/">See the six map styles →</a></dd></div>
+          <div><dt>Automatic clock callouts</dt><dd>56 callout maps in the clock system (1–12) from hens333.com, layouts like Coal Tower II told apart, in a click-through window. <a href="/maps/">See the six map styles →</a></dd></div>
           <div><dt>Round timer and alerts</dt><dd>A timer below the map while the round runs, the search time while you wait, and a sound when the lobby is found or your bloodpoints stop going up at the cap.</dd></div>
           <div><dt>Score tracker</dt><dd>Counts the score events at the top right while you play and adds up each category: as rings, bars or one line next to the map. A full category shows MAX.</dd></div>
           <div><dt>Teammates' loadouts</dt><dd>As a survivor, press Esc once in the match: Fog Scout reads the other survivors' perks, item, add-ons and offering from the pause menu and shows them next to each of them. Optional.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout Maps page: all callout maps grouped by realm, with rounds and average kills per map."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+      <dl class="feats">
+          <div><dt>What are clock callouts?</dt><dd>Every map is split like a clock face: 12 is the top of the map, 6 the bottom. "Gen at 3" tells your team at once where to go. Fog Scout uses the community callout maps from hens333.com, with permission.</dd></div>
+          <div><dt>Do I need Overwolf or an account?</dt><dd>No. Fog Scout is a standalone Windows installer. Map detection and the overlay work offline, without signing in anywhere.</dd></div>
+          <div><dt>Do I have to pick the map myself?</dt><dd>No. Fog Scout reads the map name from the banner at the start of the match and shows the right callout map by itself. You can still show any map by hand on the Maps page.</dd></div>
+          <div><dt>Can I get banned for it?</dt><dd>Fog Scout only reads screen pixels: no input to the game, no memory reading, no game files. It is still unofficial and not approved by Behaviour Interactive, so you use it at your own risk. <a href="#fair-play">What it does and does not do →</a></dd></div>
+          <div><dt>How is it different from other callout overlays?</dt><dd>Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

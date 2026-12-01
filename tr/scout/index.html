@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: Dead by Daylight için callout haritalı overlay</title>
-<meta name="description" content="Fog Scout, maç başlar başlamaz bulunduğun Dead by Daylight haritasının callout haritasını gösterir. Windows için ücretsiz, yalnızca ekranında olanı okur.">
-<meta property="og:title" content="Fog Scout: Dead by Daylight için callout haritalı overlay">
-<meta property="og:description" content="Fog Scout, maç başlar başlamaz bulunduğun Dead by Daylight haritasının callout haritasını gösterir. Windows için ücretsiz, yalnızca ekranında olanı okur.">
+<title>Fog Scout: Dead by Daylight için otomatik harita algılamalı saat callout overlay'i</title>
+<meta name="description" content="Fog Scout, maç başladığında Dead by Daylight haritasını algılar ve saat sistemli callout haritasını (1–12) overlay olarak gösterir. Windows için ücretsiz, Overwolf gerekmez, yalnızca ekranında olanı okur.">
+<meta property="og:title" content="Fog Scout: Dead by Daylight için otomatik harita algılamalı saat callout overlay&#x27;i">
+<meta property="og:description" content="Fog Scout, maç başladığında Dead by Daylight haritasını algılar ve saat sistemli callout haritasını (1–12) overlay olarak gösterir. Windows için ücretsiz, Overwolf gerekmez, yalnızca ekranında olanı okur.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/tr/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Maç başladığında Fog Scout ekranın sol altındaki harita adını okur ve eşleşen callout haritasını oyunun üstüne yerleştirir. Tur bitince harita yine kaybolur.</p>
+      <p class="what">Haritayı kendisi bulan, Dead by Daylight için saat sistemli bir callout overlay'i. Maç başladığında Fog Scout ekranın sol altındaki harita adını okur ve eşleşen callout haritasını 12 saat sistemiyle oyunun üstüne koyar. Raunttan sonra harita kaybolur. Bağımsız bir Windows programı: Overwolf yok, hesap yok.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Fog Scout'u indir</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">İstatistikler</a>
       <a href="#tools">Araçlar</a>
       <a href="#app">Uygulamanın içi</a>
+      <a href="#faq">SSS</a>
       <a href="#fair-play">Adil oyun</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Otomatik callout haritaları</dt><dd>56 harita görüntüsü, Coal Tower II gibi varyantlar ayırt edilir, click-through bir pencerede. <a href="/tr/maps/">Altı harita stilini gör →</a></dd></div>
+          <div><dt>Otomatik saat callout'ları</dt><dd>hens333.com'dan saat sistemli (1–12) 56 callout haritası, Coal Tower II gibi düzenler ayırt edilir, tıklamaların geçtiği bir pencerede. <a href="/tr/maps/">Altı harita stilini gör →</a></dd></div>
           <div><dt>Tur sayacı ve uyarılar</dt><dd>Tur sürerken haritanın altında bir sayaç, beklerken arama süresi, lobi bulunduğunda ya da kan puanların sınırda artmayı bıraktığında bir ses.</dd></div>
           <div><dt>Skor takibi</dt><dd>Oynarken sağ üstteki score event'leri sayar ve her kategoriyi toplar: haritanın yanında halka, çubuk ya da tek satır olarak. Dolan bir kategori MAX gösterir.</dd></div>
           <div><dt>Takım arkadaşlarının loadout'ları</dt><dd>Hayatta kalan olarak maçta bir kez Esc'ye basman yeterli: Fog Scout diğer hayatta kalanların perklerini, eşyasını, eklentilerini ve adağını duraklatma menüsünden okur ve her birinin yanında gösterir. İsteğe bağlı.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout Haritalar sayfası: diyara göre gruplanmış tüm callout haritaları, harita başına tur sayısı ve ortalama öldürme."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Sorular</h2></div>
+      <dl class="feats">
+          <div><dt>Saat callout'ları nedir?</dt><dd>Her harita bir saat kadranı gibi bölünür: 12 üst, 6 alt. "Jeneratör 3'te" takımına nereye gideceğini hemen söyler. Fog Scout, hens333.com'daki topluluk callout haritalarını izinle kullanır.</dd></div>
+          <div><dt>Overwolf'a veya bir hesaba ihtiyacım var mı?</dt><dd>Hayır. Fog Scout bağımsız bir Windows yükleyicisidir. Harita algılama ve overlay çevrimdışı çalışır, hiçbir yere giriş yapmadan.</dd></div>
+          <div><dt>Haritayı kendim mi seçmeliyim?</dt><dd>Hayır. Fog Scout maç başındaki banner'dan harita adını okur ve doğru callout haritasını kendisi gösterir. Yine de Haritalar sayfasından istediğin haritayı elle gösterebilirsin.</dd></div>
+          <div><dt>Bunun için ban yiyebilir miyim?</dt><dd>Fog Scout yalnızca ekran piksellerini okur: oyuna girdi yok, bellek okuma yok, oyun dosyası yok. Yine de resmî değildir ve Behaviour Interactive tarafından onaylanmamıştır, kullanım riski sana aittir. <a href="#fair-play">Ne yapar, ne yapmaz →</a></dd></div>
+          <div><dt>Diğer callout overlay'lerinden farkı ne?</dt><dd>Örneğin Fog Companion, Discord girişiyle Overwolf içinde çalışır. Fog Scout ise kendi başına bir programdır: haritayı kendisi bulur, Overwolf ve hesap olmadan çalışır, ayrıca raunt zamanlayıcısı, istatistikler ve OBS ile kayıt sunar.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: оверлей с callout-картами для Dead by Daylight</title>
-<meta name="description" content="Fog Scout показывает callout-карту той карты Dead by Daylight, на которой вы играете, сразу в начале матча. Бесплатно для Windows, считывает только то, что на экране.">
-<meta property="og:title" content="Fog Scout: оверлей с callout-картами для Dead by Daylight">
-<meta property="og:description" content="Fog Scout показывает callout-карту той карты Dead by Daylight, на которой вы играете, сразу в начале матча. Бесплатно для Windows, считывает только то, что на экране.">
+<title>Fog Scout: оверлей с колл-аутами по часам для Dead by Daylight с автоматическим распознаванием карты</title>
+<meta name="description" content="Fog Scout распознаёт карту Dead by Daylight в начале матча и показывает её callout-карту по часам (1–12) как оверлей. Бесплатно для Windows, без Overwolf, читает только то, что на экране.">
+<meta property="og:title" content="Fog Scout: оверлей с колл-аутами по часам для Dead by Daylight с автоматическим распознаванием карты">
+<meta property="og:description" content="Fog Scout распознаёт карту Dead by Daylight в начале матча и показывает её callout-карту по часам (1–12) как оверлей. Бесплатно для Windows, без Overwolf, читает только то, что на экране.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/ru/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Когда начинается матч, Fog Scout считывает название карты в левом нижнем углу экрана и выводит поверх игры подходящую callout-карту. После раунда карта снова исчезает.</p>
+      <p class="what">Оверлей с колл-аутами по часам для Dead by Daylight, который сам находит карту. Когда матч начинается, Fog Scout читает название карты внизу слева и кладёт поверх игры подходящую callout-карту с системой «на 12 часов». После раунда карта исчезает. Отдельная программа для Windows: без Overwolf, без аккаунта.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Скачать Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Статистика</a>
       <a href="#tools">Инструменты</a>
       <a href="#app">Внутри программы</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Честная игра</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Автоматические callout-карты</dt><dd>56 изображений карт, различает варианты вроде Coal Tower II, в окне, пропускающем клики (click-through). <a href="/ru/maps/">Посмотреть шесть стилей карт →</a></dd></div>
+          <div><dt>Автоматические колл-ауты по часам</dt><dd>56 callout-карт в системе часов (1–12) с hens333.com, варианты вроде Coal Tower II различаются, в окне, сквозь которое проходят клики. <a href="/ru/maps/">Посмотреть шесть стилей карт →</a></dd></div>
           <div><dt>Таймер раунда и оповещения</dt><dd>Таймер под картой во время раунда, время поиска, пока ты ждёшь, и звук, когда лобби найдено или очки крови перестают расти на лимите.</dd></div>
           <div><dt>Счётчик очков</dt><dd>Во время игры считает score events справа вверху и суммирует каждую категорию: кольцами, полосками или одной строкой рядом с картой. Заполненная категория показывает MAX.</dd></div>
           <div><dt>Сборки союзников</dt><dd>Играя за выжившего, нажмите Esc один раз за матч: Fog Scout считывает из меню паузы навыки, предмет, улучшения и подношение других выживших и показывает их рядом с каждым. По желанию.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Страница «Карты» в Fog Scout: все callout-карты, сгруппированные по мирам, с числом раундов и средним числом убийств на каждой карте."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Вопросы</h2></div>
+      <dl class="feats">
+          <div><dt>Что такое колл-ауты по часам?</dt><dd>Каждая карта делится как циферблат: 12 — верх, 6 — низ. «Ген на 3» сразу говорит команде, куда идти. Fog Scout использует callout-карты сообщества с hens333.com, с разрешения.</dd></div>
+          <div><dt>Нужен ли Overwolf или аккаунт?</dt><dd>Нет. Fog Scout — отдельный установщик для Windows. Распознавание карты и оверлей работают офлайн, без входа куда-либо.</dd></div>
+          <div><dt>Нужно ли выбирать карту самому?</dt><dd>Нет. Fog Scout читает название карты с баннера в начале матча и сам показывает нужную callout-карту. Любую карту всё равно можно показать вручную на странице «Карты».</dd></div>
+          <div><dt>Могут ли меня за это забанить?</dt><dd>Fog Scout читает только пиксели экрана: никакого ввода в игру, никакого чтения памяти, никаких файлов игры. Но он неофициальный и не одобрен Behaviour Interactive, так что вы используете его на свой риск. <a href="#fair-play">Что он делает и чего не делает →</a></dd></div>
+          <div><dt>Чем он отличается от других callout-оверлеев?</dt><dd>Fog Companion, например, работает внутри Overwolf со входом через Discord. Fog Scout — отдельная программа: сам находит карту, работает без Overwolf и аккаунта и вдобавок даёт таймер раунда, статистику и запись через OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

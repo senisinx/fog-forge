@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: overlay de mapas con callouts para Dead by Daylight</title>
-<meta name="description" content="Fog Scout muestra el mapa de callouts del mapa de Dead by Daylight en el que estás, justo al empezar la partida. Gratis para Windows, solo lee lo que hay en tu pantalla.">
-<meta property="og:title" content="Fog Scout: overlay de mapas con callouts para Dead by Daylight">
-<meta property="og:description" content="Fog Scout muestra el mapa de callouts del mapa de Dead by Daylight en el que estás, justo al empezar la partida. Gratis para Windows, solo lee lo que hay en tu pantalla.">
+<title>Fog Scout: overlay de callouts de reloj para Dead by Daylight con detección automática del mapa</title>
+<meta name="description" content="Fog Scout detecta el mapa de Dead by Daylight al empezar la partida y muestra su mapa de callouts de reloj (1–12) como overlay. Gratis para Windows, sin Overwolf, solo lee lo que hay en tu pantalla.">
+<meta property="og:title" content="Fog Scout: overlay de callouts de reloj para Dead by Daylight con detección automática del mapa">
+<meta property="og:description" content="Fog Scout detecta el mapa de Dead by Daylight al empezar la partida y muestra su mapa de callouts de reloj (1–12) como overlay. Gratis para Windows, sin Overwolf, solo lee lo que hay en tu pantalla.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/es/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Cuando empieza una partida, Fog Scout lee el nombre del mapa abajo a la izquierda de la pantalla y pone encima del juego el mapa de callouts correspondiente. Al acabar la ronda, el mapa desaparece.</p>
+      <p class="what">Un overlay de callouts de reloj para Dead by Daylight que encuentra el mapa solo. Al empezar una partida, Fog Scout lee el nombre del mapa abajo a la izquierda de la pantalla y pone el mapa de callouts correspondiente, con el sistema de las 12 en punto, encima del juego. Tras la ronda, el mapa desaparece. Un programa de Windows independiente: sin Overwolf, sin cuenta.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Descargar Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Estadísticas</a>
       <a href="#tools">Herramientas</a>
       <a href="#app">Dentro de la app</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Juego limpio</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Mapas de callouts automáticos</dt><dd>56 imágenes de mapas, variantes como Coal Tower II bien diferenciadas, en una ventana click-through. <a href="/es/maps/">Ver los seis estilos de mapa →</a></dd></div>
+          <div><dt>Callouts de reloj automáticos</dt><dd>56 mapas de callouts en sistema de reloj (1–12) de hens333.com, distinguiendo variantes como Coal Tower II, en una ventana que deja pasar los clics. <a href="/es/maps/">Ver los seis estilos de mapa →</a></dd></div>
           <div><dt>Temporizador y avisos</dt><dd>Un temporizador bajo el mapa durante la ronda, el tiempo de búsqueda mientras esperas y un sonido cuando se encuentra el lobby o tus puntos de sangre dejan de subir en el límite.</dd></div>
           <div><dt>Contador de puntuación</dt><dd>Cuenta los score events de arriba a la derecha mientras juegas y suma cada categoría: en anillos, barras o una línea junto al mapa. Una categoría llena muestra MAX.</dd></div>
           <div><dt>Loadouts de tus compañeros</dt><dd>Como superviviente, pulsa Esc una vez en la partida: Fog Scout lee los perks, el objeto, los accesorios y la ofrenda de los demás supervivientes en el menú de pausa y los muestra junto a cada uno. Opcional.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Mapas de Fog Scout: todos los mapas de callouts agrupados por reino, con rondas y media de muertes por mapa."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Preguntas</h2></div>
+      <dl class="feats">
+          <div><dt>¿Qué son los callouts de reloj?</dt><dd>Cada mapa se divide como la esfera de un reloj: 12 es arriba, 6 abajo. «Gen en las 3» le dice al instante a tu equipo adónde ir. Fog Scout usa los mapas de callouts de la comunidad de hens333.com, con permiso.</dd></div>
+          <div><dt>¿Necesito Overwolf o una cuenta?</dt><dd>No. Fog Scout es un instalador de Windows independiente. La detección del mapa y el overlay funcionan sin conexión y sin iniciar sesión en ningún sitio.</dd></div>
+          <div><dt>¿Tengo que elegir el mapa yo?</dt><dd>No. Fog Scout lee el nombre del mapa en el banner al inicio de la partida y muestra solo el mapa de callouts correcto. Aun así puedes mostrar cualquier mapa a mano en la página Mapas.</dd></div>
+          <div><dt>¿Me pueden banear por usarlo?</dt><dd>Fog Scout solo lee píxeles de la pantalla: nada de entradas al juego, nada de leer memoria, nada de archivos del juego. Aun así no es oficial ni está aprobado por Behaviour Interactive, así que lo usas bajo tu propio riesgo. <a href="#fair-play">Qué hace y qué no →</a></dd></div>
+          <div><dt>¿En qué se diferencia de otros overlays de callouts?</dt><dd>Fog Companion, por ejemplo, funciona dentro de Overwolf con inicio de sesión de Discord. Fog Scout es un programa propio: encuentra el mapa solo, funciona sin Overwolf ni cuenta, y además trae temporizador de ronda, estadísticas y grabaciones con OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">
