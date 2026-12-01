@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: overlay de mapas com callouts para Dead by Daylight</title>
-<meta name="description" content="O Fog Scout mostra o callout map do mapa de Dead by Daylight em que você está, assim que a partida começa. Grátis para Windows, só lê o que está na sua tela.">
-<meta property="og:title" content="Fog Scout: overlay de mapas com callouts para Dead by Daylight">
-<meta property="og:description" content="O Fog Scout mostra o callout map do mapa de Dead by Daylight em que você está, assim que a partida começa. Grátis para Windows, só lê o que está na sua tela.">
+<title>Fog Scout: overlay de callouts de relógio para Dead by Daylight com detecção automática do mapa</title>
+<meta name="description" content="O Fog Scout detecta o mapa de Dead by Daylight no início da partida e mostra o mapa de callouts de relógio (1–12) como overlay. Grátis para Windows, sem Overwolf, só lê o que está na sua tela.">
+<meta property="og:title" content="Fog Scout: overlay de callouts de relógio para Dead by Daylight com detecção automática do mapa">
+<meta property="og:description" content="O Fog Scout detecta o mapa de Dead by Daylight no início da partida e mostra o mapa de callouts de relógio (1–12) como overlay. Grátis para Windows, sem Overwolf, só lê o que está na sua tela.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/pt/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Quando uma partida começa, o Fog Scout lê o nome do mapa no canto inferior esquerdo da tela e coloca o callout map correspondente sobre o jogo. Depois da rodada, o mapa some de novo.</p>
+      <p class="what">Um overlay de callouts de relógio para Dead by Daylight que encontra o mapa sozinho. Quando uma partida começa, o Fog Scout lê o nome do mapa no canto inferior esquerdo da tela e coloca o mapa de callouts correspondente, com o sistema de 12 horas, sobre o jogo. Depois da rodada, o mapa some. Um programa de Windows independente: sem Overwolf, sem conta.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Baixar Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Estatísticas</a>
       <a href="#tools">Ferramentas</a>
       <a href="#app">Dentro do app</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Jogo limpo</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Callout maps automáticos</dt><dd>56 imagens de mapa, variações como Coal Tower II diferenciadas, em uma janela click-through. <a href="/pt/maps/">Ver os seis estilos de mapa →</a></dd></div>
+          <div><dt>Callouts de relógio automáticos</dt><dd>56 mapas de callouts no sistema de relógio (1–12) do hens333.com, variantes como Coal Tower II diferenciadas, numa janela que deixa os cliques passarem. <a href="/pt/maps/">Ver os seis estilos de mapa →</a></dd></div>
           <div><dt>Cronômetro e avisos</dt><dd>Um cronômetro abaixo do mapa durante a rodada, o tempo de busca enquanto você espera e um som quando o lobby é encontrado ou seus pontos de sangue param de subir no limite.</dd></div>
           <div><dt>Contador de pontuação</dt><dd>Conta os score events no canto superior direito enquanto você joga e soma cada categoria: em anéis, barras ou uma linha ao lado do mapa. Uma categoria cheia mostra MAX.</dd></div>
           <div><dt>Loadouts dos colegas de equipe</dt><dd>Como sobrevivente, aperte Esc uma vez na partida: o Fog Scout lê os perks, o item, os complementos e a oferenda dos outros sobreviventes no menu de pausa e os mostra ao lado de cada um. Opcional.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Mapas do Fog Scout: todos os callout maps agrupados por reino, com rodadas e média de abates por mapa."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Perguntas</h2></div>
+      <dl class="feats">
+          <div><dt>O que são callouts de relógio?</dt><dd>Cada mapa é dividido como um mostrador de relógio: 12 é em cima, 6 embaixo. “Gen às 3” diz na hora para o seu time aonde ir. O Fog Scout usa os mapas de callouts da comunidade do hens333.com, com permissão.</dd></div>
+          <div><dt>Preciso de Overwolf ou de uma conta?</dt><dd>Não. O Fog Scout é um instalador de Windows independente. A detecção do mapa e o overlay funcionam offline, sem fazer login em lugar nenhum.</dd></div>
+          <div><dt>Preciso escolher o mapa eu mesmo?</dt><dd>Não. O Fog Scout lê o nome do mapa no banner no início da partida e mostra sozinho o mapa de callouts certo. Você ainda pode mostrar qualquer mapa à mão na página Mapas.</dd></div>
+          <div><dt>Posso ser banido por usar?</dt><dd>O Fog Scout só lê pixels da tela: nenhuma entrada para o jogo, nenhuma leitura de memória, nenhum arquivo do jogo. Mesmo assim ele não é oficial nem aprovado pela Behaviour Interactive, então você usa por sua conta e risco. <a href="#fair-play">O que ele faz e o que não faz →</a></dd></div>
+          <div><dt>Qual a diferença para outros overlays de callouts?</dt><dd>O Fog Companion, por exemplo, roda dentro do Overwolf com login do Discord. O Fog Scout é um programa próprio: encontra o mapa sozinho, funciona sem Overwolf e sem conta, e ainda traz timer da rodada, estatísticas e gravações com OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: overlay delle mappe con callout per Dead by Daylight</title>
-<meta name="description" content="Fog Scout mostra la mappa dei callout della mappa di Dead by Daylight in cui ti trovi, appena inizia la partita. Gratuito per Windows, legge solo ciò che è sullo schermo.">
-<meta property="og:title" content="Fog Scout: overlay delle mappe con callout per Dead by Daylight">
-<meta property="og:description" content="Fog Scout mostra la mappa dei callout della mappa di Dead by Daylight in cui ti trovi, appena inizia la partita. Gratuito per Windows, legge solo ciò che è sullo schermo.">
+<title>Fog Scout: overlay di callout a orologio per Dead by Daylight con riconoscimento automatico della mappa</title>
+<meta name="description" content="Fog Scout riconosce la mappa di Dead by Daylight all&#x27;inizio della partita e mostra la sua mappa dei callout a orologio (1–12) come overlay. Gratis per Windows, senza Overwolf, legge solo ciò che è sullo schermo.">
+<meta property="og:title" content="Fog Scout: overlay di callout a orologio per Dead by Daylight con riconoscimento automatico della mappa">
+<meta property="og:description" content="Fog Scout riconosce la mappa di Dead by Daylight all&#x27;inizio della partita e mostra la sua mappa dei callout a orologio (1–12) come overlay. Gratis per Windows, senza Overwolf, legge solo ciò che è sullo schermo.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/it/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Quando inizia una partita, Fog Scout legge il nome della mappa in basso a sinistra dello schermo e mette sopra il gioco la mappa dei callout corrispondente. Dopo il round la mappa sparisce.</p>
+      <p class="what">Un overlay di callout a orologio per Dead by Daylight che trova la mappa da solo. All'inizio di una partita Fog Scout legge il nome della mappa in basso a sinistra e mette sopra il gioco la mappa dei callout corrispondente, con il sistema delle 12. Dopo il round la mappa sparisce. Un programma Windows a sé: senza Overwolf, senza account.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Scarica Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Statistiche</a>
       <a href="#tools">Strumenti</a>
       <a href="#app">Dentro l’app</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Fair play</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Mappe dei callout automatiche</dt><dd>56 immagini di mappe, varianti come Coal Tower II distinte correttamente, in una finestra click-through. <a href="/it/maps/">Vedi i sei stili di mappa →</a></dd></div>
+          <div><dt>Callout a orologio automatici</dt><dd>56 mappe dei callout nel sistema a orologio (1–12) da hens333.com, varianti come Coal Tower II distinte, in una finestra attraversabile dai clic. <a href="/it/maps/">Vedi i sei stili di mappa →</a></dd></div>
           <div><dt>Timer del round e avvisi</dt><dd>Un timer sotto la mappa durante il round, il tempo di ricerca mentre aspetti e un suono quando la lobby è trovata o i tuoi punti sangue smettono di salire al limite.</dd></div>
           <div><dt>Contatore del punteggio</dt><dd>Conta gli score event in alto a destra mentre giochi e somma ogni categoria: come anelli, barre o una riga accanto alla mappa. Una categoria piena mostra MAX.</dd></div>
           <div><dt>Loadout dei compagni</dt><dd>Da sopravvissuto basta premere Esc una volta in partita: Fog Scout legge perk, oggetto, add-on e offerta degli altri sopravvissuti dal menu di pausa e li mostra accanto a ciascuno. Opzionale.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Pagina Mappe di Fog Scout: tutte le mappe dei callout raggruppate per reame, con round e media di uccisioni per mappa."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Domande</h2></div>
+      <dl class="feats">
+          <div><dt>Cosa sono i callout a orologio?</dt><dd>Ogni mappa è divisa come il quadrante di un orologio: 12 è in alto, 6 in basso. «Gen alle 3» dice subito alla tua squadra dove andare. Fog Scout usa le mappe dei callout della community di hens333.com, con permesso.</dd></div>
+          <div><dt>Mi servono Overwolf o un account?</dt><dd>No. Fog Scout è un installer Windows a sé. Riconoscimento della mappa e overlay funzionano offline, senza accedere da nessuna parte.</dd></div>
+          <div><dt>Devo scegliere io la mappa?</dt><dd>No. Fog Scout legge il nome della mappa dal banner all'inizio della partita e mostra da solo la mappa dei callout giusta. Puoi comunque mostrare qualsiasi mappa a mano nella pagina Mappe.</dd></div>
+          <div><dt>Posso essere bannato?</dt><dd>Fog Scout legge solo i pixel dello schermo: nessun input al gioco, nessuna lettura della memoria, nessun file del gioco. Resta però non ufficiale e non approvato da Behaviour Interactive, quindi lo usi a tuo rischio. <a href="#fair-play">Cosa fa e cosa non fa →</a></dd></div>
+          <div><dt>In cosa è diverso dagli altri overlay di callout?</dt><dd>Fog Companion, per esempio, gira dentro Overwolf con accesso Discord. Fog Scout è un programma a sé: trova la mappa da solo, funziona senza Overwolf e senza account, e in più porta timer del round, statistiche e registrazioni con OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: nakładka z mapą calloutów do Dead by Daylight</title>
-<meta name="description" content="Fog Scout pokazuje mapę calloutów mapy Dead by Daylight, na której grasz, zaraz po starcie meczu. Darmowy dla Windows, czyta tylko to, co jest na ekranie.">
-<meta property="og:title" content="Fog Scout: nakładka z mapą calloutów do Dead by Daylight">
-<meta property="og:description" content="Fog Scout pokazuje mapę calloutów mapy Dead by Daylight, na której grasz, zaraz po starcie meczu. Darmowy dla Windows, czyta tylko to, co jest na ekranie.">
+<title>Fog Scout: nakładka z calloutami zegarowymi do Dead by Daylight z automatycznym rozpoznawaniem mapy</title>
+<meta name="description" content="Fog Scout rozpoznaje mapę Dead by Daylight na początku meczu i pokazuje jej mapę calloutów zegarowych (1–12) jako nakładkę. Za darmo na Windows, bez Overwolfa, czyta tylko to, co jest na ekranie.">
+<meta property="og:title" content="Fog Scout: nakładka z calloutami zegarowymi do Dead by Daylight z automatycznym rozpoznawaniem mapy">
+<meta property="og:description" content="Fog Scout rozpoznaje mapę Dead by Daylight na początku meczu i pokazuje jej mapę calloutów zegarowych (1–12) jako nakładkę. Za darmo na Windows, bez Overwolfa, czyta tylko to, co jest na ekranie.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/pl/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Gdy mecz się zaczyna, Fog Scout odczytuje nazwę mapy w lewym dolnym rogu ekranu i nakłada na grę pasującą mapę calloutów. Po rundzie mapa znika.</p>
+      <p class="what">Nakładka z calloutami zegarowymi do Dead by Daylight, która sama znajduje mapę. Gdy mecz się zaczyna, Fog Scout odczytuje nazwę mapy w lewym dolnym rogu ekranu i nakłada na grę pasującą mapę calloutów w systemie godziny 12. Po rundzie mapa znika. Samodzielny program na Windows: bez Overwolfa, bez konta.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Pobierz Fog Scout</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Statystyki</a>
       <a href="#tools">Narzędzia</a>
       <a href="#app">Wewnątrz aplikacji</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Fair play</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Automatyczne mapy calloutów</dt><dd>56 obrazów map, warianty takie jak Coal Tower II są rozróżniane, w oknie click-through. <a href="/pl/maps/">Zobacz sześć stylów map →</a></dd></div>
+          <div><dt>Automatyczne callouty zegarowe</dt><dd>56 map calloutów w systemie zegarowym (1–12) z hens333.com, warianty jak Coal Tower II rozróżniane, w oknie, przez które przechodzą kliknięcia. <a href="/pl/maps/">Zobacz sześć stylów map →</a></dd></div>
           <div><dt>Licznik rundy i alerty</dt><dd>Licznik pod mapą w trakcie rundy, czas szukania, gdy czekasz, i dźwięk, gdy lobby zostanie znalezione albo twoje punkty krwi przestaną rosnąć na limicie.</dd></div>
           <div><dt>Licznik punktów</dt><dd>Liczy score eventy w prawym górnym rogu podczas gry i sumuje każdą kategorię: jako pierścienie, paski lub jedną linię obok mapy. Pełna kategoria pokazuje MAX.</dd></div>
           <div><dt>Loadouty współgraczy</dt><dd>Jako ocalały wystarczy raz nacisnąć Esc w meczu: Fog Scout odczytuje z menu pauzy perki, przedmiot, dodatki i ofiarę pozostałych ocalałych i pokazuje je obok każdego z nich. Opcjonalnie.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Strona Maps w Fog Scout: wszystkie mapy calloutów pogrupowane według krain, z rundami i średnią zabójstw na mapę."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Pytania</h2></div>
+      <dl class="feats">
+          <div><dt>Czym są callouty zegarowe?</dt><dd>Każda mapa jest podzielona jak tarcza zegara: 12 to góra, 6 dół. „Gen na 3” od razu mówi drużynie, dokąd iść. Fog Scout korzysta z społecznościowych map calloutów z hens333.com, za zgodą.</dd></div>
+          <div><dt>Czy potrzebuję Overwolfa albo konta?</dt><dd>Nie. Fog Scout to samodzielny instalator na Windows. Rozpoznawanie mapy i nakładka działają offline, bez logowania gdziekolwiek.</dd></div>
+          <div><dt>Czy muszę sam wybierać mapę?</dt><dd>Nie. Fog Scout odczytuje nazwę mapy z banera na początku meczu i sam pokazuje właściwą mapę calloutów. Mimo to możesz ręcznie pokazać dowolną mapę na stronie Mapy.</dd></div>
+          <div><dt>Czy mogę za to dostać bana?</dt><dd>Fog Scout czyta tylko piksele ekranu: żadnych wejść do gry, żadnego czytania pamięci, żadnych plików gry. Nadal jest jednak nieoficjalny i niezatwierdzony przez Behaviour Interactive, więc używasz go na własne ryzyko. <a href="#fair-play">Co robi, a czego nie →</a></dd></div>
+          <div><dt>Czym różni się od innych nakładek z calloutami?</dt><dd>Fog Companion działa na przykład w Overwolfie z logowaniem przez Discorda. Fog Scout to osobny program: sam znajduje mapę, działa bez Overwolfa i konta, a do tego ma timer rundy, statystyki i nagrywanie z OBS.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">

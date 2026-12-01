@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fog Scout: Map-Overlay mit Callout-Maps für Dead by Daylight</title>
-<meta name="description" content="Fog Scout zeigt die Callout-Map der Dead-by-Daylight-Map, auf der du bist, sobald das Match startet. Kostenlos für Windows, liest nur, was auf deinem Bildschirm ist.">
-<meta property="og:title" content="Fog Scout: Map-Overlay mit Callout-Maps für Dead by Daylight">
-<meta property="og:description" content="Fog Scout zeigt die Callout-Map der Dead-by-Daylight-Map, auf der du bist, sobald das Match startet. Kostenlos für Windows, liest nur, was auf deinem Bildschirm ist.">
+<title>Fog Scout: Clock-Callout-Overlay für Dead by Daylight mit automatischer Map-Erkennung</title>
+<meta name="description" content="Fog Scout erkennt die Dead-by-Daylight-Map beim Matchstart und zeigt ihre Clock-Callout-Map (1–12) als Overlay. Kostenlos für Windows, ohne Overwolf, liest nur, was auf deinem Bildschirm ist.">
+<meta property="og:title" content="Fog Scout: Clock-Callout-Overlay für Dead by Daylight mit automatischer Map-Erkennung">
+<meta property="og:description" content="Fog Scout erkennt die Dead-by-Daylight-Map beim Matchstart und zeigt ihre Clock-Callout-Map (1–12) als Overlay. Kostenlos für Windows, ohne Overwolf, liest nur, was auf deinem Bildschirm ist.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fogforge.app/de/scout/">
 <meta property="og:image" content="https://fogforge.app/img/og.jpg?v=7">
@@ -82,7 +82,7 @@
   <div class="wrap page-head">
     <div>
       <div class="tool-head"><img src="/tools/icons/fog-scout.svg" alt="" width="64" height="64"><h1>Fog Scout</h1></div>
-      <p class="what">Wenn ein Match startet, liest Fog Scout den Map-Namen unten links auf dem Bildschirm und legt die passende Callout-Map über das Spiel. Nach der Runde verschwindet die Map wieder.</p>
+      <p class="what">Ein Clock-Callout-Overlay für Dead by Daylight, das die Map selbst findet. Wenn ein Match startet, liest Fog Scout den Map-Namen unten links und legt die passende Callout-Map mit dem 12-Uhr-System über das Spiel. Nach der Runde verschwindet sie wieder. Ein eigenständiges Windows-Programm: ohne Overwolf, ohne Konto.</p>
       <div class="ctas">
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Fog Scout herunterladen</a>
         <a class="btn ghost" href="https://github.com/senisinx/fog-scout">GitHub</a>
@@ -102,6 +102,7 @@
       <a href="#statistics">Statistiken</a>
       <a href="#tools">Werkzeuge</a>
       <a href="#app">Ein Blick in die App</a>
+      <a href="#faq">FAQ</a>
       <a href="#fair-play">Fair Play</a>
     </div>
   </nav>
@@ -114,7 +115,7 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Automatische Callout-Maps</dt><dd>56 Map-Bilder, Varianten wie Coal Tower II werden unterschieden, in einem Click-through-Fenster. <a href="/de/maps/">Die sechs Map-Stile ansehen →</a></dd></div>
+          <div><dt>Automatische Clock-Callouts</dt><dd>56 Callout-Maps im Uhr-System (1–12) von hens333.com, Layouts wie Coal Tower II unterschieden, in einem klickdurchlässigen Fenster. <a href="/de/maps/">Die sechs Map-Stile ansehen →</a></dd></div>
           <div><dt>Rundentimer und Hinweise</dt><dd>Ein Timer unter der Map, solange die Runde läuft, die Suchzeit, während du wartest, und ein Ton, wenn die Lobby gefunden ist oder deine Blutpunkte am Limit nicht mehr steigen.</dd></div>
           <div><dt>Score-Tracker</dt><dd>Zählt beim Spielen die Score-Events oben rechts und rechnet jede Kategorie zusammen: als Ringe, Balken oder eine Zeile neben der Map. Eine volle Kategorie zeigt MAX.</dd></div>
           <div><dt>Loadouts der Mitspieler</dt><dd>Als Survivor reicht im Match einmal Esc: Fog Scout liest Perks, Item, Add-ons und Opfergabe der anderen Survivor aus dem Pausenmenü und zeigt sie neben jedem von ihnen. Optional.</dd></div>
@@ -208,6 +209,17 @@
         </div>
         <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Seite Maps: alle Callout-Maps nach Reich gruppiert, mit Runden und durchschnittlichen Kills pro Map."></div>
       </div>
+    </section>
+
+    <section class="sec" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Fragen</h2></div>
+      <dl class="feats">
+          <div><dt>Was sind Clock-Callouts?</dt><dd>Jede Map wird wie ein Zifferblatt aufgeteilt: 12 ist oben, 6 unten. „Gen auf 3“ sagt deinem Team sofort, wohin. Fog Scout nutzt die Community-Callout-Maps von hens333.com, mit Erlaubnis.</dd></div>
+          <div><dt>Brauche ich Overwolf oder ein Konto?</dt><dd>Nein. Fog Scout ist ein eigenständiger Windows-Installer. Map-Erkennung und Overlay laufen offline, ohne irgendwo anzumelden.</dd></div>
+          <div><dt>Muss ich die Map selbst auswählen?</dt><dd>Nein. Fog Scout liest den Map-Namen aus dem Banner beim Matchstart und zeigt selbst die richtige Callout-Map. Du kannst jede Map trotzdem von Hand auf der Seite Maps zeigen.</dd></div>
+          <div><dt>Kann ich dafür gebannt werden?</dt><dd>Fog Scout liest nur Bildschirmpixel: keine Eingaben ans Spiel, kein Speicherlesen, keine Spieldateien. Es bleibt aber inoffiziell und ist von Behaviour Interactive nicht genehmigt, die Nutzung ist also auf eigenes Risiko. <a href="#fair-play">Was es tut und was nicht →</a></dd></div>
+          <div><dt>Was ist anders als bei anderen Callout-Overlays?</dt><dd>Fog Companion zum Beispiel läuft in Overwolf mit Discord-Anmeldung. Fog Scout ist ein eigenes Programm: Es findet die Map selbst, läuft ohne Overwolf und Konto und bringt zusätzlich Rundentimer, Statistik und Aufnahmen mit OBS mit.</dd></div>
+      </dl>
     </section>
 
     <section class="sec" id="fair-play" aria-labelledby="h-fair">
