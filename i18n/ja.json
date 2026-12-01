@@ -362,5 +362,7 @@
   "Fog Scout only reads screen pixels: no input to the game, no memory reading, no game files. It is still unofficial and not approved by Behaviour Interactive, so you use it at your own risk.": "Fog Scout が読むのは画面のピクセルだけです。ゲームへの入力、メモリの読み取り、ゲームファイルへのアクセスは一切ありません。ただし非公式で Behaviour Interactive の承認も受けていないため、使用は自己責任です。",
   "What it does and does not do →": "できること・しないこと →",
   "How is it different from other callout overlays?": "ほかのコールアウトオーバーレイとの違いは？",
-  "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "たとえば Fog Companion は Discord ログインで Overwolf 内で動きます。Fog Scout は独立したプログラムで、マップを自分で見つけ、Overwolf もアカウントも不要。さらにラウンドタイマー、統計、OBS での録画も備えています。"
+  "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "たとえば Fog Companion は Discord ログインで Overwolf 内で動きます。Fog Scout は独立したプログラムで、マップを自分で見つけ、Overwolf もアカウントも不要。さらにラウンドタイマー、統計、OBS での録画も備えています。",
+  "Which display mode does Fog Scout need?": "Fog Scout にはどの表示モードが必要ですか？",
+  "Windowed Fullscreen works best. Windowed works too: the map then sits next to the game window if there is room on the monitor. In exclusive Fullscreen, Windows cannot show a window on top of the game, so the map stays hidden.": "ウィンドウ化フルスクリーンが最適です。ウィンドウモードでも動きます。モニターに余白があれば、マップはゲームウィンドウの横に表示されます。排他的フルスクリーンでは Windows がゲームの上にウィンドウを表示できないため、マップは表示されません。"
 }
