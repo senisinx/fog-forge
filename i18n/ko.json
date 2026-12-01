@@ -163,7 +163,6 @@
   "Hidden information. The callout map is a static community map, with no generators or positions. Teammates' loadouts come from the pause menu, where the game shows them to you.": "숨겨진 정보. 콜아웃 맵은 정적인 커뮤니티 맵이며, 발전기나 위치 정보가 없습니다. 팀원의 로드아웃은 게임이 직접 보여 주는 일시정지 메뉴에서 읽습니다.",
   "Changes": "변경하는 것",
   "Only if you use the server region feature: the Windows hosts file, which \"Allow all\" puts back.": "서버 지역 기능을 사용할 때만: Windows hosts 파일. ‘Allow all’로 원래대로 돌아갑니다.",
-  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Set DBD to Windowed Fullscreen.": "서명되지 않음: SmartScreen에서 ‘추가 정보’, 이어서 ‘실행’을 누르세요. 관리자 권한을 한 번 요청합니다. DBD를 ‘창 모드 전체 화면’으로 설정하세요.",
   "Fog Translate translates the Dead by Daylight chat while you play, from any script, in a small window above the chat. Free for Windows.": "Fog Translate는 플레이하는 동안 Dead by Daylight 채팅을 어떤 문자든 번역해 채팅 위의 작은 창에 보여줍니다. Windows용 무료 도구입니다.",
   "Translates the Dead by Daylight chat while you play. It reads any script, including Cyrillic, Korean, Japanese and Chinese, and shows the translation in a small click-through window on top of the game.": "플레이 중 Dead by Daylight 채팅을 번역합니다. 키릴 문자, 한국어, 일본어, 중국어를 포함한 모든 문자를 읽고, 게임 위에 클릭이 통과되는 작은 창으로 번역을 보여줍니다.",
   "Game chat": "게임 채팅",
@@ -363,6 +362,7 @@
   "What it does and does not do →": "하는 일과 하지 않는 일 →",
   "How is it different from other callout overlays?": "다른 콜아웃 오버레이와 무엇이 다른가요?",
   "Fog Companion, for example, runs inside Overwolf with a Discord sign-in. Fog Scout is a program of its own: it finds the map by itself, works without Overwolf and an account, and also brings a round timer, statistics and recordings with OBS.": "예를 들어 Fog Companion은 Discord 로그인으로 Overwolf 안에서 실행됩니다. Fog Scout는 독립 프로그램으로, 맵을 스스로 찾고 Overwolf와 계정 없이 작동하며, 라운드 타이머, 통계, OBS 녹화까지 제공합니다.",
-  "Which display mode does Fog Scout need?": "Fog Scout에는 어떤 디스플레이 모드가 필요한가요?",
-  "Windowed Fullscreen works best. Windowed works too: the map then sits next to the game window if there is room on the monitor. In exclusive Fullscreen, Windows cannot show a window on top of the game, so the map stays hidden.": "창 모드 전체 화면이 가장 좋습니다. 창 모드도 됩니다. 모니터에 공간이 있으면 맵이 게임 창 옆에 표시됩니다. 독점 전체 화면에서는 Windows가 게임 위에 창을 띄울 수 없어 맵이 보이지 않습니다."
+  "Does it work in Fullscreen, Windowed Fullscreen and Windowed?": "전체 화면, 창 모드 전체 화면, 창 모드에서 모두 작동하나요?",
+  "Yes, in every display mode of Dead by Daylight. In Windowed, the map sits next to the game window if there is room on the monitor.": "네, Dead by Daylight의 모든 디스플레이 모드에서 작동합니다. 창 모드에서는 모니터에 공간이 있으면 맵이 게임 창 옆에 표시됩니다.",
+  "Not signed: SmartScreen shows \"More info\", then \"Run anyway\". Asks for administrator rights once. Works in every DBD display mode.": "서명되지 않음: SmartScreen에서 ‘추가 정보’, 이어서 ‘실행’을 누르세요. 관리자 권한을 한 번 요청합니다. DBD의 모든 디스플레이 모드에서 작동합니다."
 }
