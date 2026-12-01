@@ -1,0 +1,185 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}#hud{position:absolute;left:0;top:0}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<canvas id="hud"></canvas>
+<script type="module">
+// fogforge.app/emberwrit/: a rebuild of the Emberwrit combat prototype (step 4) from its C++ source: arena, player, practice enemy, HUD.
+// Unreal units are cm; Unreal X forward, Y right, Z up. Three: x = UE X, y = UE Z, z = UE Y.
+import * as THREE from 'three';
+const P = new URLSearchParams(location.search);
+const shot = P.get('shot') || 'duel';
+const W = +P.get('w') || 1600, H = +P.get('h') || 900;
+const D = Math.PI / 180;
+const ue = (x, y, z) => new THREE.Vector3(x, z, y);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+
+// Sky: a simple gradient standing in for Unreal's sky atmosphere with a low sun.
+const sky = new THREE.Mesh(new THREE.SphereGeometry(50000, 32, 16), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false,
+  uniforms: { sun: { value: new THREE.Vector3() } },
+  vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
+  fragmentShader: `varying vec3 v; uniform vec3 sun;
+    void main(){ float h = clamp(v.y, -0.2, 1.); vec3 zen = vec3(0.10,0.22,0.55); vec3 hor = vec3(0.62,0.66,0.72);
+      vec3 c = mix(hor, zen, pow(max(h,0.),0.55)); float s = max(dot(normalize(v), -sun),0.);
+      c += vec3(1.0,0.62,0.3)*pow(s,8.)*0.55 + vec3(1.,0.85,0.6)*pow(s,600.)*4.; if (h<0.) c = mix(c, vec3(0.2,0.21,0.23), -h*5.);
+      gl_FragColor = vec4(c,1.); }`
+}));
+scene.add(sky);
+
+// Sun: pitch -28, yaw 35, intensity 6 lux in Unreal; warm because it is low.
+const sunDirUE = new THREE.Vector3(Math.cos(28 * D) * Math.cos(35 * D), Math.cos(28 * D) * Math.sin(35 * D), -Math.sin(28 * D));
+const sunDir = ue(sunDirUE.x, sunDirUE.y, sunDirUE.z).normalize();
+sky.material.uniforms.sun.value.copy(sunDir);
+const sun = new THREE.DirectionalLight(0xffe2c0, 3.2);
+sun.position.copy(sunDir.clone().multiplyScalar(-4000)); sun.target.position.set(0, 0, 0);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, { left: -2000, right: 2000, top: 2000, bottom: -2000, near: 10, far: 9000 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 1.5;
+scene.add(sun, sun.target);
+scene.add(new THREE.HemisphereLight(0xb9c3cf, 0x4a4844, 1.1));
+
+const lin = (r, g, b) => new THREE.Color().setRGB(r, g, b);
+const mat = (c, rough = 0.85) => new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 });
+function box(parent, pos, size, color) {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(size.x, size.z, size.y), mat(color));
+  m.position.copy(ue(pos.x, pos.y, pos.z)); m.castShadow = m.receiveShadow = true; parent.add(m); return m;
+}
+const v = (x, y, z) => ({ x, y, z });
+
+// Arena (EmberwritArena.cpp)
+const FLOOR = lin(0.22, 0.24, 0.27), WALL = lin(0.12, 0.13, 0.15), PILLAR = lin(0.40, 0.42, 0.45);
+box(scene, v(0, 0, -50), v(3000, 3000, 100), FLOOR);
+box(scene, v(1525, 0, 150), v(50, 3100, 300), WALL);
+box(scene, v(-1525, 0, 150), v(50, 3100, 300), WALL);
+box(scene, v(0, 1525, 150), v(3100, 50, 300), WALL);
+box(scene, v(0, -1525, 150), v(3100, 50, 300), WALL);
+for (const [x, y] of [[700, 700], [700, -700], [-700, 700], [-700, -700]]) box(scene, v(x, y, 150), v(100, 100, 300), PILLAR);
+box(scene, v(0, 1100, 50), v(400, 100, 100), PILLAR);
+// Ground beyond the walls so the horizon is not empty.
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(60000, 60000), mat(lin(0.16, 0.17, 0.18)));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -100; ground.receiveShadow = true; scene.add(ground);
+
+// A weapon pose in Unreal is a rotator (pitch up, yaw right) on a pivot; the blade points along the pivot's X.
+function pivotRot(pitch, yaw) {
+  // UE: yaw around Z (right-handed in UE's left-handed space = clockwise seen from above), then pitch.
+  const dir = new THREE.Vector3(Math.cos(pitch * D) * Math.cos(yaw * D), Math.cos(pitch * D) * Math.sin(yaw * D), Math.sin(pitch * D));
+  return dir;
+}
+function actor(x, y, yaw) {
+  const g = new THREE.Group(); g.position.copy(ue(x, y, 90)); g.rotation.y = -yaw * D; scene.add(g); return g;
+}
+function local(g, x, y, z) { return ue(x, y, z); }
+function cylinder(g, sx, sz, z, color) {
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(50 * sx, 50 * sx, 100 * sz, 48), mat(color, 0.8));
+  m.position.copy(ue(0, 0, z)); m.castShadow = m.receiveShadow = true; g.add(m); return m;
+}
+function weapon(g, pivot, pitch, yaw, len, thick, offset, color, rough) {
+  const p = new THREE.Group(); p.position.copy(ue(pivot.x, pivot.y, pivot.z)); g.add(p);
+  const d = pivotRot(pitch, yaw); const dir = ue(d.x, d.y, d.z).normalize();
+  const m = new THREE.Mesh(new THREE.BoxGeometry(len, thick, thick), mat(color, rough));
+  m.castShadow = true; m.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), dir);
+  m.position.copy(dir.clone().multiplyScalar(offset)); p.add(m); return { p, m, tip: dir.clone().multiplyScalar(offset + len / 2) };
+}
+
+// Player (EmberwritCharacter.cpp): dark cylinder, amber front marker, 1.1 m blade.
+function player(x, y, yaw, sword, color = lin(0.10, 0.12, 0.16)) {
+  const g = actor(x, y, yaw);
+  cylinder(g, 0.7, 1.7, -5, color);
+  const fm = new THREE.Mesh(new THREE.BoxGeometry(30, 15, 15), mat(lin(0.90, 0.60, 0.15), 0.6));
+  fm.position.copy(ue(38, 0, 40)); fm.castShadow = true; g.add(fm);
+  weapon(g, v(20, 0, 35), sword[0], sword[1], 110, 6, 75, lin(0.75, 0.78, 0.82), 0.35);
+  return g;
+}
+// Practice enemy (EmberwritTrainingDummy.cpp): body, head, thick 1 m club.
+function dummy(x, y, yaw, club, color = lin(0.55, 0.52, 0.48)) {
+  const g = actor(x, y, yaw);
+  cylinder(g, 0.75, 1.4, -20, color);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(20, 32, 16), mat(color, 0.8));
+  head.position.copy(ue(0, 0, 70)); head.castShadow = true; g.add(head);
+  weapon(g, v(20, 0, 35), club[0], club[1], 100, 12, 70, lin(0.20, 0.16, 0.12), 0.9);
+  return g;
+}
+const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+const SWORD_REST = [-65, 25], CLUB_REST = [-70, 20], CLUB_WINDUP = [95, 0], CLUB_END = [-40, 0];
+const SWING1 = [[15, 95], [-5, -80]];
+
+// Camera: spring arm behind the control rotation, socket offset (0, 45, 60), horizontal FOV 80.
+const camera = new THREE.PerspectiveCamera(2 * Math.atan(Math.tan(40 * D) / (W / H)) / D, W / H, 5, 100000);
+function armCamera(px, py, yaw, pitch, arm = 380) {
+  const f = new THREE.Vector3(Math.cos(pitch * D) * Math.cos(yaw * D), Math.cos(pitch * D) * Math.sin(yaw * D), Math.sin(pitch * D));
+  const r = new THREE.Vector3(-Math.sin(yaw * D), Math.cos(yaw * D), 0);
+  const u = new THREE.Vector3().crossVectors(r, f).multiplyScalar(-1); // UE up relative to the view
+  const piv = new THREE.Vector3(px, py, 90);
+  const pos = piv.clone().addScaledVector(f, -arm).addScaledVector(r, 45).addScaledVector(new THREE.Vector3(0, 0, 1), 60);
+  camera.position.copy(ue(pos.x, pos.y, pos.z));
+  const t = pos.clone().addScaledVector(f, 1000);
+  camera.lookAt(ue(t.x, t.y, t.z));
+}
+
+let lock = null, bars = [], playerHealth = 1, hint = true;
+const face = (x, y) => Math.atan2(0 - y, 600 - x) / D;
+if (shot === 'duel') {
+  // Locked on, the enemy raises its club: the windup you have to read.
+  const px = 300, py = -110, yw = face(px, py);
+  player(px, py, yw, SWORD_REST);
+  dummy(600, 0, yw + 180, lerp(CLUB_REST, CLUB_WINDUP, 0.9));
+  armCamera(px, py, yw - 17, -18, 380);
+  lock = ue(600, 0, 120); bars = [{ p: ue(600, 0, 215), f: 0.72 }]; playerHealth = 0.8;
+} else if (shot === 'strike') {
+  // A hit lands: the enemy flashes ember orange instead of bleeding.
+  const px = 470, py = -40, yw = face(px, py);
+  player(px, py, yw, lerp(SWING1[0], SWING1[1], 0.5));
+  dummy(600, 0, yw + 180, lerp(CLUB_END, CLUB_REST, 0.4), lin(1.0, 0.55, 0.15));
+  armCamera(px, py, yw + 62, -20, 320);
+  lock = ue(600, 0, 120); bars = [{ p: ue(600, 0, 215), f: 0.35 }]; playerHealth = 0.8;
+} else if (shot === 'dodge') {
+  // The club comes down, the player has stepped aside: a short dodge with a moment of invulnerability.
+  const px = 480, py = -190, yw = face(px, py);
+  player(px, py, yw, SWORD_REST);
+  dummy(600, 0, face(480, -40) + 180, lerp(CLUB_WINDUP, CLUB_END, 0.62));
+  armCamera(px, py, yw - 24, -17, 360);
+  lock = ue(600, 0, 120); bars = [{ p: ue(600, 0, 215), f: 0.55 }]; playerHealth = 0.6;
+} else if (shot === 'arena') {
+  player(0, 0, 0, SWORD_REST);
+  dummy(600, 0, 180, CLUB_REST);
+  camera.position.copy(ue(-2500, -1900, 2600)); camera.lookAt(ue(120, 60, -100));
+  camera.fov = 40; camera.updateProjectionMatrix();
+  hint = false;
+}
+
+renderer.render(scene, camera);
+
+// HUD (EmberwritPrototypeHUD.cpp), drawn the way Unreal's canvas draws it.
+const hud = document.getElementById('hud'); hud.width = W; hud.height = H;
+const c = hud.getContext('2d');
+const k = H / 1080; // the HUD uses pixel sizes; scale them as on a 1080p screen
+const proj = p => { const q = p.clone().project(camera); return { x: (q.x + 1) / 2 * W, y: (1 - q.y) / 2 * H, ok: q.z < 1 }; };
+if (lock) {
+  const s = proj(lock), z = 12 * k; c.strokeStyle = 'rgb(255,225,124)'; c.lineWidth = 3 * k;
+  c.beginPath(); c.moveTo(s.x, s.y - z); c.lineTo(s.x + z, s.y); c.lineTo(s.x, s.y + z); c.lineTo(s.x - z, s.y); c.closePath(); c.stroke();
+}
+for (const b of bars) {
+  const s = proj(b.p), bw = 90 * k, bh = 8 * k, x = s.x - bw / 2, y = s.y;
+  c.fillStyle = 'rgba(0,0,0,.7)'; c.fillRect(x - 2 * k, y - 2 * k, bw + 4 * k, bh + 4 * k);
+  c.fillStyle = 'rgb(231,137,104)'; c.fillRect(x, y, bw * b.f, bh);
+}
+if (hint) {
+  const x = 24 * k, y = H - 136 * k, bw = 260 * k, bh = 16 * k;
+  c.fillStyle = 'rgba(0,0,0,.7)'; c.fillRect(x - 3 * k, y - 3 * k, bw + 6 * k, bh + 6 * k);
+  c.fillStyle = 'rgb(225,124,108)'; c.fillRect(x, y, bw * playerHealth, bh);
+  c.fillStyle = 'rgb(246,243,237)'; c.font = `${Math.round(19 * k)}px Roboto, "DejaVu Sans", sans-serif`; c.textBaseline = 'top';
+  c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowOffsetX = c.shadowOffsetY = 1;
+  c.fillText('Ausweichen: Leertaste / B', x, H - 100 * k);
+  c.fillText('Angriff: linke Maustaste / RB     Anvisieren: mittlere Maustaste / rechten Stick druecken', x, H - 72 * k);
+  c.fillText('Bewegen: WASD / linker Stick     Kamera: Maus / rechter Stick     Pause: P / Menue-Taste', x, H - 44 * k);
+}
+document.title = 'done';
+</script></body></html>

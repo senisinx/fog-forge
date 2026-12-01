@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 I18N = ROOT / "i18n"
 SITE = "https://fogforge.app"
-PAGES = ["index.html", "scout/index.html", "translate/index.html", "contact/index.html", "maps/index.html", "pactbound/index.html"]
+PAGES = ["index.html", "scout/index.html", "translate/index.html", "contact/index.html", "maps/index.html", "emberwrit/index.html"]
 DATA = ROOT / "data"
 
 # code: (html lang, name in its own language, locale for dates)
@@ -55,7 +55,7 @@ LANGS = {
 KEEP = {
     "Fog Forge", "Fog", "Forge", "Scout", "Translate", "Fog Scout", "Fog Translate", "GitHub", "Discord", "Claude", "Gemini", "Ollama",
     "senisin", "github.com/senisinx", "hens333.com/callouts", "DBD Map Overlay", "fog-scout", "fog-translate", "Fig. 1", "Fig. 2", "Fig. 3", "Fig. 4", "MAX", "A", "B", "C", "D",
-    "Pactbound", "M0", "M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M7.5",
+    "Emberwrit", "1A", "1B",
 }
 # Keys that are not text in src/ but made by this build.
 # The six map styles of Fog Scout, in the order of data/maps.json "styles"; named as in the app.
@@ -294,7 +294,7 @@ def render(code, page, src, table):
                                               if wanted(html.unescape(m.group(2))) else m.group(2)), tag)
         tag = META.sub(lambda m: m.group(1) + (html.escape(tr(html.unescape(m.group(2))))
                                                if wanted(html.unescape(m.group(2))) else m.group(2)) + m.group(3), tag)
-        tag = re.sub(r'href="/((?:contact/|maps/|scout/|translate/|pactbound/)?(?:#[^"]*)?)"', lambda m: 'href="/%s/%s"' % (code, m.group(1)), tag)
+        tag = re.sub(r'href="/((?:contact/|maps/|scout/|translate/|emberwrit/)?(?:#[^"]*)?)"', lambda m: 'href="/%s/%s"' % (code, m.group(1)), tag)
         return tag
 
     def tr_script(part):

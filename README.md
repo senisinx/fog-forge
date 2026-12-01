@@ -11,7 +11,8 @@ Chinese (Simplified), Japanese and Korean. Screenshots and icons are in `img/`.
 The HTML in the repository root and in the language folders (`de/`, `fr/`, …) is **generated**. Do not edit it.
 
 - `src/index.html` (start page), `src/scout/index.html`, `src/translate/index.html` (one page per tool),
-  `src/maps/index.html`, `src/contact/index.html`: the English pages, the source of every language.
+  `src/maps/index.html`, `src/contact/index.html`, `src/emberwrit/index.html` (the game in development): the English pages,
+  the source of every language.
 - `css/site.css`, `js/site.js`: the one stylesheet and the one script of every page (not translated; the texts the script
   shows are in `var S` of each page).
 - `i18n/<code>.json`: one file per language. The English text is the key, the value its translation.
@@ -31,6 +32,11 @@ The HTML in the repository root and in the language folders (`de/`, `fr/`, …) 
 - Pictures of the programs (`img/maps.webp`, `overlay`, `statistics`, `recordings`, `calculator`, `overview`, `server`,
   `overlay-system`, `stats-rounds`, `stats-waiting`, `settings`, `setup`, `translate-app`): screenshots of the real windows with made-up data, 1560×1180 for Fog Scout. No real rounds, pings
   or keys may be in them.
+- Pictures of Emberwrit (`img/emberwrit-*.webp`): the grey combat prototype, rebuilt from the C++ code of the game
+  (arena, figures, colours, sizes, camera and HUD) by `tools/emberwrit/scene.html` with three.js. In that folder run
+  `npm i three@0.170.0`, then `node shoot.cjs duel strike dodge arena` (Playwright with Chromium); it writes
+  `out-<shot>.png` at 1600×900. Save `duel` as WebP (quality 80) at 1600 and 960 wide, the others at 1280×720. After
+  a new step of the prototype, change the scene to match the code.
 - `img/score.webp`: the score tracker of Fog Scout in its three looks, drawn by `fogscout.scoreview.picture` with made-up points and Fog Scout's own icons (never the game's). After a change to the look, draw it again the same way.
 - `data/maps.json`, `img/maps/`: three callout maps in the six map styles for `/maps/`, made from Fog Scout. Do not edit
   them; run `python3 tools/import_maps.py <path to a fog-scout checkout>` to show other maps or after a change to the
