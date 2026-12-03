@@ -98,6 +98,9 @@
   <nav class="subnav" aria-label="本页内容">
     <div class="wrap">
       <a href="#match">对局中</a>
+      <a href="#timers">技能计时器</a>
+      <a href="#duel">1v1</a>
+      <a href="#events">挂钩与游戏事件</a>
       <a href="#recordings">录像与片段</a>
       <a href="#statistics">统计</a>
       <a href="#tools">工具</a>
@@ -115,10 +118,11 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>自动时钟报点</dt><dd>来自 hens333.com 的 56 张时钟制（1–12）报点地图，可区分 Coal Tower II 等布局，显示在可点击穿透的窗口中。 <a href="/zh/maps/">查看六种地图样式 →</a></dd></div>
+          <div><dt>自动时钟报点</dt><dd>来自 hens333.com 的 57 张时钟制（1–12）报点地图，可区分 Coal Tower II 等布局，显示在可点击穿透的窗口中。 <a href="/zh/maps/">查看六种地图样式 →</a></dd></div>
           <div><dt>回合计时与提醒</dt><dd>回合进行时地图下方显示计时，等待时显示匹配时间；找到大厅或血点到达上限不再增加时会响起提示音。</dd></div>
           <div><dt>得分统计</dt><dd>游戏时统计右上角的得分事件，并按类别累加：以圆环、条形或一行显示在地图旁。某一类别满分时显示 MAX。</dd></div>
           <div><dt>队友的配装</dt><dd>作为逃生者，在对局中按一次 Esc：Fog Scout 从暂停菜单读取其他逃生者的技能、道具、配件和祭品，并显示在每个人旁边。可选功能。</dd></div>
+          <div><dt>屏幕上的连胜</dt><dd>杀手回合达到 3 杀即算胜利。叠加层可在地图旁显示你用当前杀手或作为幸存者的连胜和纪录。在统计页面有结果之前，两个快捷键可把一局记为胜或负。</dd></div>
           <div><dt>游戏周围的卡片</dt><dd>地图旁可选的卡片显示系统数值、今天的回合和正在播放的音乐。在叠加层编辑器中摆放它们，每种屏幕尺寸一套布局。</dd></div>
           <div><dt>屏幕上的按键与手柄</dt><dd>可选：显示你按住的移动键、鼠标键和手柄按键。录像时会保存在视频旁边，并在片段编辑器里再次显示。</dd></div>
           <div><dt>每张地图和杀手的备注</dt><dd>为每张地图和每个杀手写一条自己的简短备注，对局中显示在地图卡片上。</dd></div>
@@ -142,14 +146,69 @@
       <p class="small">使用真实截图以及在真实游戏背景上重建的横幅进行测试。合成测试无法代替真实的对局。</p>
     </section>
 
+    <section class="sec" id="timers" aria-labelledby="h-timers">
+      <div class="sec-head">
+        <h2 id="h-timers">技能计时器</h2>
+        <p>Dead by Daylight 不会显示别人身上的技能还剩多久。被解救后，Decisive Strike、Off the Record 或 Borrowed Time 可能仍然生效，而你往往要到它们触发时才知道。Fog Scout 帮你数着这些秒数。</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>计时内容</dt><dd>解救后的秒数：解救保护（10 秒，所有幸存者）、Borrowed Time（20 秒）、Dragon's Grip（30 秒）、Off the Record（40 秒）和 Decisive Strike（60 秒），或你自己命名的计时器。时间取自 Dead by Daylight Wiki 的最高等级。</dd></div>
+          <div><dt>作为杀手</dt><dd>你能看到被解救的幸存者何时不能再用 Decisive Strike 晕你、也不能再靠 Borrowed Time 硬吃一刀，从而知道何时可以放心去追他。</dd></div>
+          <div><dt>作为幸存者</dt><dd>你能看到刚被你解救的队友还受保护多久，以及你自己的 Off the Record 何时结束。</dd></div>
+          <div><dt>每个计时器一个按键</dt><dd>四个计时器，各由自己的快捷键启动；再按一次会重新计时。每行显示技能图标，计时结束时会响起提示音。</dd></div>
+          <div><dt>自动开始</dt><dd>可选：当 Fog Scout 在 DBD 的幸存者列表中看到解救时，计时器会自动开始。作为杀手时，下方一行显示每名幸存者的挂钩阶段。</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/timer-card.webp" loading="lazy" decoding="async" width="673" height="826" alt="Fog Scout 的计时器卡片，解救后 8 秒：解救保护剩余 2 秒，Borrowed Time 剩余 12 秒，Decisive Strike 剩余 52 秒，Off the Record 剩余 32 秒，每项都带技能图标和逐渐变短的进度条，下方一行是四名幸存者的挂钩阶段。"></div>
+          <figcaption>解救后 8 秒的计时器卡片，由 Fog Scout 使用虚构时间绘制。解救保护使用 Endurance 图标。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="duel" aria-labelledby="h-duel">
+      <div class="sec-head">
+        <h2 id="h-duel">1v1 追逐计时</h2>
+        <p>用于和朋友的 1v1：每人追一次，追逐时间更长的一方赢得这一组。Fog Scout 为双方计时并记录比分，谁都不用盯着秒表。</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>追逐计时</dt><dd>用一个快捷键开始和停止追逐，用另一个把计时交给对方。可选：倒地时自动停止计时。</dd></div>
+          <div><dt>顶部记分牌</dt><dd>两个时间、比分和双方战绩显示在游戏画面上方的同一块记分牌上，双方各有颜色。每组结束后，胜者显示 WIN，另一方显示 LOSE。</dd></div>
+          <div><dt>平均追逐</dt><dd>每次停止的追逐都会记在该回合中，统计会显示你的平均追逐时间。</dd></div>
+          <div><dt>独立页面</dt><dd>游戏内显示开关、双方名称、按键，以及开始、交换和重置按钮，都在应用的 1v1 页面中。</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/duel-board.webp" loading="lazy" decoding="async" width="802" height="304" alt="Fog Scout 的 1v1 记分牌：蓝色的 ME 0:47.6 标 WIN，紫色的 RIVAL 0:39.2 标 LOSE，中间是 3 比 1 的比分，双方时间下方是各自战绩。"></div>
+          <figcaption>由 Fog Scout 使用虚构时间绘制的 1v1 记分牌。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="events" aria-labelledby="h-events">
+      <div class="sec-head">
+        <h2 id="h-events">挂钩、倒地与游戏事件</h2>
+        <p>可选，默认关闭。Fog Scout 读取屏幕左侧 DBD 的幸存者列表：即每位玩家在那里都能看到的图标，不读取游戏本身的任何数据。</p>
+      </div>
+      <dl class="feats">
+          <div><dt>幸存者状态与挂钩阶段</dt><dd>健康、受伤、倒地、挂钩、死亡或逃脱，以及每名幸存者的挂钩阶段。Pyramid Head 的牢笼和 The Judgement 的放逐都算作挂钩。</dd></div>
+          <div><dt>卡片上的挂钩阶段</dt><dd>作为杀手时，计时器卡片在一行中显示四名幸存者的挂钩阶段。</dd></div>
+          <div><dt>自动开始的计时器</dt><dd>解救会启动解救计时器，倒地会停止正在运行的 1v1 追逐计时。</dd></div>
+          <div><dt>录像中的游戏事件</dt><dd>挂钩、解救、倒地、命中、死亡、逃脱和追逐结束都会带着时间保存在每局录像旁。</dd></div>
+          <div><dt>片段编辑器中的事件</dt><dd>每种事件在时间轴上都有自己的形状和颜色。N 和 Shift+N 跳到下一个和上一个事件，也可以只显示一种。</dd></div>
+          <div><dt>从列表得出回合结果</dt><dd>回合结束时，Fog Scout 记下谁死亡、谁逃脱，并与统计页面核对。</dd></div>
+      </dl>
+    </section>
+
     <section class="sec" id="recordings" aria-labelledby="h-rec">
       <div class="split">
         <div>
           <h2 id="h-rec">录像与片段</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>使用 OBS 录制</dt><dd>按对局开始并命名录制，附带用于剪辑精彩片段的编辑器。你在一局中设置的每个标记都可以单独保存为片段，并会显示磁盘还能容纳多少局。</dd></div>
+          <div><dt>OBS 场景跟随游戏</dt><dd>可选：比赛开始时 OBS 切换到你的比赛场景，回合结束后切回大厅场景。</dd></div>
           <div><dt>片段编辑器</dt><dd>剪辑、遮挡名字、添加字幕、音乐和你自己的声音，把多局的片段拼在一起，或做成竖屏短视频。</dd></div>
-          <div><dt>精彩时刻</dt><dd>找出录像中平静的片段和黑暗的加载画面，并提议把它们剪掉。</dd></div>
+          <div><dt>精彩时刻</dt><dd>找出录像中平静的片段和黑暗的加载画面，并提议把它们剪掉。该回合的挂钩、倒地和命中也会成为精彩时刻。</dd></div>
           <div><dt>Steam 截图</dt><dd>你的 F12 截图集中在一个图库里：裁剪、在上面画图、遮挡名字。Fog Scout 保存编辑后的副本，从不改动原图。</dd></div>
           <div><dt>上传到 YouTube</dt><dd>可选：把一局或一个片段上传到你的频道，在大厅中时暂停上传。</dd></div>
           </dl>
@@ -160,13 +219,19 @@
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
-        <figure><div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 统计页面：回合数、平均击杀、逃脱率、血点和最常玩的地图。"></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 统计页面：回合数、平均击杀、逃脱率、血点和最常玩的地图。"></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 统计，纪录：杀手连胜、逃脱连续、单一杀手最佳连胜、杀手和幸存者的最佳一周、单日最多回合、最长游戏时段、最长回合和最快 4K。"></div>
+          <figcaption>使用虚构回合的统计和纪录。</figcaption>
+        </figure>
         <div>
           <h2 id="h-stats">统计</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>对局统计</dt><dd>每局的角色、杀手、击杀、逃脱和血点，以及按星期和时段统计的状态、技能组合和等待时间。保存在你的电脑上。</dd></div>
           <div><dt>纪录与游戏时段</dt><dd>连胜、你最好的一周和每个游戏时段，关闭 DBD 时给出简短总结。</dd></div>
           <div><dt>血点与刷分</dt><dd>每小时血点，刷分对局可单独统计，或用一个开关隐藏。</dd></div>
+          <div><dt>识别经过核对</dt><dd>Fog Scout 识别地图、阵营和杀手的准确率，以官方统计页面为准。</dd></div>
+          <div><dt>同步提醒</dt><dd>统计页面只保留你最近 30 场比赛。Fog Scout 会统计尚未保存的回合并及时提醒你。</dd></div>
           <div><dt>导出</dt><dd>把对局导出为 CSV 文件，可按时间段、角色、杀手或地图筛选。</dd></div>
           </dl>
         </div>
@@ -176,8 +241,10 @@
     <section class="sec" id="tools" aria-labelledby="h-tools">
       <div class="sec-head"><h2 id="h-tools">工具</h2></div>
       <dl class="feats">
-          <div><dt>服务器区域</dt><dd>选择要连接的区域，并查看你所在的游戏服务器。</dd></div>
+          <div><dt>服务器区域</dt><dd>选择要连接的区域，查看每个区域的延迟，并查看你所在的游戏服务器。</dd></div>
           <div><dt>技能计算器</dt><dd>为最多四名逃生者和一名杀手搭配技能、道具和配件，查看收益递减后的实际效果，包括技能检定。</dd></div>
+          <div><dt>随机抽取</dt><dd>随机抽取一名杀手（所有杀手轮完前不重复），以及四个随机的杀手或幸存者技能。</dd></div>
+          <div><dt>试过了吗？</dt><dd>概览会逐一介绍你还没用过的功能，并提供“Show me”“Hide”和“No more tips”。</dd></div>
           <div><dt>Discord 和 Spotify</dt><dd>可选：将地图和角色显示为 Discord 状态，查看你的 Spotify 播放队列。</dd></div>
           <div><dt>全局搜索</dt><dd>Ctrl+F 可找到每个页面、设置、地图和对局。</dd></div>
           <div><dt>询问 Claude</dt><dd>可选，使用你自己的 API 密钥：询问你的统计数据，并在片段编辑器中获得建议。只发送数字和固定文本，绝不发送玩家名字。</dd></div>
@@ -194,20 +261,24 @@
       </div>
       <div class="app">
         <div class="tabs" id="tabs" role="group" aria-label="应用内部">
-          <button type="button" aria-pressed="true" data-src="/img/maps.webp" data-alt="Fog Scout 地图页面：所有报点地图按领域分组，显示每张地图的回合数和平均击杀。">地图<span>全部 56 张报点地图，六种样式，附带你在每张地图上的回合数和击杀数。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout 叠加层页面：布局编辑器，地图、系统数值、今日和音乐摆放在游戏画面周围。">叠加层<span>把地图、计时器、系统数值、音乐和队友的配装放在你想要的位置。可选的行可显示 FPS、你上次在该地图的结果和本次连续记录。</span></button>
+          <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Fog Scout 概览页面：识别和录像状态、功能开关、一条关于尚未使用功能的提示，以及今天的回合。">概览<span>状态、功能开关、你的今天和本周，以及你还没试过的功能的提示。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Fog Scout 地图页面：所有报点地图按领域分组，显示每张地图的回合数和平均击杀。">地图<span>全部 57 张报点地图，六种样式，附带你在每张地图上的回合数、击杀数和收藏。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout 叠加层页面：左侧是元素列表，旁边的预览中，地图、系统数值、今日、计时器、1v1 记分牌和音乐排布在游戏画面周围。">叠加层<span>在游戏预览中，把地图、计时器、1v1 记分牌、系统数值、音乐和队友的配装放在你想要的位置。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Fog Scout 的叠加层页面，选中了系统数值卡片：CPU、GPU、热点、显存、内存和 FPS 几行，位于黑边右上方。">系统数值<span>在游戏旁显示 CPU 和 GPU 的温度与负载、显存和内存，FPS 通过 HWiNFO 获取。显示哪些行由你决定。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Fog Scout 计时器页面：四个带技能图标和按键的倒计时栏位、自定义计时器，以及提示音、自动解救计时器和幸存者挂钩阶段的开关。">计时器<span>解救后的技能倒计时：选择四个、设置按键，并开启需要自动开始的功能。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Fog Scout 1v1 页面：显示双方时间和比分的记分牌开关，开始、交换和重置追逐的按钮，两个名称、按键，以及倒地时自动停止。">1v1<span>用于和朋友 1v1 的追逐计时：名称、按键和按钮集中在一处。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Fog Scout 统计页面：回合数、平均击杀、逃脱率、血点和最常玩的地图。">统计<span>回合、击杀、逃脱和血点，仅保存在这台电脑上。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog Scout 统计中的“最近回合”：一张回合表格，包含日期、地图、时长、等待时间、阵营或杀手，以及服务器区域和延迟。">回合记录<span>每局的地图、时长、等待时间、阵营和服务器。右键即可修正某一局。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog Scout 统计中的“最近回合”：一张回合表格，包含日期、地图、时长、等待时间、阵营或杀手，以及服务器区域和延迟。">回合记录<span>每局的地图、时长、等待时间、阵营和服务器。可以修正一局、把它记为胜或负，或播放它的录像。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Fog Scout 统计，纪录：杀手连胜、逃脱连续、单一杀手最佳连胜、杀手和幸存者的最佳一周、单日最多回合、最长游戏时段、最长回合和最快 4K。">纪录<span>连胜、你的最佳一周、最长游戏时段和最快 4K。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Fog Scout 统计中的“等待时间”：平均、中位数、最短和最长等待，按星期的表格，以及杀手和幸存者的每周图表。">等待时间<span>匹配要等多久，按星期和阵营统计，并与游戏的预估对比。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/recordings.webp" data-alt="Fog Scout 录制页面：录制状态，以及带有地图、角色、结果、时长和大小的已录制回合列表。">录制<span>已录制的回合、片段和截图：播放、剪辑和整理。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog Scout 计算器页面：左侧是以卡片显示的幸存者配装，含技能、道具和配件；右侧是发电机时间、结果和最佳下一个技能。">计算器<span>搭配技能，查看收益递减后的效果。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overview.webp" data-alt="Fog Scout 概览页面：当前地图、功能开关、本周数据、系统数值和最近的回合。">概览<span>当前地图、你的本周数据和系统数值，一目了然。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog Scout 服务器页面：15 个服务器区域的复选框列表，其中两个被允许。">服务器<span>勾选 DBD 可以搜索的区域。“Allow all”可撤销设置。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog Scout 计算器页面：左侧是以卡片显示的幸存者配装，含技能、道具和配件；右侧是发电机时间、结果和最佳下一个技能。">计算器<span>搭配技能，查看收益递减后的效果，或随机抽取杀手和配装。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog Scout 服务器页面：每个大洲一张卡片列出服务器区域，各带一条延迟条，已允许法兰克福和伦敦。">服务器<span>勾选 DBD 可以搜索的区域，每个区域都有一条延迟条。“Allow all”可撤销设置。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/settings.webp" data-alt="Fog Scout 设置的“识别”选项卡：识别开关、地图名称的游戏语言和通知。">设置<span>Fog Scout 的所有功能集中在一处，可用 Ctrl+F 搜索。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/match-data.webp" data-alt="Fog Scout 设置，比赛数据：来自统计页面的官方比赛数据、地图、阵营和杀手的识别准确率，以及刷分回合。">比赛数据<span>来自官方统计页面的击杀、逃脱和血点，以及识别的准确率。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/setup.webp" data-alt="Fog Scout 设置，第 2 步（共 8 步）：左侧是步骤列表，旁边是叠加层位置及黑边中的地图预览，以及系统数值的位置。">初始设置<span>首次启动时的八个简短步骤：游戏语言、叠加层、快捷键、通知、对局数据、OBS、连接和服务器。</span></button>
         </div>
-        <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 地图页面：所有报点地图按领域分组，显示每张地图的回合数和平均击杀。"></div>
+        <div class="shot"><img id="appImg" src="/img/overview.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout 概览页面：识别和录像状态、功能开关、一条关于尚未使用功能的提示，以及今天的回合。"></div>
       </div>
     </section>
 
@@ -233,7 +304,7 @@
         <li><em>绝不</em><span>向游戏发送键盘或鼠标输入，或任何游戏操作的自动化。</span></li>
         <li><em>绝不</em><span>访问游戏进程：不读取内存，不注入。</span></li>
         <li><em>绝不</em><span>读取或修改游戏文件。</span></li>
-        <li><em>绝不</em><span>隐藏信息。报点地图是静态的社区地图，不含发电机或位置信息。队友的配装来自暂停菜单，游戏本身就会在那里显示。</span></li>
+        <li><em>绝不</em><span>隐藏信息。报点地图是静态的社区地图，不含发电机或位置信息。队友的配装来自暂停菜单，游戏本身就会在那里显示。挂钩和倒地来自每位玩家都能看到的幸存者列表。</span></li>
         <li class="yes"><em>修改</em><span>仅在使用服务器区域功能时：Windows hosts 文件，“Allow all”会将其恢复。</span></li>
       </ul>
     </section>

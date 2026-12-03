@@ -98,6 +98,9 @@
   <nav class="subnav" aria-label="Auf dieser Seite">
     <div class="wrap">
       <a href="#match">Im Match</a>
+      <a href="#timers">Perk-Timer</a>
+      <a href="#duel">1v1</a>
+      <a href="#events">Haken und Spielereignisse</a>
       <a href="#recordings">Aufnahmen und Clips</a>
       <a href="#statistics">Statistiken</a>
       <a href="#tools">Werkzeuge</a>
@@ -115,10 +118,11 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Automatische Clock-Callouts</dt><dd>56 Callout-Maps im Uhr-System (1–12) von hens333.com, Layouts wie Coal Tower II unterschieden, in einem klickdurchlässigen Fenster. <a href="/de/maps/">Die sechs Map-Stile ansehen →</a></dd></div>
+          <div><dt>Automatische Clock-Callouts</dt><dd>57 Callout-Maps im Uhr-System (1–12) von hens333.com, Layouts wie Coal Tower II unterschieden, in einem klickdurchlässigen Fenster. <a href="/de/maps/">Die sechs Map-Stile ansehen →</a></dd></div>
           <div><dt>Rundentimer und Hinweise</dt><dd>Ein Timer unter der Map, solange die Runde läuft, die Suchzeit, während du wartest, und ein Ton, wenn die Lobby gefunden ist oder deine Blutpunkte am Limit nicht mehr steigen.</dd></div>
           <div><dt>Score-Tracker</dt><dd>Zählt beim Spielen die Score-Events oben rechts und rechnet jede Kategorie zusammen: als Ringe, Balken oder eine Zeile neben der Map. Eine volle Kategorie zeigt MAX.</dd></div>
           <div><dt>Loadouts der Mitspieler</dt><dd>Als Survivor reicht im Match einmal Esc: Fog Scout liest Perks, Item, Add-ons und Opfergabe der anderen Survivor aus dem Pausenmenü und zeigt sie neben jedem von ihnen. Optional.</dd></div>
+          <div><dt>Serien im Bild</dt><dd>Eine Killer-Runde zählt ab 3 Kills als Sieg. Neben der Map zeigt das Overlay auf Wunsch deine Serie und deinen Rekord mit dem Killer, den du spielst, oder als Survivor. Zwei Hotkeys zählen eine Runde als gewonnen oder verloren, bis die Stats-Seite das Ergebnis hat.</dd></div>
           <div><dt>Karten rund ums Spiel</dt><dd>Neben der Map zeigen optionale Karten Systemwerte, die Runden von heute und die Musik, die gerade läuft. Du ordnest sie im Overlay-Editor an, ein Layout je Bildschirmgröße.</dd></div>
           <div><dt>Tasten und Controller im Bild</dt><dd>Optional: zeigt, welche Bewegungstasten, Maustasten und Controller-Tasten du hältst. Bei einer Aufnahme landen sie neben dem Video und erscheinen im Clip-Editor wieder.</dd></div>
           <div><dt>Notizen je Map und Killer</dt><dd>Eine kurze eigene Notiz für jede Map und jeden Killer, in der Runde auf der Map-Karte.</dd></div>
@@ -142,14 +146,69 @@
       <p class="small">Getestet mit echten Screenshots und nachgebauten Bannern auf echten Spielhintergründen. Synthetische Tests ersetzen keine echte Runde.</p>
     </section>
 
+    <section class="sec" id="timers" aria-labelledby="h-timers">
+      <div class="sec-head">
+        <h2 id="h-timers">Perk-Timer</h2>
+        <p>Dead by Daylight zeigt keine Uhr dafür, wie lange ein Perk bei jemand anderem noch läuft. Nach einem Unhook können Decisive Strike, Off the Record oder Borrowed Time noch aktiv sein, und du merkst es erst, wenn sie auslösen. Fog Scout zählt diese Sekunden für dich mit.</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>Was gezählt wird</dt><dd>Die Sekunden nach einem Unhook: Unhook-Schutz (10 s, jeder Survivor), Borrowed Time (20 s), Dragon's Grip (30 s), Off the Record (40 s) und Decisive Strike (60 s) oder ein Timer mit eigenem Namen. Die Zeiten der höchsten Stufe laut Dead by Daylight Wiki.</dd></div>
+          <div><dt>Als Killer</dt><dd>Du siehst, ab wann dich der gerettete Survivor nicht mehr mit Decisive Strike betäuben oder dank Borrowed Time einen Treffer einstecken kann, und weisst so, wann du ihn gefahrlos verfolgen kannst.</dd></div>
+          <div><dt>Als Survivor</dt><dd>Du siehst, wie lange ein Teammitglied, das du gerade vom Haken geholt hast, noch geschützt ist, und wann dein eigenes Off the Record abläuft.</dd></div>
+          <div><dt>Eine Taste pro Timer</dt><dd>Vier Timer, jeder startet mit seinem eigenen Hotkey; ein zweiter Druck startet ihn neu. Jede Zeile zeigt das Symbol des Perks, und ein Ton erklingt, wenn ein Timer abgelaufen ist.</dd></div>
+          <div><dt>Startet von selbst</dt><dd>Optional: Die Timer starten von selbst, sobald Fog Scout in DBDs Survivor-Liste einen Unhook sieht. Als Killer zeigt eine Zeile darunter die Hook-Stufe jedes Survivors.</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/timer-card.webp" loading="lazy" decoding="async" width="673" height="826" alt="Die Timer-Karte von Fog Scout 8 Sekunden nach einem Unhook: Unhook-Schutz mit 2 Sekunden Rest, Borrowed Time mit 12, Decisive Strike mit 52 und Off the Record mit 32, jeweils mit dem Symbol des Perks und einem Balken, der sich leert, darunter eine Zeile mit den Hook-Stufen der vier Survivor."></div>
+          <figcaption>Die Timer-Karte 8 Sekunden nach einem Unhook, gezeichnet von Fog Scout mit erfundenen Zeiten. Für den Unhook-Schutz steht das Endurance-Symbol.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="duel" aria-labelledby="h-duel">
+      <div class="sec-head">
+        <h2 id="h-duel">1v1-Chase-Uhr</h2>
+        <p>Für 1v1s mit einem Freund: Jeder von euch jagt einmal, und die längere Chase gewinnt das Paar. Fog Scout stoppt beide Chases und führt den Spielstand, sodass niemand auf eine Stoppuhr schauen muss.</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>Chase-Uhr</dt><dd>Starte und stoppe eine Chase mit einem Hotkey und übergib die Uhr mit einem anderen an die Gegenseite. Optional stoppt ein Down die Uhr von selbst.</dd></div>
+          <div><dt>Anzeigetafel oben</dt><dd>Beide Zeiten, der Spielstand und die Bilanz jeder Seite auf einer Tafel über dem Spielbild, jede Seite in ihrer eigenen Farbe. Nach einem Paar zeigt der Sieger WIN, der andere LOSE.</dd></div>
+          <div><dt>Durchschnittliche Chase</dt><dd>Jede gestoppte Chase bleibt bei ihrer Runde, und die Statistik zeigt deine durchschnittliche Chase.</dd></div>
+          <div><dt>Eine eigene Seite</dt><dd>Der Schalter fürs Spiel, beide Namen, die Tasten und Buttons zum Starten, Wechseln und Zurücksetzen auf der 1v1-Seite der App.</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/duel-board.webp" loading="lazy" decoding="async" width="802" height="304" alt="Die 1v1-Anzeigetafel von Fog Scout: ME mit 0:47.6 und WIN in Blau, RIVAL mit 0:39.2 und LOSE in Lila, in der Mitte der Stand 3 zu 1 und unter jeder Zeit die Bilanz der Seite."></div>
+          <figcaption>Die 1v1-Anzeigetafel mit erfundenen Zeiten, gezeichnet von Fog Scout.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="events" aria-labelledby="h-events">
+      <div class="sec-head">
+        <h2 id="h-events">Haken, Downs und Spielereignisse</h2>
+        <p>Optional und anfangs aus. Fog Scout liest DBDs Survivor-Liste am linken Bildrand: die Symbole, die dort jeder Spieler sieht, nichts aus dem Spiel selbst.</p>
+      </div>
+      <dl class="feats">
+          <div><dt>Zustände und Hook-Stufen der Survivor</dt><dd>Gesund, verletzt, am Boden, am Haken, tot oder entkommen, dazu die Hook-Stufe jedes Survivors. Pyramid Heads Käfig und das Exil von The Judgement zählen als Haken.</dd></div>
+          <div><dt>Hook-Stufen auf der Karte</dt><dd>Als Killer zeigt die Timer-Karte die Hook-Stufe aller vier Survivor in einer Zeile.</dd></div>
+          <div><dt>Timer, die von selbst starten</dt><dd>Ein Unhook startet die Unhook-Timer, und ein Down stoppt die laufende 1v1-Chase-Uhr.</dd></div>
+          <div><dt>Spielereignisse in Aufnahmen</dt><dd>Haken, Unhooks, Downs, Treffer, Tode, Fluchten und Chase-Enden werden mit ihrer Zeit neben jeder aufgenommenen Runde gespeichert.</dd></div>
+          <div><dt>Ereignisse im Clip-Editor</dt><dd>Jede Art von Ereignis hat auf der Zeitleiste ihre eigene Form und Farbe. N und Shift+N springen zum nächsten und vorigen, und du kannst nur eine Art anzeigen lassen.</dd></div>
+          <div><dt>Rundenergebnis aus der Liste</dt><dd>Am Ende einer Runde merkt sich Fog Scout, wer gestorben und wer entkommen ist, und gleicht es mit der Stats-Seite ab.</dd></div>
+      </dl>
+    </section>
+
     <section class="sec" id="recordings" aria-labelledby="h-rec">
       <div class="split">
         <div>
           <h2 id="h-rec">Aufnahmen und Clips</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Aufnehmen mit OBS</dt><dd>Startet und benennt Aufnahmen pro Match, mit einem Clip-Editor für die Highlights. Jede Marke, die du in einer Runde setzt, kann ein eigener Clip werden, und Fog Scout zeigt, wie viele Runden noch auf das Laufwerk passen.</dd></div>
+          <div><dt>OBS-Szene folgt dem Spiel</dt><dd>Optional: OBS wechselt zu Beginn des Matches zu deiner Match-Szene und nach der Runde zurück zu deiner Lobby-Szene.</dd></div>
           <div><dt>Clip-Editor</dt><dd>Schneiden, Namen verdecken, Untertitel, Musik und eigene Stimme dazu, Clips aus mehreren Runden zusammensetzen oder ein Short im Hochformat machen.</dd></div>
-          <div><dt>Momente</dt><dd>Findet ruhige Strecken und dunkle Ladebildschirme in einer Aufnahme und bietet an, sie herauszuschneiden.</dd></div>
+          <div><dt>Momente</dt><dd>Findet ruhige Strecken und dunkle Ladebildschirme in einer Aufnahme und bietet an, sie herauszuschneiden. Haken, Downs und Treffer der Runde werden ebenfalls zu Momenten.</dd></div>
           <div><dt>Steam-Screenshots</dt><dd>Deine F12-Screenshots in einer Galerie: zuschneiden, darauf zeichnen, Namen verdecken. Fog Scout speichert eine bearbeitete Kopie und lässt das Original unangetastet.</dd></div>
           <div><dt>YouTube-Upload</dt><dd>Optional: lädt eine Runde oder einen Clip auf deinen Kanal hoch und pausiert, solange du in einer Lobby bist.</dd></div>
           </dl>
@@ -160,13 +219,19 @@
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
-        <figure><div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Seite Statistiken: Runden, durchschnittliche Kills, Entkommensrate, Blutpunkte und die meistgespielten Maps."></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Seite Statistiken: Runden, durchschnittliche Kills, Entkommensrate, Blutpunkte und die meistgespielten Maps."></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Statistik, Rekorde: Siegesserie als Killer, Fluchtserie, beste Serie mit einem Killer, beste Woche als Killer und als Survivor, meiste Runden an einem Tag, längste Sitzung, längste Runde und schnellster 4K."></div>
+          <figcaption>Statistik und Rekorde mit erfundenen Runden.</figcaption>
+        </figure>
         <div>
           <h2 id="h-stats">Statistiken</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Match-Statistiken</dt><dd>Rolle, Killer, Kills, Entkommen und Blutpunkte pro Runde, deine Form nach Wochentag und Tageszeit, Perk-Paare und Wartezeiten. Gespeichert auf deinem PC.</dd></div>
           <div><dt>Rekorde und Sitzungen</dt><dd>Serien, deine beste Woche und jede Sitzung, mit einer kurzen Bilanz, wenn du DBD schließt.</dd></div>
           <div><dt>Blutpunkte und Farming</dt><dd>Blutpunkte pro Stunde, Farming-Runden getrennt gezählt oder mit einem Schalter ausgeblendet.</dd></div>
+          <div><dt>Erkennung, überprüft</dt><dd>Wie oft Fog Scout Map, Rolle und Killer richtig erkannt hat, gemessen an der offiziellen Stats-Seite.</dd></div>
+          <div><dt>Sync-Erinnerung</dt><dd>Die Stats-Seite behält nur deine letzten 30 Matches. Fog Scout zählt die noch nicht gesicherten Runden und erinnert dich rechtzeitig.</dd></div>
           <div><dt>Export</dt><dd>Runden als CSV-Datei, gefiltert nach Zeitraum, Rolle, Killer oder Map.</dd></div>
           </dl>
         </div>
@@ -176,8 +241,10 @@
     <section class="sec" id="tools" aria-labelledby="h-tools">
       <div class="sec-head"><h2 id="h-tools">Werkzeuge</h2></div>
       <dl class="feats">
-          <div><dt>Server-Region</dt><dd>Wähle, mit welchen Regionen du dich verbindest, und sieh, auf welchem Spielserver du bist.</dd></div>
+          <div><dt>Server-Region</dt><dd>Wähle, mit welchen Regionen du dich verbindest, mit dem Ping jeder einzelnen, und sieh, auf welchem Spielserver du bist.</dd></div>
           <div><dt>Perk-Rechner</dt><dd>Kombiniere Perks, Items und Add-ons für bis zu vier Survivor und einen Killer und sieh, was nach Diminishing Returns davon übrig bleibt – Skill Checks inklusive.</dd></div>
+          <div><dt>Würfeln</dt><dd>Zieht einen zufälligen Killer, keinen doppelt, bevor alle dran waren, und vier zufällige Killer- oder Survivor-Perks.</dd></div>
+          <div><dt>Schon ausprobiert?</dt><dd>Die Übersicht stellt dir nacheinander Funktionen vor, die du noch nicht nutzt, mit „Show me“, „Hide“ und „No more tips“.</dd></div>
           <div><dt>Discord und Spotify</dt><dd>Optional: Map und Rolle als Discord-Status zeigen, deine Spotify-Warteschlange sehen.</dd></div>
           <div><dt>Alles durchsuchen</dt><dd>Strg+F findet jede Seite, Einstellung, Map und Runde.</dd></div>
           <div><dt>Claude fragen</dt><dd>Optional, mit eigenem API-Key: Fragen zu deiner Statistik und Vorschläge im Clip-Editor. Gesendet werden nur Zahlen und feste Texte, nie Spielernamen.</dd></div>
@@ -194,20 +261,24 @@
       </div>
       <div class="app">
         <div class="tabs" id="tabs" role="group" aria-label="Ein Blick in die App">
-          <button type="button" aria-pressed="true" data-src="/img/maps.webp" data-alt="Fog-Scout-Seite Maps: alle Callout-Maps nach Reich gruppiert, mit Runden und durchschnittlichen Kills pro Map.">Maps<span>Alle 56 Callout-Maps in sechs Stilen, mit deinen Runden und Kills pro Map.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog-Scout-Seite Overlay: ein Layout-Editor mit Map, Systemwerten, Heute und Musik rund um das Spielbild platziert.">Overlay<span>Platziere Map, Timer, Systemwerte, Musik und die Loadouts der Mitspieler, wo du willst. Optionale Zeilen zeigen FPS, dein letztes Ergebnis auf der Map und die Serie deiner Sitzung.</span></button>
+          <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Fog-Scout-Seite Übersicht: Status von Erkennung und Aufnahme, Funktionsschalter, ein Tipp zu einer noch ungenutzten Funktion und die Runden von heute.">Übersicht<span>Status, Funktionsschalter, dein Tag und deine Woche und Tipps zu Funktionen, die du noch nicht ausprobiert hast.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Fog-Scout-Seite Maps: alle Callout-Maps nach Reich gruppiert, mit Runden und durchschnittlichen Kills pro Map.">Maps<span>Alle 57 Callout-Maps in sechs Stilen, mit deinen Runden und Kills pro Map und deinen Favoriten.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog-Scout-Seite Overlay: links die Liste der Elemente, daneben eine Vorschau mit Map, Systemwerten, Heute, Timern, der 1v1-Anzeigetafel und Musik rund um das Spielbild.">Overlay<span>Platziere Map, Timer, 1v1-Anzeigetafel, Systemwerte, Musik und die Loadouts der Mitspieler, wo du willst, in einer Vorschau des Spiels.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Fog-Scout-Seite Overlay mit gewählter Karte Systemwerte: Zeilen für CPU, GPU, Hotspot, VRAM, RAM und FPS, oben rechts im schwarzen Balken.">Systemwerte<span>CPU- und GPU-Temperatur und -Last, VRAM und RAM neben dem Spiel, FPS über HWiNFO. Du wählst die Zeilen.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Fog-Scout-Seite Timer: vier Countdown-Plätze mit Perk-Symbolen und ihren Tasten, der eigene Timer und Schalter für den Ton, automatische Unhook-Timer und die Hook-Stufen der Survivor.">Timer<span>Countdowns für Perks nach einem Unhook: vier auswählen, ihre Tasten festlegen und einschalten, was von selbst starten soll.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Fog-Scout-Seite 1v1: der Schalter der Anzeigetafel mit beiden Zeiten und dem Stand, Buttons zum Starten, Wechseln und Zurücksetzen der Chase, die beiden Namen, die Tasten und der automatische Stopp bei einem Down.">1v1<span>Die Chase-Uhr für 1v1s mit einem Freund: Namen, Tasten und Buttons an einem Ort.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Fog-Scout-Seite Statistiken: Runden, durchschnittliche Kills, Entkommensrate, Blutpunkte und die meistgespielten Maps.">Statistiken<span>Runden, Kills, Entkommen und Blutpunkte, nur auf diesem PC gespeichert.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog-Scout-Statistik, Letzte Runden: eine Tabelle der Runden mit Datum, Map, Länge, Wartezeit, Rolle oder Killer und Server-Region mit Ping.">Rundenverlauf<span>Jede Runde mit Map, Länge, Wartezeit, Rolle und Server. Eine Runde korrigierst du per Rechtsklick.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog-Scout-Statistik, Letzte Runden: eine Tabelle der Runden mit Datum, Map, Länge, Wartezeit, Rolle oder Killer und Server-Region mit Ping.">Rundenverlauf<span>Jede Runde mit Map, Länge, Wartezeit, Rolle und Server. Korrigiere eine Runde, zähle sie als gewonnen oder verloren oder spiele ihre Aufnahme ab.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Fog-Scout-Statistik, Rekorde: Siegesserie als Killer, Fluchtserie, beste Serie mit einem Killer, beste Woche als Killer und als Survivor, meiste Runden an einem Tag, längste Sitzung, längste Runde und schnellster 4K.">Rekorde<span>Serien, deine beste Woche, die längste Sitzung und der schnellste 4K.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Fog-Scout-Statistik, Wartezeit: Durchschnitt, Median, kürzeste und längste Wartezeit, eine Tabelle nach Wochentag und ein Diagramm pro Woche für Killer und Survivor.">Wartezeiten<span>Wie lange die Suche dauert, nach Wochentag und Rolle, verglichen mit der Schätzung des Spiels.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/recordings.webp" data-alt="Fog Scout Seite Aufnahmen: der Aufnahme-Status und eine Liste aufgenommener Runden mit Map, Rolle, Ergebnis, Länge und Grösse.">Aufnahmen<span>Aufgenommene Runden, Clips und Screenshots: abspielen, schneiden und aufräumen.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog-Scout-Seite Rechner: links die Survivor-Builds als Karten mit Perks, Item und Add-ons; rechts Generatorzeiten, das Ergebnis und das beste nächste Perk.">Rechner<span>Kombiniere Perks und sieh, was sie nach Diminishing Returns bringen.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overview.webp" data-alt="Fog-Scout-Seite Übersicht: aktuelle Map, Funktionsschalter, die Zahlen dieser Woche, Systemwerte und letzte Runden.">Übersicht<span>Aktuelle Map, deine Woche und die Systemwerte auf einen Blick.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog-Scout-Seite Server: eine Liste von 15 Server-Regionen mit Kontrollkästchen, zwei davon erlaubt.">Server<span>Hak die Regionen an, in denen DBD suchen darf. „Allow all“ macht es rückgängig.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog-Scout-Seite Rechner: links die Survivor-Builds als Karten mit Perks, Item und Add-ons; rechts Generatorzeiten, das Ergebnis und das beste nächste Perk.">Rechner<span>Kombiniere Perks und sieh, was sie nach Diminishing Returns bringen, oder würfle einen Killer und einen Build aus.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog-Scout-Seite Server: die Serverregionen auf einer Karte je Kontinent mit je einem Ping-Balken, Frankfurt und London erlaubt.">Server<span>Hak die Regionen an, in denen DBD suchen darf, mit einem Ping-Balken für jede. „Allow all“ macht es rückgängig.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/settings.webp" data-alt="Fog-Scout-Einstellungen, Reiter Erkennung: Schalter der Erkennung, die Spielsprachen der Map-Namen und Benachrichtigungen.">Einstellungen<span>Alles, was Fog Scout kann, an einem Ort, durchsuchbar mit Strg+F.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/match-data.webp" data-alt="Fog-Scout-Einstellungen, Match-Daten: die offiziellen Match-Daten von der Stats-Seite, wie oft Map, Rolle und Killer richtig erkannt wurden, und Farming-Runden.">Match-Daten<span>Kills, Fluchten und Blutpunkte von der offiziellen Stats-Seite und wie oft die Erkennung richtig lag.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/setup.webp" data-alt="Einrichtung von Fog Scout, Schritt 2 von 8: links die Liste der Schritte, dazu die Position des Overlays mit einer Vorschau der Map im schwarzen Balken und wo die Systemwerte hinkommen.">Einrichtung<span>Acht kurze Schritte beim ersten Start: Spielsprache, Overlay, Hotkeys, Benachrichtigungen, Match-Daten, OBS, Verbindungen und Server.</span></button>
         </div>
-        <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Seite Maps: alle Callout-Maps nach Reich gruppiert, mit Runden und durchschnittlichen Kills pro Map."></div>
+        <div class="shot"><img id="appImg" src="/img/overview.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog-Scout-Seite Übersicht: Status von Erkennung und Aufnahme, Funktionsschalter, ein Tipp zu einer noch ungenutzten Funktion und die Runden von heute."></div>
       </div>
     </section>
 
@@ -233,7 +304,7 @@
         <li><em>Nie</em><span>Tastatur- oder Mauseingaben an das Spiel oder irgendeine Automatisierung von Spielaktionen.</span></li>
         <li><em>Nie</em><span>Zugriff auf den Spielprozess: kein Speicherauslesen, keine Injection.</span></li>
         <li><em>Nie</em><span>Spieldateien lesen oder ändern.</span></li>
-        <li><em>Nie</em><span>Versteckte Informationen. Die Callout-Map ist eine statische Community-Map, ohne Generatoren oder Positionen. Die Loadouts der Mitspieler stammen aus dem Pausenmenü, wo das Spiel sie dir selbst zeigt.</span></li>
+        <li><em>Nie</em><span>Versteckte Informationen. Die Callout-Map ist eine statische Community-Map, ohne Generatoren oder Positionen. Die Loadouts der Mitspieler stammen aus dem Pausenmenü, wo das Spiel sie dir selbst zeigt. Haken und Downs stammen aus der Survivor-Liste, die jeder Spieler sieht.</span></li>
         <li class="yes"><em>Ändert</em><span>Nur wenn du die Server-Region-Funktion nutzt: die Windows-hosts-Datei, die „Allow all“ wiederherstellt.</span></li>
       </ul>
     </section>

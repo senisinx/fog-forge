@@ -98,6 +98,9 @@
   <nav class="subnav" aria-label="Sur cette page">
     <div class="wrap">
       <a href="#match">Pendant la partie</a>
+      <a href="#timers">Chronos de perks</a>
+      <a href="#duel">1v1</a>
+      <a href="#events">Crochets et événements de jeu</a>
       <a href="#recordings">Enregistrements et clips</a>
       <a href="#statistics">Statistiques</a>
       <a href="#tools">Outils</a>
@@ -115,10 +118,11 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>Callouts en horloge automatiques</dt><dd>56 cartes de callouts en système horloge (1–12) de hens333.com, des variantes comme Coal Tower II distinguées, dans une fenêtre que les clics traversent. <a href="/fr/maps/">Voir les six styles de carte →</a></dd></div>
+          <div><dt>Callouts en horloge automatiques</dt><dd>57 cartes de callouts en système horloge (1–12) de hens333.com, des variantes comme Coal Tower II distinguées, dans une fenêtre que les clics traversent. <a href="/fr/maps/">Voir les six styles de carte →</a></dd></div>
           <div><dt>Chrono de manche et alertes</dt><dd>Un chrono sous la map pendant la manche, le temps de recherche pendant l'attente, et un son quand le lobby est trouvé ou quand tes points de sang n'augmentent plus au plafond.</dd></div>
           <div><dt>Suivi du score</dt><dd>Compte les score events en haut à droite pendant que tu joues et additionne chaque catégorie : en anneaux, en barres ou sur une ligne à côté de la carte. Une catégorie pleine affiche MAX.</dd></div>
           <div><dt>Loadouts de tes coéquipiers</dt><dd>En survivant, appuie une fois sur Échap pendant la partie : Fog Scout lit les perks, l’objet, les add-ons et l’offrande des autres survivants dans le menu pause et les affiche à côté de chacun. En option.</dd></div>
+          <div><dt>Séries à l’écran</dt><dd>Une manche de tueur compte comme victoire à partir de 3 kills. À côté de la carte, l’overlay peut afficher ta série et ton record avec le tueur que tu joues ou en survivant. Deux raccourcis comptent une manche comme gagnée ou perdue tant que la page de stats n’a pas le résultat.</dd></div>
           <div><dt>Cartes autour du jeu</dt><dd>À côté de la map, des cartes optionnelles affichent les valeurs système, les manches du jour et la musique en cours. Place-les dans l'éditeur d'overlay, une disposition par taille d'écran.</dd></div>
           <div><dt>Touches et manette à l’écran</dt><dd>Optionnel : montre les touches de déplacement, les boutons de souris et de manette que tu maintiens. Avec un enregistrement, ils sont gardés à côté de la vidéo et réaffichés dans l’éditeur de clips.</dd></div>
           <div><dt>Notes par carte et par tueur</dt><dd>Une courte note personnelle pour chaque carte et chaque tueur, affichée sur la carte pendant la manche.</dd></div>
@@ -142,14 +146,69 @@
       <p class="small">Testé avec de vraies captures d’écran et des bannières reconstruites sur de vrais fonds de jeu. Les tests synthétiques ne remplacent pas une vraie manche.</p>
     </section>
 
+    <section class="sec" id="timers" aria-labelledby="h-timers">
+      <div class="sec-head">
+        <h2 id="h-timers">Chronos de perks</h2>
+        <p>Dead by Daylight n’affiche aucun chrono pour la durée restante d’un perk chez quelqu’un d’autre. Après un décrochage, Decisive Strike, Off the Record ou Borrowed Time peuvent encore être actifs, et tu ne le découvres que quand ils se déclenchent. Fog Scout compte ces secondes pour toi.</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>Ce qui est compté</dt><dd>Les secondes après un décrochage : protection après décrochage (10 s, chaque survivant), Borrowed Time (20 s), Dragon's Grip (30 s), Off the Record (40 s) et Decisive Strike (60 s), ou un chrono que tu nommes toi-même. Les durées du plus haut niveau, d’après le Dead by Daylight Wiki.</dd></div>
+          <div><dt>En tueur</dt><dd>Tu vois quand le survivant décroché ne peut plus t’étourdir avec Decisive Strike ni encaisser un coup grâce à Borrowed Time, et tu sais donc quand tu peux le poursuivre sans risque.</dd></div>
+          <div><dt>En survivant</dt><dd>Tu vois combien de temps un coéquipier que tu viens de décrocher est encore protégé, et quand ton propre Off the Record prend fin.</dd></div>
+          <div><dt>Une touche par chrono</dt><dd>Quatre chronos, chacun lancé par son propre raccourci ; un second appui le relance. Chaque ligne montre le symbole du perk, et un son retentit quand un chrono est écoulé.</dd></div>
+          <div><dt>Démarre tout seul</dt><dd>En option : les chronos démarrent d’eux-mêmes quand Fog Scout voit un décrochage dans la liste des survivants de DBD. En tueur, une ligne en dessous montre le niveau de crochet de chaque survivant.</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/timer-card.webp" loading="lazy" decoding="async" width="673" height="826" alt="La carte des chronos de Fog Scout 8 secondes après un décrochage : protection après décrochage avec 2 secondes restantes, Borrowed Time avec 12, Decisive Strike avec 52 et Off the Record avec 32, chacun avec le symbole du perk et une barre qui se vide, et en dessous une ligne avec les niveaux de crochet des quatre survivants."></div>
+          <figcaption>La carte des chronos 8 secondes après un décrochage, dessinée par Fog Scout avec des temps inventés. La protection après décrochage porte le symbole Endurance.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="duel" aria-labelledby="h-duel">
+      <div class="sec-head">
+        <h2 id="h-duel">Chrono de poursuite 1v1</h2>
+        <p>Pour les 1v1 entre amis : chacun poursuit une fois, et la plus longue poursuite gagne la paire. Fog Scout chronomètre les deux poursuites et tient le score, pour que personne n’ait à surveiller un chronomètre.</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>Chrono de poursuite</dt><dd>Lance et arrête une poursuite avec un raccourci, passe le chrono à l’autre camp avec un autre. En option : une mise à terre arrête le chrono d’elle-même.</dd></div>
+          <div><dt>Tableau de score en haut</dt><dd>Les deux temps, le score et le bilan de chaque camp sur un tableau au-dessus de l’image du jeu, chaque camp dans sa couleur. Après une paire, le gagnant affiche WIN, l’autre LOSE.</dd></div>
+          <div><dt>Poursuite moyenne</dt><dd>Chaque poursuite arrêtée est gardée avec sa manche, et les statistiques montrent ta poursuite moyenne.</dd></div>
+          <div><dt>Une page à part</dt><dd>L’interrupteur pour le jeu, les deux noms, les touches et des boutons pour lancer, changer de camp et remettre à zéro, sur la page 1v1 de l’appli.</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/duel-board.webp" loading="lazy" decoding="async" width="802" height="304" alt="Le tableau de score 1v1 de Fog Scout : ME à 0:47.6 avec WIN en bleu, RIVAL à 0:39.2 avec LOSE en violet, le score 3 à 1 au milieu et le bilan de chaque camp sous son temps."></div>
+          <figcaption>Le tableau de score 1v1 avec des temps inventés, dessiné par Fog Scout.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="events" aria-labelledby="h-events">
+      <div class="sec-head">
+        <h2 id="h-events">Crochets, mises à terre et événements de jeu</h2>
+        <p>En option et désactivé par défaut. Fog Scout lit la liste des survivants de DBD à gauche de l’écran : les symboles que chaque joueur y voit, rien qui vienne du jeu lui-même.</p>
+      </div>
+      <dl class="feats">
+          <div><dt>États et niveaux de crochet des survivants</dt><dd>En bonne santé, blessé, à terre, sur le crochet, mort ou échappé, et le niveau de crochet de chaque survivant. La cage de Pyramid Head et l’exil de The Judgement comptent comme un crochet.</dd></div>
+          <div><dt>Niveaux de crochet sur la carte</dt><dd>En tueur, la carte des chronos montre le niveau de crochet des quatre survivants sur une ligne.</dd></div>
+          <div><dt>Des chronos qui démarrent seuls</dt><dd>Un décrochage lance les chronos de décrochage, et une mise à terre arrête le chrono de poursuite 1v1 en cours.</dd></div>
+          <div><dt>Événements de jeu dans les enregistrements</dt><dd>Crochets, décrochages, mises à terre, coups, morts, fuites et fins de poursuite sont enregistrés avec leur heure à côté de chaque manche enregistrée.</dd></div>
+          <div><dt>Événements dans l’éditeur de clips</dt><dd>Chaque type d’événement a sa forme et sa couleur sur la timeline. N et Maj+N sautent au suivant et au précédent, et tu peux n’afficher qu’un seul type.</dd></div>
+          <div><dt>Résultat de la manche depuis la liste</dt><dd>À la fin d’une manche, Fog Scout note qui est mort et qui s’est échappé, et le compare à la page de stats.</dd></div>
+      </dl>
+    </section>
+
     <section class="sec" id="recordings" aria-labelledby="h-rec">
       <div class="split">
         <div>
           <h2 id="h-rec">Enregistrements et clips</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Enregistrement avec OBS</dt><dd>Lance et nomme les enregistrements par partie, avec un éditeur de clips pour les meilleurs moments. Chaque repère posé dans une manche peut devenir un clip à part, et Fog Scout indique combien de manches tiennent encore sur le disque.</dd></div>
+          <div><dt>La scène OBS suit le jeu</dt><dd>En option : OBS passe à ta scène de match au début du match et revient à ta scène de lobby après la manche.</dd></div>
           <div><dt>Éditeur de clips</dt><dd>Couper, masquer les noms, ajouter des sous-titres, de la musique et ta voix, assembler des clips de plusieurs manches ou faire un short vertical.</dd></div>
-          <div><dt>Moments</dt><dd>Trouve les passages calmes et les écrans de chargement sombres d’un enregistrement et propose de les couper.</dd></div>
+          <div><dt>Moments</dt><dd>Trouve les passages calmes et les écrans de chargement sombres d’un enregistrement et propose de les couper. Les crochets, mises à terre et coups de la manche deviennent aussi des moments.</dd></div>
           <div><dt>Captures Steam</dt><dd>Tes captures F12 dans une galerie : recadrer, dessiner, masquer les noms. Fog Scout enregistre une copie modifiée et ne touche jamais l’original.</dd></div>
           <div><dt>Envoi sur YouTube</dt><dd>Optionnel : envoie une manche ou un clip sur ta chaîne et se met en pause quand tu es dans un lobby.</dd></div>
           </dl>
@@ -160,13 +219,19 @@
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
-        <figure><div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Page Statistiques de Fog Scout : manches, moyenne de kills, taux d’évasion, points de sang et maps les plus jouées."></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Page Statistiques de Fog Scout : manches, moyenne de kills, taux d’évasion, points de sang et maps les plus jouées."></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Statistiques de Fog Scout, Records : série de victoires en tueur, série de fuites, meilleure série avec un même tueur, meilleure semaine en tueur et en survivant, plus de manches en un jour, plus longue session, plus longue manche et 4K le plus rapide."></div>
+          <figcaption>Statistiques et records avec des manches inventées.</figcaption>
+        </figure>
         <div>
           <h2 id="h-stats">Statistiques</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Statistiques des parties</dt><dd>Rôle, tueur, kills, évasions et points de sang par manche, ta forme selon le jour et l’heure, paires de perks et temps d’attente. Conservés sur ton PC.</dd></div>
           <div><dt>Records et sessions</dt><dd>Séries, ta meilleure semaine et chaque session, avec un court bilan quand tu fermes DBD.</dd></div>
           <div><dt>Points de sang et farming</dt><dd>Points de sang par heure, et les manches de farming comptées à part ou masquées d’un seul interrupteur.</dd></div>
+          <div><dt>Détection vérifiée</dt><dd>À quelle fréquence Fog Scout a reconnu correctement la map, le rôle et le tueur, mesuré avec la page de stats officielle.</dd></div>
+          <div><dt>Rappel de synchronisation</dt><dd>La page de stats ne garde que tes 30 derniers matchs. Fog Scout compte les manches pas encore sauvegardées et te le rappelle à temps.</dd></div>
           <div><dt>Export</dt><dd>Les manches en fichier CSV, filtrées par période, rôle, tueur ou carte.</dd></div>
           </dl>
         </div>
@@ -176,8 +241,10 @@
     <section class="sec" id="tools" aria-labelledby="h-tools">
       <div class="sec-head"><h2 id="h-tools">Outils</h2></div>
       <dl class="feats">
-          <div><dt>Région du serveur</dt><dd>Choisis les régions auxquelles tu te connectes et vois sur quel serveur de jeu tu es.</dd></div>
+          <div><dt>Région du serveur</dt><dd>Choisis les régions auxquelles tu te connectes, avec le ping de chacune, et vois sur quel serveur de jeu tu es.</dd></div>
           <div><dt>Calculateur de perks</dt><dd>Combine perks, objets et add-ons pour jusqu’à quatre survivants et un tueur, et vois ce qu’ils apportent après les rendements décroissants, tests d’habileté compris.</dd></div>
+          <div><dt>Tirage au sort</dt><dd>Tire un tueur au hasard, aucun deux fois avant que tous soient passés, et quatre perks de tueur ou de survivant au hasard.</dd></div>
+          <div><dt>Déjà essayé ?</dt><dd>L’aperçu te présente une à une les fonctions que tu n’utilises pas encore, avec « Show me », « Hide » et « No more tips ».</dd></div>
           <div><dt>Discord et Spotify</dt><dd>En option : affiche la map et ton rôle dans ton statut Discord, vois ta file d’attente Spotify.</dd></div>
           <div><dt>Tout rechercher</dt><dd>Ctrl+F trouve chaque page, réglage, carte et manche.</dd></div>
           <div><dt>Demander à Claude</dt><dd>Optionnel, avec ta propre clé API : des questions sur tes statistiques et des suggestions dans l’éditeur de clips. Seuls des chiffres et des textes fixes sont envoyés, jamais de noms de joueurs.</dd></div>
@@ -194,20 +261,24 @@
       </div>
       <div class="app">
         <div class="tabs" id="tabs" role="group" aria-label="Dans l’appli">
-          <button type="button" aria-pressed="true" data-src="/img/maps.webp" data-alt="Page Cartes de Fog Scout : toutes les cartes de callouts regroupées par royaume, avec les manches et la moyenne de kills par map.">Cartes<span>Les 56 cartes de callouts en six styles, avec tes manches et tes kills par map.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Page Overlay de Fog Scout : un éditeur de disposition avec la carte, les valeurs système, le jour et la musique placés autour de l’image du jeu.">Overlay<span>Place la carte, le chrono, les valeurs système, la musique et les loadouts de tes coéquipiers où tu veux. Des lignes en option affichent les FPS, ton dernier résultat sur la map et la série de ta session.</span></button>
+          <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Page Aperçu de Fog Scout : état de la détection et de l’enregistrement, interrupteurs des fonctions, une astuce sur une fonction pas encore utilisée et les manches du jour.">Aperçu<span>État, interrupteurs des fonctions, ta journée et ta semaine, et des astuces sur les fonctions que tu n’as pas encore essayées.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Page Cartes de Fog Scout : toutes les cartes de callouts regroupées par royaume, avec les manches et la moyenne de kills par map.">Cartes<span>Les 57 cartes de callouts en six styles, avec tes manches et tes kills par map et tes favoris.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Page Overlay de Fog Scout : la liste des éléments à gauche et un aperçu avec la carte, les valeurs système, le jour, les chronos, le tableau 1v1 et la musique autour de l’image du jeu.">Overlay<span>Place la carte, les chronos, le tableau 1v1, les valeurs système, la musique et les loadouts de tes coéquipiers où tu veux, dans un aperçu du jeu.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Page Overlay de Fog Scout avec la carte Valeurs système sélectionnée : lignes CPU, GPU, point chaud, VRAM, RAM et FPS, en haut à droite de la bande noire.">Valeurs système<span>Température et charge du CPU et du GPU, VRAM et RAM à côté du jeu, FPS via HWiNFO. Tu choisis les lignes.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Page Chronos de Fog Scout : quatre emplacements de compte à rebours avec les symboles des perks et leurs touches, le chrono personnel, et des interrupteurs pour le son, les chronos de décrochage automatiques et les niveaux de crochet des survivants.">Chronos<span>Comptes à rebours de perks après un décrochage : choisis-en quatre, règle leurs touches et active ce qui démarre tout seul.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Page 1v1 de Fog Scout : l’interrupteur du tableau avec les deux temps et le score, des boutons pour lancer, changer et remettre à zéro la poursuite, les deux noms, les touches et l’arrêt automatique sur une mise à terre.">1v1<span>Le chrono de poursuite pour les 1v1 entre amis : noms, touches et boutons au même endroit.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Page Statistiques de Fog Scout : manches, moyenne de kills, taux d’évasion, points de sang et maps les plus jouées.">Statistiques<span>Manches, kills, évasions et points de sang, stockés uniquement sur ce PC.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Statistiques de Fog Scout, Dernières manches : un tableau avec date, map, durée, attente, rôle ou tueur et région du serveur avec ping.">Historique des manches<span>Chaque manche avec la map, la durée, l'attente, le rôle et le serveur. Corrige une manche d'un clic droit.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Statistiques de Fog Scout, Dernières manches : un tableau avec date, map, durée, attente, rôle ou tueur et région du serveur avec ping.">Historique des manches<span>Chaque manche avec la map, la durée, l'attente, le rôle et le serveur. Corrige une manche, compte-la comme gagnée ou perdue, ou lis son enregistrement.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Statistiques de Fog Scout, Records : série de victoires en tueur, série de fuites, meilleure série avec un même tueur, meilleure semaine en tueur et en survivant, plus de manches en un jour, plus longue session, plus longue manche et 4K le plus rapide.">Records<span>Séries, ta meilleure semaine, ta plus longue session et ton 4K le plus rapide.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Statistiques de Fog Scout, Temps d&#x27;attente : moyenne, médiane, attente la plus courte et la plus longue, un tableau par jour et un graphique par semaine pour tueur et survivant.">Temps d'attente<span>Combien de temps dure la recherche, par jour de la semaine et par rôle, comparé à l'estimation du jeu.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/recordings.webp" data-alt="Page Enregistrements de Fog Scout : l’état de l’enregistrement et une liste de manches enregistrées avec map, rôle, résultat, durée et taille.">Enregistrements<span>Manches enregistrées, clips et captures : lire, couper et ranger.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Page Calculateur de Fog Scout : à gauche, les builds des survivants en cartes avec perks, objet et add-ons ; à droite, les temps de générateur, le résultat et la meilleure perk suivante.">Calculateur<span>Combine des perks et vois ce qu’ils apportent après les rendements décroissants.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overview.webp" data-alt="Page Aperçu de Fog Scout : map actuelle, interrupteurs des fonctions, chiffres de la semaine, valeurs système et dernières manches.">Aperçu<span>La map actuelle, ta semaine et les valeurs système en un coup d’œil.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Page Serveur de Fog Scout : une liste de 15 régions de serveur avec des cases à cocher, dont deux autorisées.">Serveur<span>Coche les régions dans lesquelles DBD peut chercher. « Allow all » annule tout.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Page Calculateur de Fog Scout : à gauche, les builds des survivants en cartes avec perks, objet et add-ons ; à droite, les temps de générateur, le résultat et la meilleure perk suivante.">Calculateur<span>Combine des perks et vois ce qu’ils apportent après les rendements décroissants, ou tire au sort un tueur et un build.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Page Serveur de Fog Scout : les régions de serveurs sur une carte par continent avec une barre de ping chacune, Francfort et Londres autorisés.">Serveur<span>Coche les régions dans lesquelles DBD peut chercher, avec une barre de ping pour chacune. « Allow all » annule tout.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/settings.webp" data-alt="Paramètres de Fog Scout, onglet Détection : interrupteurs de la détection, langues du jeu pour les noms de map et notifications.">Paramètres<span>Tout ce que fait Fog Scout au même endroit, avec une recherche par Ctrl+F.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/match-data.webp" data-alt="Paramètres de Fog Scout, Données de match : les données de match officielles de la page de stats, à quelle fréquence la map, le rôle et le tueur ont été bien reconnus, et les manches de farm.">Données de match<span>Kills, fuites et points de sang de la page de stats officielle, et à quelle fréquence la détection avait raison.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/setup.webp" data-alt="Configuration de Fog Scout, étape 2 sur 8 : à gauche la liste des étapes, la position de l’overlay avec un aperçu de la carte dans la bande noire, et l’emplacement des valeurs système.">Configuration<span>Huit étapes courtes au premier lancement : langue du jeu, overlay, raccourcis, notifications, données de match, OBS, connexions et serveur.</span></button>
         </div>
-        <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Page Cartes de Fog Scout : toutes les cartes de callouts regroupées par royaume, avec les manches et la moyenne de kills par map."></div>
+        <div class="shot"><img id="appImg" src="/img/overview.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Page Aperçu de Fog Scout : état de la détection et de l’enregistrement, interrupteurs des fonctions, une astuce sur une fonction pas encore utilisée et les manches du jour."></div>
       </div>
     </section>
 
@@ -233,7 +304,7 @@
         <li><em>Jamais</em><span>Envoi de touches clavier ou de clics souris au jeu, ni aucune automatisation d’actions en jeu.</span></li>
         <li><em>Jamais</em><span>Accès au processus du jeu : pas de lecture de mémoire, pas d’injection.</span></li>
         <li><em>Jamais</em><span>Lecture ou modification des fichiers du jeu.</span></li>
-        <li><em>Jamais</em><span>Informations cachées. La carte de callouts est une carte communautaire statique, sans générateurs ni positions. Les loadouts de tes coéquipiers viennent du menu pause, où le jeu te les montre lui-même.</span></li>
+        <li><em>Jamais</em><span>Informations cachées. La carte de callouts est une carte communautaire statique, sans générateurs ni positions. Les loadouts de tes coéquipiers viennent du menu pause, où le jeu te les montre lui-même. Les crochets et mises à terre viennent de la liste des survivants que chaque joueur voit.</span></li>
         <li class="yes"><em>Modifie</em><span>Seulement si tu utilises la fonction de région du serveur : le fichier hosts de Windows, que « Allow all » remet en état.</span></li>
       </ul>
     </section>

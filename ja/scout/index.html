@@ -98,6 +98,9 @@
   <nav class="subnav" aria-label="このページの内容">
     <div class="wrap">
       <a href="#match">マッチ中</a>
+      <a href="#timers">パークタイマー</a>
+      <a href="#duel">1v1</a>
+      <a href="#events">フックとゲームイベント</a>
       <a href="#recordings">録画とクリップ</a>
       <a href="#statistics">統計</a>
       <a href="#tools">ツール</a>
@@ -115,10 +118,11 @@
       </div>
       <div class="split">
         <dl class="feats">
-          <div><dt>自動の時計式コールアウト</dt><dd>hens333.com の時計式（1–12）コールアウトマップ 56 枚。Coal Tower II のようなレイアウトも区別し、クリックが通り抜けるウィンドウに表示します。 <a href="/ja/maps/">6 種類のマップスタイルを見る →</a></dd></div>
+          <div><dt>自動の時計式コールアウト</dt><dd>hens333.com の時計式（1–12）コールアウトマップ 57 枚。Coal Tower II のようなレイアウトも区別し、クリックが通り抜けるウィンドウに表示します。 <a href="/ja/maps/">6 種類のマップスタイルを見る →</a></dd></div>
           <div><dt>ラウンドタイマーと通知</dt><dd>ラウンド中はマップの下にタイマー、待機中はマッチング時間を表示。ロビーが見つかったときやブラッドポイントが上限で増えなくなったときに音で知らせます。</dd></div>
           <div><dt>スコアトラッカー</dt><dd>プレイ中に右上のスコアイベントを数え、カテゴリごとに合計します。マップの横にリング、バー、または1行で表示。カテゴリが満タンになると MAX と表示します。</dd></div>
           <div><dt>味方のロードアウト</dt><dd>サバイバーとしてマッチ中に一度 Esc を押すだけ：Fog Scout がポーズメニューからほかのサバイバーのパーク、アイテム、アドオン、オファリングを読み取り、それぞれの横に表示します。オプションです。</dd></div>
+          <div><dt>画面に連勝記録</dt><dd>キラーのラウンドは 3 キル以上で勝利と数えます。マップの横に、使っているキラーまたはサバイバーとしての連勝と記録をオーバーレイで表示できます。統計ページに結果が届くまでは、2 つのホットキーでラウンドを勝ち・負けとして記録できます。</dd></div>
           <div><dt>ゲームの周りのカード</dt><dd>マップの横に、システム値、今日のラウンド、再生中の音楽を表示するカードを追加できます。オーバーレイエディターで配置し、画面サイズごとにレイアウトを保存します。</dd></div>
           <div><dt>画面にキーとコントローラー</dt><dd>オプション：押している移動キー、マウスボタン、コントローラーのボタンを表示します。録画中は動画の横に保存され、クリップエディターで再び表示されます。</dd></div>
           <div><dt>マップとキラーごとのメモ</dt><dd>マップとキラーごとに短い自分用メモを残せます。ラウンド中はマップカードに表示されます。</dd></div>
@@ -142,14 +146,69 @@
       <p class="small">実際のスクリーンショットと、実際のゲーム背景に再現したバナーでテストしました。合成テストは実際のラウンドの代わりにはなりません。</p>
     </section>
 
+    <section class="sec" id="timers" aria-labelledby="h-timers">
+      <div class="sec-head">
+        <h2 id="h-timers">パークタイマー</h2>
+        <p>Dead by Daylight には、他のプレイヤーのパークがあと何秒続くかを示す時計がありません。救助のあと、Decisive Strike、Off the Record、Borrowed Time がまだ有効なことがあり、発動して初めて気づきます。Fog Scout がその秒数を代わりに数えます。</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>数えるもの</dt><dd>救助後の秒数：救助後の保護（10 秒、全サバイバー）、Borrowed Time（20 秒）、Dragon's Grip（30 秒）、Off the Record（40 秒）、Decisive Strike（60 秒）、または自分で名前を付けたタイマー。時間は Dead by Daylight Wiki による最高ティアの値です。</dd></div>
+          <div><dt>キラーのとき</dt><dd>救助されたサバイバーが Decisive Strike であなたをスタンさせたり Borrowed Time で攻撃を耐えたりできなくなる時点がわかるので、いつ安全に追えるかがわかります。</dd></div>
+          <div><dt>サバイバーのとき</dt><dd>いま救助した味方があと何秒守られているか、自分の Off the Record がいつ切れるかがわかります。</dd></div>
+          <div><dt>タイマーごとにキー 1 つ</dt><dd>4 つのタイマーはそれぞれ専用のホットキーで開始し、もう一度押すと最初からやり直します。各行にパークのアイコンが表示され、時間切れで音が鳴ります。</dd></div>
+          <div><dt>自動で開始</dt><dd>オプション：Fog Scout が DBD のサバイバーリストで救助を検出すると、タイマーが自動で始まります。キラーのときは、その下の行に各サバイバーのフック段階が表示されます。</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/timer-card.webp" loading="lazy" decoding="async" width="673" height="826" alt="救助から 8 秒後の Fog Scout のタイマーカード：救助後の保護が残り 2 秒、Borrowed Time が 12 秒、Decisive Strike が 52 秒、Off the Record が 32 秒。それぞれパークのアイコンと減っていくバー付きで、下に 4 人のサバイバーのフック段階を示す行があります。"></div>
+          <figcaption>救助から 8 秒後のタイマーカード。架空のタイムで Fog Scout が描画したものです。救助後の保護には Endurance のアイコンを使います。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="duel" aria-labelledby="h-duel">
+      <div class="sec-head">
+        <h2 id="h-duel">1v1 チェイスクロック</h2>
+        <p>友達との 1v1 用：それぞれ 1 回ずつチェイスし、長くチェイスした側がそのペアに勝ちます。Fog Scout が両方のチェイスを計測してスコアを付けるので、誰もストップウォッチを見る必要がありません。</p>
+      </div>
+      <div class="split">
+        <dl class="feats">
+          <div><dt>チェイスクロック</dt><dd>1 つのホットキーでチェイスを開始・停止し、別のキーで時計を相手側に渡します。オプションでダウン時に自動停止します。</dd></div>
+          <div><dt>上部のスコアボード</dt><dd>両者のタイム、スコア、それぞれの戦績を、ゲーム画面の上の 1 枚のボードに表示。各サイドは専用の色で、ペアが終わると勝者に WIN、もう一方に LOSE が出ます。</dd></div>
+          <div><dt>平均チェイス</dt><dd>停止したチェイスはすべてそのラウンドとともに保存され、統計に平均チェイス時間が表示されます。</dd></div>
+          <div><dt>専用ページ</dt><dd>ゲーム内表示のスイッチ、両者の名前、キー、開始・交代・リセットのボタンは、アプリの 1v1 ページにあります。</dd></div>
+        </dl>
+        <figure>
+          <div class="shot"><img src="/img/duel-board.webp" loading="lazy" decoding="async" width="802" height="304" alt="Fog Scout の 1v1 スコアボード：青の ME が 0:47.6 で WIN、紫の RIVAL が 0:39.2 で LOSE、中央にスコア 3 対 1、各タイムの下にそれぞれの戦績。"></div>
+          <figcaption>架空のタイムで Fog Scout が描いた 1v1 スコアボード。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="events" aria-labelledby="h-events">
+      <div class="sec-head">
+        <h2 id="h-events">フック、ダウン、ゲームイベント</h2>
+        <p>オプションで、初期設定はオフ。Fog Scout は画面左の DBD のサバイバーリストを読み取ります。読むのは全プレイヤーがそこで見ているアイコンだけで、ゲーム本体からは何も読みません。</p>
+      </div>
+      <dl class="feats">
+          <div><dt>サバイバーの状態とフック段階</dt><dd>無傷、負傷、ダウン、フック中、死亡、脱出、そして各サバイバーのフック段階。Pyramid Head の檻と The Judgement の追放もフックとして数えます。</dd></div>
+          <div><dt>カードにフック段階</dt><dd>キラーのとき、タイマーカードに 4 人のサバイバー全員のフック段階を 1 行で表示します。</dd></div>
+          <div><dt>自動で始まるタイマー</dt><dd>救助で救助後のタイマーが始まり、ダウンで動作中の 1v1 チェイスクロックが止まります。</dd></div>
+          <div><dt>録画にゲームイベント</dt><dd>フック、救助、ダウン、攻撃のヒット、死亡、脱出、チェイスの終わりが、録画した各ラウンドの横に時刻付きで保存されます。</dd></div>
+          <div><dt>クリップエディターにイベント</dt><dd>イベントの種類ごとにタイムライン上の形と色が異なります。N と Shift+N で次・前のイベントへジャンプでき、1 種類だけの表示もできます。</dd></div>
+          <div><dt>リストからラウンドの結果</dt><dd>ラウンドの終わりに、Fog Scout は誰が死亡し誰が脱出したかを記録し、統計ページと照合します。</dd></div>
+      </dl>
+    </section>
+
     <section class="sec" id="recordings" aria-labelledby="h-rec">
       <div class="split">
         <div>
           <h2 id="h-rec">録画とクリップ</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>OBS で録画</dt><dd>マッチごとに録画を開始して名前を付けます。ハイライト用のクリップエディター付きです。ラウンド中に付けたマークは、それぞれ個別のクリップにできます。ドライブにあと何ラウンド分入るかも表示します。</dd></div>
+          <div><dt>OBS のシーンがゲームに追従</dt><dd>オプション：マッチ開始時に OBS がマッチ用シーンへ切り替わり、ラウンド後にロビー用シーンへ戻ります。</dd></div>
           <div><dt>クリップエディター</dt><dd>カット、名前の非表示、字幕・音楽・自分の声の追加、複数ラウンドのクリップの結合、縦型ショートの作成。</dd></div>
-          <div><dt>モーメント</dt><dd>録画の中の静かな区間や暗いロード画面を見つけ、カットを提案します。</dd></div>
+          <div><dt>モーメント</dt><dd>録画の中の静かな区間や暗いロード画面を見つけ、カットを提案します。そのラウンドのフック、ダウン、ヒットもモーメントになります。</dd></div>
           <div><dt>Steam のスクリーンショット</dt><dd>F12 のスクリーンショットを1つのギャラリーに。切り抜き、描き込み、名前の非表示ができます。Fog Scout は編集したコピーを保存し、元の画像には触れません。</dd></div>
           <div><dt>YouTube へのアップロード</dt><dd>オプション：ラウンドやクリップを自分のチャンネルにアップロードし、ロビーにいる間は一時停止します。</dd></div>
           </dl>
@@ -160,13 +219,19 @@
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
-        <figure><div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout の統計ページ：ラウンド数、平均キル数、脱出率、ブラッドポイント、よく遊ぶマップ。"></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout の統計ページ：ラウンド数、平均キル数、脱出率、ブラッドポイント、よく遊ぶマップ。"></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout の統計「記録」：キラーでの連勝、脱出の連続記録、1 体のキラーでの最高連勝、キラーとサバイバーそれぞれのベストウィーク、1 日の最多ラウンド、最長セッション、最長ラウンド、最速の 4K。"></div>
+          <figcaption>架空のラウンドによる統計と記録。</figcaption>
+        </figure>
         <div>
           <h2 id="h-stats">統計</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>マッチ統計</dt><dd>ラウンドごとの役割、キラー、キル数、脱出数、ブラッドポイントに加え、曜日・時間帯ごとの調子、パークの組み合わせ、待ち時間も。すべて PC に保存します。</dd></div>
           <div><dt>記録とセッション</dt><dd>連勝、最高の1週間、各セッション。DBD を閉じると短いまとめを表示します。</dd></div>
           <div><dt>ブラッドポイントとファーミング</dt><dd>1時間あたりのブラッドポイント。ファーミングのラウンドは別に数えるか、スイッチ1つで非表示にできます。</dd></div>
+          <div><dt>検出の検証</dt><dd>Fog Scout がマップ、役割、キラーをどれだけ正しく判定したかを、公式の統計ページで測定します。</dd></div>
+          <div><dt>同期リマインダー</dt><dd>統計ページは直近 30 マッチしか保持しません。Fog Scout はまだ保存していないラウンドを数え、間に合ううちにお知らせします。</dd></div>
           <div><dt>エクスポート</dt><dd>ラウンドを CSV ファイルで。期間、役割、キラー、マップで絞り込めます。</dd></div>
           </dl>
         </div>
@@ -176,8 +241,10 @@
     <section class="sec" id="tools" aria-labelledby="h-tools">
       <div class="sec-head"><h2 id="h-tools">ツール</h2></div>
       <dl class="feats">
-          <div><dt>サーバー地域</dt><dd>接続する地域を選び、今いるゲームサーバーを確認できます。</dd></div>
+          <div><dt>サーバー地域</dt><dd>接続する地域を各地域の ping とともに選び、今いるゲームサーバーを確認できます。</dd></div>
           <div><dt>パーク計算機</dt><dd>最大 4 人のサバイバーとキラーのパーク、アイテム、アドオンを組み合わせ、効果逓減後の実際の効果を確認できます。スキルチェックも計算に含まれます。</dd></div>
+          <div><dt>シャッフル</dt><dd>ランダムにキラーを 1 体選び（全員が出るまで重複なし）、キラーまたはサバイバーのパークを 4 つランダムに選びます。</dd></div>
+          <div><dt>もう試しましたか？</dt><dd>概要ページが、まだ使っていない機能を 1 つずつ紹介します。「Show me」「Hide」「No more tips」付き。</dd></div>
           <div><dt>Discord と Spotify</dt><dd>オプション：マップと役割を Discord のステータスに表示し、Spotify の再生キューを確認できます。</dd></div>
           <div><dt>すべてを検索</dt><dd>Ctrl+F で、すべてのページ、設定、マップ、ラウンドを検索できます。</dd></div>
           <div><dt>Claude に質問</dt><dd>オプション、自分の API キーで：統計についての質問と、クリップエディターでの提案。送るのは数値と決まったテキストだけで、プレイヤー名は決して送りません。</dd></div>
@@ -194,20 +261,24 @@
       </div>
       <div class="app">
         <div class="tabs" id="tabs" role="group" aria-label="アプリの中身">
-          <button type="button" aria-pressed="true" data-src="/img/maps.webp" data-alt="Fog Scout のマップページ：すべてのコールアウトマップをレルムごとにまとめ、マップごとのラウンド数と平均キル数を表示。">マップ<span>全 56 枚のコールアウトマップを 6 種類のスタイルで。マップごとのラウンド数とキル数も表示します。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout のオーバーレイページ：マップ、システム値、今日、音楽をゲーム画面の周りに配置するレイアウトエディター。">オーバーレイ<span>マップ、タイマー、システム値、音楽、味方のロードアウトを好きな場所に配置できます。オプションの行で FPS、そのマップでの前回の結果、セッションの連続記録を表示できます。</span></button>
+          <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Fog Scout の概要ページ：検出と録画の状態、機能のオン／オフ、まだ使っていない機能のヒント、今日のラウンド。">概要<span>状態、機能のオン／オフ、今日と今週、まだ試していない機能のヒント。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Fog Scout のマップページ：すべてのコールアウトマップをレルムごとにまとめ、マップごとのラウンド数と平均キル数を表示。">マップ<span>全 57 枚のコールアウトマップを 6 種類のスタイルで。マップごとのラウンド数とキル数、お気に入りも表示します。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout のオーバーレイページ：左に要素のリスト、その横にマップ、システム値、今日、タイマー、1v1 スコアボード、音楽をゲーム画面の周りに配置したプレビュー。">オーバーレイ<span>マップ、タイマー、1v1 スコアボード、システム値、音楽、味方のロードアウトを、ゲームのプレビュー上で好きな場所に配置できます。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Fog Scout のオーバーレイページで「システム値」カードを選択した状態：CPU、GPU、ホットスポット、VRAM、RAM、FPS の行が黒帯の右上にあります。">システム値<span>CPU と GPU の温度と負荷、VRAM と RAM をゲームの横に表示し、FPS は HWiNFO から取得します。表示する行は自由に選べます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Fog Scout のタイマーページ：パークのアイコンとキーを持つ 4 つのカウントダウン枠、自分のタイマー、サウンド・救助タイマーの自動開始・サバイバーのフック段階のスイッチ。">タイマー<span>救助後のパークのカウントダウン：4 つを選び、キーを設定し、自動で始めるものをオンにします。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Fog Scout の 1v1 ページ：両者のタイムとスコアを表示するスコアボードのスイッチ、チェイスの開始・交代・リセットのボタン、2 つの名前、キー、ダウン時の自動停止。">1v1<span>友達との 1v1 用チェイスクロック：名前、キー、ボタンを 1 か所に。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Fog Scout の統計ページ：ラウンド数、平均キル数、脱出率、ブラッドポイント、よく遊ぶマップ。">統計<span>ラウンド、キル、脱出、ブラッドポイントを、この PC にだけ保存します。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog Scout の統計「最近のラウンド」：日付、マップ、長さ、待ち時間、役割またはキラー、サーバー地域と ping を並べた表。">ラウンド履歴<span>すべてのラウンドをマップ、長さ、待ち時間、役割、サーバーとともに記録。右クリックでラウンドを修正できます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog Scout の統計「最近のラウンド」：日付、マップ、長さ、待ち時間、役割またはキラー、サーバー地域と ping を並べた表。">ラウンド履歴<span>すべてのラウンドをマップ、長さ、待ち時間、役割、サーバーとともに記録。ラウンドの修正、勝ち・負けの記録、録画の再生ができます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Fog Scout の統計「記録」：キラーでの連勝、脱出の連続記録、1 体のキラーでの最高連勝、キラーとサバイバーそれぞれのベストウィーク、1 日の最多ラウンド、最長セッション、最長ラウンド、最速の 4K。">記録<span>連勝、ベストウィーク、最長セッション、最速の 4K。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Fog Scout の統計「待ち時間」：平均、中央値、最短と最長の待ち時間、曜日ごとの表、キラーとサバイバーの週ごとのグラフ。">待ち時間<span>マッチングにかかる時間を曜日と役割ごとに、ゲームの予想時間と比べて表示します。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/recordings.webp" data-alt="Fog Scout の録画ページ：録画の状態と、マップ、役割、結果、長さ、サイズが並ぶ録画済みラウンドの一覧。">録画<span>録画したラウンド、クリップ、スクリーンショットを再生、カット、整理できます。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog Scout の計算ページ：左にパーク・アイテム・アドオン付きのカードで表示したサバイバーのビルド、右に発電機の時間、結果、次に入れるべき最適なパーク。">計算機<span>パークを組み合わせ、効果逓減後の効果を確認できます。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overview.webp" data-alt="Fog Scout の概要ページ：現在のマップ、機能のオン／オフ、今週の数値、システム値、最近のラウンド。">概要<span>現在のマップ、今週の成績、システム値をひと目で確認できます。</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog Scout のサーバーページ：15 のサーバー地域のチェックボックス一覧。そのうち 2 つが許可されています。">サーバー<span>DBD が検索してよい地域にチェックを入れます。「Allow all」で元に戻せます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/calculator.webp" data-alt="Fog Scout の計算ページ：左にパーク・アイテム・アドオン付きのカードで表示したサバイバーのビルド、右に発電機の時間、結果、次に入れるべき最適なパーク。">計算機<span>パークを組み合わせて効果逓減後の効果を確認したり、キラーとビルドをシャッフルしたりできます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/server.webp" data-alt="Fog Scout のサーバーページ：大陸ごとのカードにサーバー地域が並び、それぞれに ping バー。フランクフルトとロンドンが許可されています。">サーバー<span>DBD が検索してよい地域にチェックを入れます。地域ごとに ping バー付き。「Allow all」で元に戻せます。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/settings.webp" data-alt="Fog Scout の設定「検出」タブ：検出のスイッチ、マップ名のゲーム言語、通知。">設定<span>Fog Scout のすべての機能を一か所に。Ctrl+F で検索できます。</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/match-data.webp" data-alt="Fog Scout の設定「マッチデータ」：統計ページの公式マッチデータ、マップ・役割・キラーの判定がどれだけ正しかったか、ファームラウンド。">マッチデータ<span>公式統計ページのキル、脱出、ブラッドポイント、そして検出がどれだけ正しかったか。</span></button>
           <button type="button" aria-pressed="false" data-src="/img/setup.webp" data-alt="Fog Scout のセットアップ、ステップ 2/8：左にステップの一覧、黒帯にマップのプレビューを表示したオーバーレイの位置、システム値の表示場所。">初期設定<span>初回起動時の 8 つの短いステップ：ゲーム言語、オーバーレイ、ホットキー、通知、マッチデータ、OBS、接続、サーバー。</span></button>
         </div>
-        <div class="shot"><img id="appImg" src="/img/maps.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout のマップページ：すべてのコールアウトマップをレルムごとにまとめ、マップごとのラウンド数と平均キル数を表示。"></div>
+        <div class="shot"><img id="appImg" src="/img/overview.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout の概要ページ：検出と録画の状態、機能のオン／オフ、まだ使っていない機能のヒント、今日のラウンド。"></div>
       </div>
     </section>
 
@@ -233,7 +304,7 @@
         <li><em>しないこと</em><span>ゲームへのキーボードやマウスの入力、ゲーム操作の自動化。</span></li>
         <li><em>しないこと</em><span>ゲームプロセスへのアクセス：メモリの読み取りもインジェクションもしません。</span></li>
         <li><em>しないこと</em><span>ゲームファイルの読み取りや変更。</span></li>
-        <li><em>しないこと</em><span>隠された情報。コールアウトマップは静的なコミュニティマップで、発電機や位置の情報は含みません。味方のロードアウトは、ゲーム自体が表示するポーズメニューから読み取ります。</span></li>
+        <li><em>しないこと</em><span>隠された情報。コールアウトマップは静的なコミュニティマップで、発電機や位置の情報は含みません。味方のロードアウトは、ゲーム自体が表示するポーズメニューから読み取ります。フックとダウンは、全プレイヤーが見ているサバイバーリストから読み取ります。</span></li>
         <li class="yes"><em>変更するもの</em><span>サーバー地域機能を使う場合のみ：Windows の hosts ファイル。「Allow all」で元に戻ります。</span></li>
       </ul>
     </section>

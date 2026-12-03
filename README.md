@@ -30,8 +30,16 @@ The HTML in the repository root and in the language folders (`de/`, `fr/`, …) 
   screenshot, make both sizes (WebP, quality 80). It is also the picture at the top of `/scout/`. The other
   `img/match-*.webp` are not shown at the moment.
 - Pictures of the programs (`img/maps.webp`, `overlay`, `statistics`, `recordings`, `calculator`, `overview`, `server`,
-  `overlay-system`, `stats-rounds`, `stats-waiting`, `settings`, `setup`, `translate-app`): screenshots of the real windows with made-up data, 1560×1180 for Fog Scout. No real rounds, pings
-  or keys may be in them.
+  `overlay-system`, `stats-rounds`, `stats-waiting`, `stats-records`, `timers`, `duel`, `match-data`, `settings`, `setup`,
+  `translate-app`): screenshots of the real windows with made-up data, 1560×1180 for Fog Scout. No real rounds, pings
+  or keys may be in them. Fog Scout's come from `tools/scout/make_shots.py <fog-scout checkout> <out folder>`: its
+  `tools/screenshots.py` offscreen (dark, English, zoom 1.0) on a throw-away root with made-up rounds and stats-page
+  matches, a made-up hosts file and pings (never this PC's), and the calculator example. For the recordings, map a
+  folder as a drive first (`subst R: <folder>`, set `SHOTS_REC=R:\Videos\Fog Scout`, afterwards `subst R: /D`) so no
+  user path shows. Needs a venv with Fog Scout's `requirements.txt`. Pick the pages, save as WebP (quality 80).
+- `img/timer-card.webp` and `img/duel-board.webp`: the timers card (8 seconds after an unhook) and the 1v1
+  scoreboard of Fog Scout, drawn by `tools/scout/draw_cards.py <fog-scout checkout> <out folder>`
+  (`app_timers.picture`, `duel.picture`) with made-up times. The perk symbols of the timers are pictures from the Dead by Daylight Wiki that Fog Scout ships.
 - Pictures of Emberwrit (`img/emberwrit-*.webp`): the grey combat prototype, rebuilt from the C++ code of the game
   (arena, figures, colours, sizes, camera and HUD) by `tools/emberwrit/scene.html` with three.js. In that folder run
   `npm i three@0.170.0`, then `node shoot.cjs duel strike dodge arena` (Playwright with Chromium); it writes
