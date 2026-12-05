@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Een nieuwe game van senisinx · vroege ontwikkeling</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Een pest heeft zich door een stad verspreid en de mensen zijn hun namen kwijt. Je wordt wakker zonder herinnering. Als de dood dichtbij komt, rijst een tweede zelf op uit de sintels: een schaduw met gloeiende barsten en twee zwaarden.</p>
-      <p class="lede">Sla barsten in je vijanden en kies dan: genees ermee als mens, of besteed ze aan één verpletterende slag met het grote zwaard. Ontdek wie je vijanden ooit waren, en wat jij daarmee te maken hebt.</p>
-      <p class="stamp">Gevechtsprototype · grijze testarena · geen releasedatum</p>
+      <p class="lede">Een plaag heeft zich door een stad verspreid, en haar mensen zijn hun namen kwijt. Je ontwaakt zonder herinnering. Als de dood dichtbij komt, rijst er uit de sintels een tweede zelf op: een schaduw met gloeiende barsten en klingen van as.</p>
+      <p class="lede">Sla als het duistere zelf barsten in je vijanden en beslis dan als mens: genees jezelf ermee of besteed ze aan één verpletterende slag met het grote zwaard. Ontdek wie je vijanden ooit waren, en wat jij ermee te maken hebt.</p>
+      <p class="stamp">Gevechtsprototype geprogrammeerd · hoofdpersonage in de maak · geen releasedatum</p>
       <span class="small meta">Singleplayer · third person · dark fantasy · pc, gemaakt voor een controller, muis en toetsenbord volledig ondersteund</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="De grijze testarena van achter de speler: een donkere cilinder met een zwaard staat tegenover een lichte oefenvijand die zijn knots heft; een gouden ruit markeert het vastgezette doel."></div>
-      <figcaption>Het gevechtsprototype zoals het nu is: jij, de oefenvijand met geheven knots, de lock-on-markering en de levensbalken. Voor deze pagina nagebouwd uit de code van het prototype, met zijn vormen, kleuren, maten en schermteksten; geen screenshot uit de engine.</figcaption>
+      <figcaption>Het gevechtsprototype na zijn eerste vier stappen: jij, de oefenvijand met geheven knots, de markering voor het vastzetten op een doel en de levensbalken. Voor deze pagina nagebouwd uit de code van het prototype, met zijn vormen, kleuren, maten en schermteksten; geen screenshot uit de engine.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Drie stijlen</a>
       <a href="#city">De stad</a>
       <a href="#status">Vroege fase</a>
+      <a href="#progress">Hoe het groeide</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>vormen: de mens met een langzwaard, het duistere zelf met twee zwaarden of een groot zwaard</span></div>
-      <div><b>3</b><span>vechtstijlen, vrij te wisselen midden in een gevecht</span></div>
+      <div><b>2</b><span>vormen: de mens met twee zwaarden die samen een groot zwaard worden, het duistere zelf met klingen van as</span></div>
+      <div><b>3</b><span>vechtstijlen: twee voor de mens, één voor het duistere zelf</span></div>
       <div><b>5</b><span>barsten hoogstens op één vijand; bij vijf wankelt hij</span></div>
       <div><b>1.5–3</b><span>uur speeltijd, zoals gepland</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Een typische uitwisseling">
         <li><b>Perfect pareren</b><span>als mens, op het laatste moment</span></li>
-        <li><b>Van vorm wisselen</b><span>het duistere zelf begint met twee zwaarden</span></li>
+        <li><b>Van vorm wisselen</b><span>het duistere zelf vecht met klingen van as</span></li>
         <li><b>Barsten slaan</b><span>tot vijf, gloeiend op de vijand</span></li>
-        <li><b>Genezen of breken</b><span>besteed de barsten aan leven of aan één zware slag</span></li>
+        <li><b>Genezen of breken</b><span>weer als mens de barsten besteden aan leven of aan één zware slag</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>De perfecte parade</dt><dd>Als mens pareer je zonder uithoudingsvermogen. Een perfecte parade houdt alle schade tegen en opent een moment om van vorm te wisselen; een late parade vermindert de schade alleen. Blijven blokken kan niet, en een gemiste parade laat je open.</dd></div>
-        <div><dt>Twee vormen, één risico</dt><dd>Wissel vrij buiten een gevecht, in vaste vensters na treffers en direct na een perfecte parade. Het duistere zelf is snel en sterk, maar krijgt anderhalf keer zoveel schade en kan helemaal niet genezen.</dd></div>
-        <div><dt>Barsten</dt><dd>De twee zwaarden van het duistere zelf slaan barsten in de vijand. Bij vijf wankelt hij. Zonder treffers vervagen de barsten na een paar seconden.</dd></div>
-        <div><dt>Helende Scheur of Brekende Scheur</dt><dd>Alleen de speciale aanvallen besteden barsten: het langzwaard maakt er leven van, het grote zwaard één zware slag. Genezende drankjes werken alleen in menselijke vorm.</dd></div>
+        <div><dt>De perfecte parade</dt><dd>Als mens met twee zwaarden pareer je zonder uithoudingsvermogen. Een perfecte parade stopt alle schade en opent een moment om van vorm te wisselen; een late beperkt alleen de schade. Blijven blokken kan niet, en een gemiste parade laat je onbeschermd.</dd></div>
+        <div><dt>Twee vormen, één risico</dt><dd>Wissel vrij buiten een gevecht, in vaste vensters na treffers en direct na een perfecte parade. Het duistere zelf is snel, maar krijgt anderhalf keer zoveel schade en kan helemaal niet genezen.</dd></div>
+        <div><dt>Barsten</dt><dd>De klingen van as van het duistere zelf slaan barsten in de vijand. Bij vijf wankelt hij. Zonder treffers vervagen de barsten na een paar seconden.</dd></div>
+        <div><dt>Helende Scheur of Brekende Scheur</dt><dd>Alleen de speciale aanvallen van de mens besteden barsten: de twee zwaarden maken er leven van, het grote zwaard één zware slag. Helende drankjes werken alleen in menselijke vorm.</dd></div>
         <div><dt>Schaduwsprong</dt><dd>In plaats van een ontwijkstap springt het duistere zelf in elke richting, zelfs dwars door vijanden en bosses, en landt nooit in een muur of een afgrond.</dd></div>
         <div><dt>Gevaar dat je kunt lezen</dt><dd>Aanvallen die je niet kunt pareren, zie je aan beweging, geluid en een rond zegel dat in het midden breekt. Treffers werpen as en sintels op in plaats van bloed. Geen uithoudingsvermogen: hersteltijden en timing maken een eind aan knoppenrammen.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="De oefenvijand licht oranje op als het zwaard van de speler hem raakt"></div><p>Een treffer: de vijand gloeit als sintels in plaats van te bloeden</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="De oefenvijand slaat zijn knots omlaag terwijl de speler opzij is gestapt"></div><p>Een ontwijkstap opzij terwijl de knots neerkomt</p></div>
         </div>
-        <figcaption>Stap 3 en 4 van het prototype: het langzwaard met drie slagen en een korte hitstop, het vaste ritme van de oefenvijand, de ontwijkstap. Nagebouwd uit de code, net als de afbeelding hierboven.</figcaption>
+        <figcaption>Stappen 3 en 4 van het prototype, voordat de wapens opnieuw werden verdeeld: drie treffers met een korte hit stop, het vaste ritme van de oefenvijand, de ontwijkstap. Uit de code nagebouwd zoals het beeld hierboven.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Stijl</th><th>Aanvallen</th><th>Speciaal</th><th>Verdediging</th><th>Sterkte / zwakte</th></tr></thead>
           <tbody>
-            <tr><td>Mens: langzwaard</td><td>3 heldere, ritmische slagen</td><td>Helende Scheur: besteedt alle barsten, geneest</td><td>Pareren, korte ontwijkstap</td><td>Veiliger / minder snelheid en schade</td></tr>
-            <tr><td>Duister zelf: twee zwaarden</td><td>4 snelle slagen die barsten slaan</td><td>Een uitval die meerdere barsten slaat</td><td>Schaduwsprong</td><td>Snel / weinig schade per slag</td></tr>
-            <tr><td>Duister zelf: groot zwaard</td><td>2 zware slagen die verdediging breken; vasthouden om op te laden</td><td>Brekende Scheur: besteedt alle barsten, veel schade</td><td>Schaduwsprong met een langere pauze</td><td>Lichte treffers onderbreken zijn zwaaien niet / traag, een misser is riskant, volle schade</td></tr>
+            <tr><td>Mens: twee zwaarden</td><td>3 heldere, ritmische slagen</td><td>Helende Scheur: besteedt alle barsten, geneest</td><td>Pareren, korte ontwijkstap</td><td>Veiliger / minder snelheid en schade</td></tr>
+            <tr><td>Mens: groot zwaard, beide zwaarden samengevoegd</td><td>2 zware slagen die verdediging breken; vasthouden om op te laden</td><td>Brekende Scheur: besteedt alle barsten, veel schade</td><td>Korte ontwijkstap, geen parade</td><td>Lichte treffers onderbreken zijn zwaaien niet / traag, een misser is riskant, volle schade</td></tr>
+            <tr><td>Duister zelf: klingen van as</td><td>4 snelle slagen die barsten slaan</td><td>Een uitval die meerdere barsten slaat</td><td>Schaduwsprong</td><td>Snel / weinig schade per slag, meer schade ontvangen, geen genezing</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">De twee zwaarden van het duistere zelf voegen zich op elk moment samen tot het grote zwaard; een gloeiende naad sluit de breuk ertussen. De besturing is in de eerste plaats voor een controller gemaakt en helemaal aan te passen.</p>
+      <p class="small">De mens voegt zijn twee zwaarden op elk moment samen tot het grote zwaard; een gloeiende naad sluit de breuk ertussen. Als hij van vorm wisselt, vallen de zwaarden uiteen tot as, en uit de onderarmen van het duistere zelf groeien klingen van as en sintels. De besturing is eerst voor een controller gemaakt en helemaal aan te passen.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Hoe ver het is</h2>
-        <p>Emberwrit is een werktitel. De game wordt gebouwd in Unreal Engine 5 en C++, stap voor stap, en elke fase heeft een eigen akkoord nodig. Nu krijgt het eerste gevechtsprototype vorm in een grijze testarena.</p>
+        <p>Emberwrit is een werktitel. De game wordt gebouwd in Unreal Engine 5 en C++, stap voor stap, en elke fase heeft een eigen akkoord nodig. Het gevechtsprototype is volledig geprogrammeerd; nu krijgt het hoofdpersonage vorm.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Fase</th><th>Wat</th><th>Stand</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Project, engine, tools en back-ups</td><td>klaar</td></tr>
-            <tr class="next"><td>1A</td><td>Basisgevecht: camera, langzwaard, ontwijken en pareren, het duistere zelf, barsten en genezen, groot zwaard, een testvijand. Vier van de tien stappen zijn klaar.</td><td>bezig</td></tr>
-            <tr><td>1B</td><td>Uitgebreid gevecht: het wankelen bij vijf barsten, de opgeladen aanval, door vijanden springen, groepen</td><td>gepland</td></tr>
-            <tr><td>2</td><td>Figuren, animaties en de realistische look: één figuur in beide vormen en een kort stuk steeg</td><td>gepland</td></tr>
+            <tr><td>1A</td><td>Basisgevecht: camera, twee zwaarden met ontwijken en pareren, het duistere zelf met klingen van as, barsten en genezen, het grote zwaard, een testvijand met dekking. Alle tien stappen zijn geprogrammeerd en slagen voor automatische tests in echte gevechten.</td><td>in test</td></tr>
+            <tr><td>1B</td><td>Uitgebreid gevecht: het wankelen bij vijf barsten, de opgeladen aanval, de sprong door vijanden heen, cameraafstand en groepen. Alle delen zijn geprogrammeerd, maar nog niet gespeeld.</td><td>in test</td></tr>
+            <tr class="next"><td>2</td><td>Personages, animaties en de realistische look: één personage in beide vormen en een kort stuk steeg. Begonnen met de menselijke vorm van het hoofdpersonage.</td><td>bezig</td></tr>
             <tr><td>3</td><td>Een vertical slice: een deel van de pestwijk in definitieve kwaliteit, met de Smid, zijn sporen en zijn verlossing</td><td>gepland</td></tr>
             <tr><td>4</td><td>De hele pestwijk en de Pestdokter</td><td>gepland</td></tr>
             <tr><td>5</td><td>De volledige game: het archief, de finale en beide eindes</td><td>gepland</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="De grijze testarena van bovenaf: een vierkante vloer met muren, vier pilaren, een laag blok, de speler en de oefenvijand"></div><p>De testarena: 30 bij 30 meter, vier pilaren en een laag blok om snelheid, afstand en de camera te beoordelen</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="De speler met lock-on op de oefenvijand, met de levensbalken en de besturing linksonder"></div><p>Lock-on, levensbalken en de besturing in beeld, in het Duits, zoals de eerste teksten van de game</p></div>
         </div>
-        <figcaption>Het prototype op 1 december 2026, nagebouwd uit de code. De lage zon is al het licht dat voor de game gepland is.</figcaption>
+        <figcaption>Het prototype na zijn eerste vier stappen, nagebouwd uit zijn code. De lage zon is al het licht dat voor de game gepland is.</figcaption>
       </figure>
-      <p class="small">Na 1A volgt een beslissing: zijn pareren, van vorm wisselen en de keuze tussen genezing en schade leuk? Dan gaat de game verder, verandert hij of stopt hij. Realistische figuren en plekken komen pas in fase 2; tot dan is alles grijze vormen.</p>
+      <p class="small">Het hoofdpersonage is een gevallen archivaris van midden dertig, in rode kleren die afsteken tegen de blauwgrijze stad, met littekens in zijn gezicht en twaalf kleine tekens van de vloek in zijn hals gebrand. Zijn twee zwarte zwaarden gloeien goud. Een eerste testfiguur met ontwerpkleding en de zwaarden beweegt al in Unreal: stilstaan, een stap en een zwaardslag.</p>
+      <p class="small">Nog open is de beslissing over het gevechtsprototype: zijn pareren, van vorm wisselen en de keuze tussen genezing en schade leuk? Die valt tijdens het spelen, naast fase 2. Daarna gaat de game verder, verandert hij of stopt hij. Tot de personages klaar zijn, blijft de arena van grijze vormen.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Hoe het groeide</h2>
+        <p>Elke stap laat een beeld achter. De oudere blijven op deze pagina, zodat je Emberwrit kunt volgen van de eerste grijze vormen tot vandaag.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 november 2026</time>
+          <h3>Het idee op papier</h3>
+          <p>Concept, verhaal, gevechtsregels en het plan in fasen zijn opgeschreven. Nog geen regel code.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 december 2026</time>
+          <h3>Gevechtsprototype, stappen 1 tot 4</h3>
+          <p>Een grijze arena, de camera en het vastzetten op een doel, een eerste zwaard met drie treffers, de oefenvijand en de ontwijkstap. De beelden onder ‘Pareren, wisselen, breken’ en ‘Hoe ver het is’ tonen deze stand.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 december 2026</time>
+          <h3>Gevechtsprototype, stappen 5 tot 10 en 1B</h3>
+          <p>Pareren, het duistere zelf, barsten en genezen, het grote zwaard en een testvijand met dekking, daarna het wankelen, de opgeladen aanval, de sprong door vijanden heen en groepen. Op dezelfde dag werden de wapens opnieuw verdeeld: twee zwaarden en het grote zwaard voor de mens, klingen van as voor het duistere zelf.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 december 2026</time>
+          <h3>Het hoofdpersonage krijgt een gezicht</h3>
+          <p>Gezicht en haar van de menselijke vorm, littekens in het gezicht en de twaalf tekens van de vloek op de rechterkant van de hals, uitgeprobeerd op het personage.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="Het gezicht van het hoofdpersonage van voren, schuin en van opzij, met donker schouderlang haar en stoppels"></div>
+            <figcaption>Het gezicht met het opgeslagen kapsel, van drie kanten. Gerenderd in Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 december 2026</time>
+          <h3>Zwaarden en kleding</h3>
+          <p>De twee zwarte zwaarden als helften van één gespleten kling, en ontwerpkleding: een rood hemd, een borstschild van boekbanden, een bundel papieren, een gescheurde en verstelde broek.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="De testfiguur in een rood hemd, een donker borstschild en een wijde donkere broek met lappen, met in elke hand een zwart zwaard"></div><p>Ontwerpkleding en beide zwaarden op de testfiguur, nog zonder haar</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Drie zwarte zwaarden met gouden barsten en ronde gouden pareerstukken: de linkerhelft, de rechterhelft en beide samengevoegd tot één kling"></div><p>Een ontwerp van de zwaarden: de twee helften en het samengevoegde grote zwaard</p></div>
+            </div>
+            <figcaption>Beide gerenderd in Blender. Vormen, kleuren en details zijn ontwerpen en kunnen nog veranderen.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 december 2026</time>
+          <h3>De eerste beweging in Unreal</h3>
+          <p>Een korte eigen beweging, gemaakt in Blender en afgespeeld op de figuur in Unreal: stilstaan, een stap en een zwaardslag.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Tien beelden van de figuur in rood en zwart, van opzij en van voren: hij staat, zet een stap naar voren en zwaait met een zwaard"></div>
+            <figcaption>Beelden uit de bewegingstest van opzij en van voren. Haar en het duistere zelf ontbreken nog aan de bewegende figuur.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

@@ -45,6 +45,10 @@ The HTML in the repository root and in the language folders (`de/`, `fr/`, …) 
   `npm i three@0.170.0`, then `node shoot.cjs duel strike dodge arena` (Playwright with Chromium); it writes
   `out-<shot>.png` at 1600×900. Save `duel` as WebP (quality 80) at 1600 and 960 wide, the others at 1280×720. After
   a new step of the prototype, change the scene to match the code.
+- Pictures of the figure work of Emberwrit (`img/emberwrit-face`, `-outfit`, `-swords`, `-motion`): renders from the
+  Emberwrit project (`Saved/Concepts/`), cropped without labels and saved as WebP (quality 80). They belong to the
+  history section of `/emberwrit/`, which keeps older pictures and adds new ones with a date. The close-ups of the
+  curse marks stay off the page until their shapes are checked.
 - `img/score.webp`: the score tracker of Fog Scout in its three looks, drawn by `fogscout.scoreview.picture` with made-up points and Fog Scout's own icons (never the game's). After a change to the look, draw it again the same way.
 - `data/maps.json`, `img/maps/`: three callout maps in the six map styles for `/maps/`, made from Fog Scout. Do not edit
   them; run `python3 tools/import_maps.py <path to a fog-scout checkout>` to show other maps or after a change to the

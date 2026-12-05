@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">senisinx 的新游戏 · 早期开发</p>
       <h1>Emberwrit</h1>
-      <p class="lede">一场瘟疫在城中蔓延，城里的人失去了自己的名字。你醒来时没有任何记忆。当死亡逼近，第二个自我从余烬中升起：一道带着发光裂痕、手持双剑的暗影。</p>
-      <p class="lede">在敌人身上打出裂痕，然后做出选择：以人类形态用它们治疗，或者把它们全部用在巨剑的一记重击上。弄清楚你的敌人曾经是谁，以及这和你有什么关系。</p>
-      <p class="stamp">战斗原型 · 灰色测试场 · 暂无发售日期</p>
+      <p class="lede">一场瘟疫在一座城市中蔓延，城中的人们失去了自己的名字。你醒来时没有任何记忆。当死亡逼近，第二个自我从余烬中升起：一道带着发光裂痕和灰烬之刃的暗影。</p>
+      <p class="lede">以黑暗自我在敌人身上打出裂痕，再以人类之身做出选择：用它们治疗自己，或把它们全部用在巨剑的一记毁灭重击上。查明你的敌人曾经是谁，以及这一切与你有什么关系。</p>
+      <p class="stamp">战斗原型已编写完成 · 主角制作中 · 暂无发售日期</p>
       <span class="small meta">单人 · 第三人称 · 黑暗奇幻 · PC，为手柄设计，完整支持键鼠</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="从玩家身后看灰色测试场：一个持剑的深色圆柱体面对一个举起棍棒的浅色练习敌人；金色菱形标出锁定的目标。"></div>
-      <figcaption>战斗原型的现状：你、举起棍棒的练习敌人、锁定标记和生命条。为本页根据原型代码重建，保留了它的形状、颜色、尺寸和屏幕文字；不是引擎截图。</figcaption>
+      <figcaption>完成前四步后的战斗原型：你、举起棍棒的练习敌人、锁定标记和生命条。为本页根据原型代码重建，保留了它的形状、颜色、尺寸和屏幕文字；并非引擎截图。</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">三种风格</a>
       <a href="#city">城市</a>
       <a href="#status">早期阶段</a>
+      <a href="#progress">成长历程</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>种形态：持长剑的人类，持双剑或巨剑的黑暗自我</span></div>
-      <div><b>3</b><span>种战斗风格，可在战斗中随时切换</span></div>
+      <div><b>2</b><span>种形态：持双剑的人类，双剑可合为巨剑；持灰烬之刃的黑暗自我</span></div>
+      <div><b>3</b><span>种战斗风格：人类两种，黑暗自我一种</span></div>
       <div><b>5</b><span>单个敌人身上最多的裂痕数；满五道时敌人会踉跄</span></div>
       <div><b>1.5–3</b><span>小时游戏时长（计划）</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="一次典型的交锋">
         <li><b>完美招架</b><span>以人类形态，在最后一刻</span></li>
-        <li><b>切换形态</b><span>黑暗自我先持双剑</span></li>
+        <li><b>切换形态</b><span>黑暗自我用灰烬之刃战斗</span></li>
         <li><b>打出裂痕</b><span>最多五道，在敌人身上发光</span></li>
-        <li><b>治疗或破击</b><span>把裂痕用于恢复生命，或用于一记重击</span></li>
+        <li><b>治疗或破击</b><span>变回人类，把裂痕用于生命或一记重击</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>完美招架</dt><dd>人类形态招架不消耗耐力。完美招架能挡下全部伤害，并留出切换形态的时机；招架太晚只能减轻伤害。无法持续格挡，招架落空会让你露出破绽。</dd></div>
-        <div><dt>两种形态，一种风险</dt><dd>在战斗外可以随意切换，战斗中则在命中后的固定窗口内和完美招架之后立即切换。黑暗自我又快又强，但受到的伤害增加一半，而且完全无法治疗。</dd></div>
-        <div><dt>裂痕</dt><dd>黑暗自我的双剑会在敌人身上打出裂痕。满五道时敌人会踉跄。没有命中时，裂痕几秒后就会消退。</dd></div>
-        <div><dt>愈合裂隙或破碎裂隙</dt><dd>只有特殊攻击会消耗裂痕：长剑把它们转化为生命，巨剑把它们转化为一记重击。治疗药水只在人类形态下有效。</dd></div>
+        <div><dt>完美招架</dt><dd>以持双剑的人类形态招架不消耗耐力。完美招架会挡下全部伤害，并留出一个切换形态的时机；招架偏晚只能减少伤害。无法持续格挡，招架失误会让你露出破绽。</dd></div>
+        <div><dt>两种形态，一种风险</dt><dd>在战斗外可自由切换，在命中后的固定时机内以及完美招架后也可立刻切换。黑暗自我速度快，但受到的伤害多出一半，而且完全无法治疗。</dd></div>
+        <div><dt>裂痕</dt><dd>黑暗自我的灰烬之刃会在敌人身上打出裂痕。满五道时敌人会踉跄。没有命中时，裂痕几秒后就会消退。</dd></div>
+        <div><dt>愈合裂隙或破碎裂隙</dt><dd>只有人类的特殊攻击会消耗裂痕：双剑把它们化为生命，巨剑化为一记重击。治疗药水只在人类形态下有效。</dd></div>
         <div><dt>暗影跃</dt><dd>黑暗自我没有闪避步，而是向任意方向跃出，甚至能直接穿过敌人和首领，而且绝不会落进墙里或深渊。</dd></div>
         <div><dt>看得懂的危险</dt><dd>无法招架的攻击会通过动作、声音和一个从中间碎裂的圆形封印显示出来。命中时溅出的是灰烬和余烬，而不是血。没有耐力：硬直时间和时机把握杜绝了乱按按键。</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="玩家的剑击中练习敌人时，敌人闪出橙光"></div><p>一次命中：敌人像余烬一样发光，而不是流血</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="练习敌人挥下棍棒，玩家已经闪到一旁"></div><p>棍棒落下时向侧面闪避一步</p></div>
         </div>
-        <figcaption>原型的第 3 步和第 4 步：三连击的长剑和短暂的命中停顿、练习敌人固定的节奏、闪避步。和上图一样根据代码重建。</figcaption>
+        <figcaption>原型第 3 和第 4 步，武器重新分配之前：三次命中加短暂的命中停顿、练习敌人的固定节奏、闪避步。与上图一样根据代码重建。</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>风格</th><th>攻击</th><th>特殊</th><th>防御</th><th>优势 / 劣势</th></tr></thead>
           <tbody>
-            <tr><td>人类：长剑</td><td>3 次清晰、有节奏的攻击</td><td>愈合裂隙：消耗所有裂痕，治疗</td><td>招架，短距离闪避步</td><td>更安全 / 速度和伤害较低</td></tr>
-            <tr><td>黑暗自我：双剑</td><td>4 次打出裂痕的快速攻击</td><td>一次打出多道裂痕的突刺</td><td>暗影跃</td><td>快速 / 每击伤害低</td></tr>
-            <tr><td>黑暗自我：巨剑</td><td>2 次破防的重击；按住可蓄力</td><td>破碎裂隙：消耗所有裂痕，高伤害</td><td>停顿更长的暗影跃</td><td>轻攻击无法打断它的挥砍 / 缓慢，落空很危险，承受全额伤害</td></tr>
+            <tr><td>人类：双剑</td><td>3 次清晰、有节奏的攻击</td><td>愈合裂隙：消耗所有裂痕，治疗</td><td>招架，短距离闪避步</td><td>更安全 / 速度和伤害较低</td></tr>
+            <tr><td>人类：巨剑，由双剑合成</td><td>2 次破防的重击；按住可蓄力</td><td>破碎裂隙：消耗所有裂痕，高伤害</td><td>短距离闪避步，无法招架</td><td>轻攻击无法打断它的挥砍 / 缓慢，落空很危险，承受全额伤害</td></tr>
+            <tr><td>黑暗自我：灰烬之刃</td><td>4 次打出裂痕的快速攻击</td><td>一次打出多道裂痕的突刺</td><td>暗影跃</td><td>快速 / 每击伤害低，受到伤害更多，无法治疗</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">黑暗自我的双剑随时可以合成巨剑；一道发光的接缝把两者之间的断口合上。操作首先为手柄设计，所有按键都可以更改。</p>
+      <p class="small">人类可以随时把双剑合为巨剑；一道发光的接缝弥合两者之间的断口。切换形态时，双剑化为灰烬，黑暗自我的前臂上长出由灰烬和余火凝成的刀刃。操作首先为手柄设计，所有按键都可以更改。</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">当前进度</h2>
-        <p>Emberwrit 是暂定名。游戏使用 Unreal Engine 5 和 C++ 开发，一小步一小步地推进，每个阶段都需要单独批准。现在，第一个战斗原型正在灰色测试场中成形。</p>
+        <p>Emberwrit 是暂定名。游戏使用 Unreal Engine 5 和 C++ 一小步一小步地制作，每个阶段都需要单独批准。战斗原型已全部编写完成；现在正在塑造主角。</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>阶段</th><th>内容</th><th>状态</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>项目、引擎、工具和备份</td><td>已完成</td></tr>
-            <tr class="next"><td>1A</td><td>基础战斗：镜头、长剑、闪避和招架、黑暗自我、裂痕和治疗、巨剑、一个测试敌人。十步中已完成四步。</td><td>进行中</td></tr>
-            <tr><td>1B</td><td>扩展战斗：五道裂痕时的踉跄、蓄力攻击、穿过敌人的跃动、群体敌人</td><td>计划中</td></tr>
-            <tr><td>2</td><td>角色、动画和写实外观：一个角色的两种形态，以及一小段小巷</td><td>计划中</td></tr>
+            <tr><td>1A</td><td>基础战斗：镜头、带闪避和招架的双剑、持灰烬之刃的黑暗自我、裂痕和治疗、巨剑、一个带防御的测试敌人。全部十步均已编写完成，并在真实战斗中通过自动测试。</td><td>测试中</td></tr>
+            <tr><td>1B</td><td>扩展战斗：五道裂痕时的踉跄、蓄力攻击、穿过敌人的跃动、镜头距离和敌群。所有部分均已编写完成，但还没有实际游玩。</td><td>测试中</td></tr>
+            <tr class="next"><td>2</td><td>角色、动画和写实画面：一个角色的两种形态，以及一小段小巷。已从主角的人类形态开始。</td><td>进行中</td></tr>
             <tr><td>3</td><td>垂直切片：瘟疫街区的一部分达到最终品质，包括铁匠、他的线索和他的救赎</td><td>计划中</td></tr>
             <tr><td>4</td><td>整个瘟疫街区和瘟疫医生</td><td>计划中</td></tr>
             <tr><td>5</td><td>完整游戏：档案馆、终局和两种结局</td><td>计划中</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="从上方看灰色测试场：带墙的方形地面、四根柱子、一个矮方块、玩家和练习敌人"></div><p>测试场：30 × 30 米，四根柱子和一个矮方块，用来判断速度、距离和镜头</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="玩家锁定练习敌人，生命条和操作说明在左下角"></div><p>屏幕上的锁定、生命条和操作说明，和游戏最初的文字一样是德语</p></div>
         </div>
-        <figcaption>2026 年 12 月 1 日的原型，根据代码重建。低垂的太阳已经是游戏计划中的光照。</figcaption>
+        <figcaption>完成前四步后的原型，根据其代码重建。低垂的太阳已经是为游戏规划的光照。</figcaption>
       </figure>
-      <p class="small">1A 之后要做一个决定：招架、切换形态以及在治疗和伤害之间的取舍好玩吗？然后游戏会继续、改变或停止。写实的角色和场景要到阶段 2 才会出现；在那之前，一切都是灰色的形状。</p>
+      <p class="small">主角是一名三十五岁左右的落魄档案员，一身红衣，在蓝灰色的城市中格外醒目，脸上有伤疤，脖子上烙着十二个小小的诅咒印记。他的两把黑剑闪着金光。第一个穿着草稿服装、带着双剑的测试角色已经能在 Unreal 中动起来：站立、迈步和挥剑。</p>
+      <p class="small">关于战斗原型的决定仍未做出：招架、切换形态以及在治疗和伤害之间做选择是否有趣？这个决定会在游玩中、与第 2 阶段同时做出。之后游戏会继续、调整或停止。在角色完成之前，竞技场仍由灰色几何体组成。</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">成长历程</h2>
+        <p>每一步都会留下一张图。旧的图会一直保留在本页，让你能看到 Emberwrit 从最初的灰色几何体一路走到今天。</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">2026 年 11 月 30 日</time>
+          <h3>写在纸上的构想</h3>
+          <p>概念、故事、战斗规则和分阶段计划都已写好。还没有一行代码。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>战斗原型，第 1 至 4 步</h3>
+          <p>灰色竞技场、镜头和锁定、第一把三连击的剑、练习敌人和闪避步。“招架、切换、破击”和“当前进度”中的图片展示的就是这个阶段。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>战斗原型，第 5 至 10 步和 1B</h3>
+          <p>招架、黑暗自我、裂痕和治疗、巨剑以及带防御的测试敌人，之后是踉跄、蓄力攻击、穿过敌人的跃动和敌群。同一天武器被重新分配：人类使用双剑和巨剑，黑暗自我使用灰烬之刃。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>主角有了面孔</h3>
+          <p>人类形态的面孔和头发、脸上的伤疤，以及脖子右侧的十二个诅咒印记，都在角色身上做了试验。</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="主角面孔的正面、斜侧和侧面，深色及肩头发和胡茬"></div>
+            <figcaption>带有已保存发型的面孔，三个角度。在 Unreal Engine 中渲染。</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>剑与服装</h3>
+          <p>两把黑剑是一把裂开之刃的两半；草稿服装：红色衬衫、书皮制成的护胸、一叠纸张、破损并打了补丁的裤子。</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="测试角色身穿红色衬衫、深色护胸和带补丁的宽大深色裤子，双手各持一把黑剑"></div><p>测试角色身上的草稿服装和两把剑，还没有头发</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="三把带金色裂纹和圆形金色护手的黑剑：左半、右半，以及两者合为一体的剑刃"></div><p>剑的草稿：两半和合成的巨剑</p></div>
+            </div>
+            <figcaption>两者均在 Blender 中渲染。形状、颜色和细节都是草稿，仍可能改变。</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>Unreal 中的第一个动作</h3>
+          <p>一段我们自己制作的短动作，在 Blender 中完成，并在 Unreal 中的角色身上播放：站立、迈步和挥剑。</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="红黑配色角色的十帧画面，侧面和正面：站立、向前迈步并挥剑"></div>
+            <figcaption>动作测试的侧面和正面画面。动态角色还没有头发，也没有黑暗自我。</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>
