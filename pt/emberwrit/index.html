@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Um novo jogo de senisinx · desenvolvimento inicial</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Uma peste se espalhou por uma cidade, e seu povo perdeu os nomes. Você acorda sem memória. Quando a morte chega perto, um segundo eu surge das brasas: uma sombra com fissuras brilhantes e duas espadas.</p>
-      <p class="lede">Abra fissuras nos seus inimigos e depois decida: cure-se com elas como humano ou gaste-as num golpe esmagador da espada grande. Descubra quem seus inimigos foram um dia e o que você tem a ver com isso.</p>
-      <p class="stamp">Protótipo de combate · arena de testes cinza · sem data de lançamento</p>
+      <p class="lede">Uma peste se espalhou por uma cidade, e seu povo perdeu os próprios nomes. Você acorda sem memória. Quando a morte se aproxima, um segundo eu surge das brasas: uma sombra com fissuras brilhantes e lâminas de cinza.</p>
+      <p class="lede">Abra fissuras nos inimigos como o eu sombrio e depois decida como humano: cure-se com elas ou gaste-as em um único golpe devastador da espada grande. Descubra quem seus inimigos foram um dia, e o que você tem a ver com isso.</p>
+      <p class="stamp">Protótipo de combate programado · personagem principal em produção · sem data de lançamento</p>
       <span class="small meta">Single-player · terceira pessoa · fantasia sombria · PC, feito para controle, com suporte completo a mouse e teclado</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="A arena de testes cinza vista de trás do jogador: um cilindro escuro com uma espada encara um inimigo de treino claro que ergue o porrete; um losango dourado marca o alvo travado."></div>
-      <figcaption>O protótipo de combate como ele está hoje: você, o inimigo de treino com o porrete erguido, o marcador da trava de mira e as barras de vida. Recriado para esta página a partir do código do protótipo, com suas formas, cores, tamanhos e textos de tela; não é uma captura de tela da engine.</figcaption>
+      <figcaption>O protótipo de combate após seus quatro primeiros passos: você, o inimigo de treino com a clava erguida, o marcador de mira e as barras de vida. Reconstruído para esta página a partir do código do protótipo, com suas formas, cores, tamanhos e textos na tela; não é uma captura do motor.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Três estilos</a>
       <a href="#city">A cidade</a>
       <a href="#status">Primeiros passos</a>
+      <a href="#progress">Como cresceu</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>formas: o humano com espada longa, o eu sombrio com duas espadas ou uma espada grande</span></div>
-      <div><b>3</b><span>estilos de luta, trocados livremente no meio da luta</span></div>
+      <div><b>2</b><span>formas: o humano com duas espadas que se unem numa espada grande, o eu sombrio com lâminas de cinza</span></div>
+      <div><b>3</b><span>estilos de luta: dois para o humano, um para o eu sombrio</span></div>
       <div><b>5</b><span>fissuras no máximo em um inimigo; com cinco, ele cambaleia</span></div>
       <div><b>1.5–3</b><span>horas de jogo, segundo o plano</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Um confronto típico">
         <li><b>Apare com perfeição</b><span>como humano, no último instante</span></li>
-        <li><b>Troque de forma</b><span>o eu sombrio começa com duas espadas</span></li>
+        <li><b>Troque de forma</b><span>o eu sombrio luta com lâminas de cinza</span></li>
         <li><b>Abra fissuras</b><span>até cinco, brilhando no inimigo</span></li>
-        <li><b>Cure ou quebre</b><span>gaste as fissuras em vida ou num golpe pesado</span></li>
+        <li><b>Cure ou quebre</b><span>de volta a humano, gastar as fissuras em vida ou em um golpe pesado</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>O aparo perfeito</dt><dd>Como humano, você apara sem gastar vigor. Um aparo perfeito anula todo o dano e abre um momento para trocar de forma; um aparo atrasado só reduz o dano. Não é possível manter a guarda, e um aparo errado te deixa exposto.</dd></div>
-        <div><dt>Duas formas, um risco</dt><dd>Troque livremente fora da luta, em janelas fixas após acertos e logo depois de um aparo perfeito. O eu sombrio é rápido e forte, mas recebe 50% mais dano e não pode se curar de jeito nenhum.</dd></div>
-        <div><dt>Fissuras</dt><dd>As duas espadas do eu sombrio abrem fissuras no inimigo. Cinco o fazem cambalear. Sem acertos, as fissuras somem após alguns segundos.</dd></div>
-        <div><dt>Fenda Curativa ou Fenda Devastadora</dt><dd>Só os ataques especiais gastam fissuras: a espada longa as transforma em vida, a espada grande em um golpe pesado. Poções de cura só funcionam na forma humana.</dd></div>
+        <div><dt>O aparo perfeito</dt><dd>Como humano com duas espadas, você apara sem estamina. Um aparo perfeito impede todo o dano e abre um momento para trocar de forma; um atrasado só reduz o dano. Não dá para manter o bloqueio, e um aparo errado deixa você exposto.</dd></div>
+        <div><dt>Duas formas, um risco</dt><dd>Troque livremente fora de combate, em janelas fixas após acertos e logo depois de um aparo perfeito. O eu sombrio é rápido, mas sofre cinquenta por cento mais dano e não pode se curar de jeito nenhum.</dd></div>
+        <div><dt>Fissuras</dt><dd>As lâminas de cinza do eu sombrio abrem fissuras no inimigo. Cinco o fazem cambalear. Sem acertos, as fissuras somem após alguns segundos.</dd></div>
+        <div><dt>Fenda Curativa ou Fenda Devastadora</dt><dd>Só os ataques especiais do humano gastam fissuras: as duas espadas as transformam em vida, a espada grande em um golpe pesado. Poções de cura só funcionam na forma humana.</dd></div>
         <div><dt>Salto sombrio</dt><dd>Em vez de um passo de esquiva, o eu sombrio salta em qualquer direção, até mesmo através de inimigos e chefes, e nunca cai dentro de uma parede ou num abismo.</dd></div>
         <div><dt>Perigo que dá para ler</dt><dd>Ataques que não podem ser aparados aparecem no movimento, no som e num selo redondo que se parte ao meio. Acertos soltam cinzas e brasas em vez de sangue. Sem vigor: tempos de recuperação e o timing impedem que você saia apertando botões sem parar.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="O inimigo de treino brilha em laranja quando a espada do jogador o acerta"></div><p>Um acerto: o inimigo brilha como brasa em vez de sangrar</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="O inimigo de treino desce o porrete enquanto o jogador já saiu para o lado"></div><p>Um passo de esquiva para o lado enquanto o porrete desce</p></div>
         </div>
-        <figcaption>Passos 3 e 4 do protótipo: a espada longa com três golpes e uma breve pausa no impacto, o ritmo fixo do inimigo de treino, o passo de esquiva. Recriado a partir do código, como a imagem acima.</figcaption>
+        <figcaption>Passos 3 e 4 do protótipo, antes da nova divisão das armas: três acertos com um breve hit stop, o ritmo fixo do inimigo de treino, o passo de esquiva. Reconstruído a partir do código como a imagem acima.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Estilo</th><th>Ataques</th><th>Especial</th><th>Defesa</th><th>Ponto forte / ponto fraco</th></tr></thead>
           <tbody>
-            <tr><td>Humano: espada longa</td><td>3 golpes claros e ritmados</td><td>Fenda Curativa: gasta todas as fissuras, cura</td><td>Aparo, passo de esquiva curto</td><td>Mais seguro / menos velocidade e dano</td></tr>
-            <tr><td>Eu sombrio: duas espadas</td><td>4 golpes rápidos que abrem fissuras</td><td>Uma estocada que abre várias fissuras</td><td>Salto sombrio</td><td>Rápido / pouco dano por golpe</td></tr>
-            <tr><td>Eu sombrio: espada grande</td><td>2 golpes pesados que quebram a guarda; segure para carregar</td><td>Fenda Devastadora: gasta todas as fissuras, dano alto</td><td>Salto sombrio com pausa mais longa</td><td>Golpes leves não interrompem seus ataques / lento, errar é arriscado, recebe dano total</td></tr>
+            <tr><td>Humano: duas espadas</td><td>3 golpes claros e ritmados</td><td>Fenda Curativa: gasta todas as fissuras, cura</td><td>Aparo, passo de esquiva curto</td><td>Mais seguro / menos velocidade e dano</td></tr>
+            <tr><td>Humano: espada grande, as duas espadas unidas</td><td>2 golpes pesados que quebram a guarda; segure para carregar</td><td>Fenda Devastadora: gasta todas as fissuras, dano alto</td><td>Passo de esquiva curto, sem aparo</td><td>Golpes leves não interrompem seus ataques / lento, errar é arriscado, recebe dano total</td></tr>
+            <tr><td>Eu sombrio: lâminas de cinza</td><td>4 golpes rápidos que abrem fissuras</td><td>Uma estocada que abre várias fissuras</td><td>Salto sombrio</td><td>Rápido / pouco dano por golpe, sofre mais dano, sem cura</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">As duas espadas do eu sombrio se unem na espada grande a qualquer momento; uma costura brilhante fecha a quebra entre elas. Os comandos são pensados primeiro para controle e todos podem ser alterados.</p>
+      <p class="small">O humano une suas duas espadas na espada grande a qualquer momento; uma costura brilhante fecha a quebra entre elas. Quando ele troca de forma, as espadas se desfazem em cinza, e dos antebraços do eu sombrio crescem lâminas de cinza e brasa. Os controles são feitos primeiro para controle e podem ser todos alterados.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Onde está</h2>
-        <p>Emberwrit é um título provisório. O jogo é feito em Unreal Engine 5 e C++, um pequeno passo de cada vez, e cada etapa precisa da sua própria aprovação. Agora o primeiro protótipo de combate está tomando forma numa arena de testes cinza.</p>
+        <p>Emberwrit é um título provisório. O jogo é feito em Unreal Engine 5 e C++, um pequeno passo de cada vez, e cada etapa precisa de sua própria aprovação. O protótipo de combate está totalmente programado; agora o personagem principal está tomando forma.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Etapa</th><th>O quê</th><th>Situação</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Projeto, engine, ferramentas e backups</td><td>pronto</td></tr>
-            <tr class="next"><td>1A</td><td>Combate básico: câmera, espada longa, esquiva e aparo, o eu sombrio, fissuras e cura, espada grande, um inimigo de teste. Quatro de dez passos estão prontos.</td><td>em andamento</td></tr>
-            <tr><td>1B</td><td>Combate ampliado: o cambalear com cinco fissuras, o ataque carregado, saltar através dos inimigos, grupos</td><td>planejado</td></tr>
-            <tr><td>2</td><td>Personagens, animações e o visual realista: um personagem nas duas formas e um trecho curto de beco</td><td>planejado</td></tr>
+            <tr><td>1A</td><td>Combate básico: câmera, duas espadas com esquiva e aparo, o eu sombrio com lâminas de cinza, fissuras e cura, a espada grande, um inimigo de teste com guarda. Os dez passos estão programados e passam em testes automáticos em lutas reais.</td><td>em teste</td></tr>
+            <tr><td>1B</td><td>Combate ampliado: o cambaleio com cinco fissuras, o ataque carregado, o salto através dos inimigos, a distância da câmera e os grupos. Todas as partes estão programadas, mas ainda não foram jogadas.</td><td>em teste</td></tr>
+            <tr class="next"><td>2</td><td>Personagens, animações e o visual realista: um personagem nas duas formas e um trecho curto de beco. Começou pela forma humana do personagem principal.</td><td>em andamento</td></tr>
             <tr><td>3</td><td>Uma vertical slice: parte do bairro da peste em qualidade final, com o Ferreiro, seus rastros e sua redenção</td><td>planejado</td></tr>
             <tr><td>4</td><td>O bairro da peste inteiro e a Médica da Peste</td><td>planejado</td></tr>
             <tr><td>5</td><td>O jogo completo: o arquivo, o confronto final e os dois finais</td><td>planejado</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="A arena de testes cinza vista de cima: um piso quadrado com paredes, quatro pilares, um bloco baixo, o jogador e o inimigo de treino"></div><p>A arena de testes: 30 por 30 metros, quatro pilares e um bloco baixo para avaliar velocidade, distância e a câmera</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="O jogador com a mira travada no inimigo de treino, com as barras de vida e os controles no canto inferior esquerdo"></div><p>Trava de mira, barras de vida e os controles na tela, em alemão como os primeiros textos do jogo</p></div>
         </div>
-        <figcaption>O protótipo em 1º de dezembro de 2026, recriado a partir do código. O sol baixo já é a luz planejada para o jogo.</figcaption>
+        <figcaption>O protótipo após seus quatro primeiros passos, reconstruído a partir do código. O sol baixo já é a luz planejada para o jogo.</figcaption>
       </figure>
-      <p class="small">Depois da 1A vem uma decisão: aparar, trocar de forma e escolher entre cura e dano é divertido? Então o jogo continua, muda ou para. Personagens e lugares realistas só chegam na etapa 2; até lá, tudo são formas cinzas.</p>
+      <p class="small">O personagem principal é um arquivista caído de uns trinta e cinco anos, com roupas vermelhas que se destacam da cidade cinza-azulada, cicatrizes no rosto e doze pequenas marcas da maldição queimadas no pescoço. Suas duas espadas pretas brilham em dourado. Uma primeira figura de teste com roupas de rascunho e as espadas já se move no Unreal: parado, um passo e um golpe de espada.</p>
+      <p class="small">Ainda está em aberto a decisão sobre o protótipo de combate: aparar, trocar de forma e escolher entre cura e dano são divertidos? Ela é tomada jogando, junto com a etapa 2. Depois, o jogo segue, muda ou para. Até os personagens ficarem prontos, a arena continua feita de formas cinzas.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Como cresceu</h2>
+        <p>Cada passo deixa uma imagem. As mais antigas ficam nesta página, para você acompanhar Emberwrit das primeiras formas cinzas até hoje.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 de novembro de 2026</time>
+          <h3>A ideia no papel</h3>
+          <p>Conceito, história, regras de combate e o plano em etapas estão escritos. Nenhuma linha de código ainda.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1º de dezembro de 2026</time>
+          <h3>Protótipo de combate, passos 1 a 4</h3>
+          <p>Uma arena cinza, a câmera e a mira, uma primeira espada com três acertos, o inimigo de treino e o passo de esquiva. As imagens em “Aparar, trocar, quebrar” e “Onde está” mostram esse estado.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1º de dezembro de 2026</time>
+          <h3>Protótipo de combate, passos 5 a 10 e 1B</h3>
+          <p>O aparo, o eu sombrio, as fissuras e a cura, a espada grande e um inimigo de teste com guarda; depois o cambaleio, o ataque carregado, o salto através dos inimigos e os grupos. No mesmo dia as armas foram redistribuídas: duas espadas e a espada grande para o humano, lâminas de cinza para o eu sombrio.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1º de dezembro de 2026</time>
+          <h3>O personagem principal ganha um rosto</h3>
+          <p>Rosto e cabelo da forma humana, cicatrizes no rosto e as doze marcas da maldição no lado direito do pescoço, testados no personagem.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="O rosto do personagem principal de frente, de lado e na diagonal, com cabelo escuro na altura dos ombros e barba por fazer"></div>
+            <figcaption>O rosto com o penteado salvo, de três lados. Renderizado no Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1º de dezembro de 2026</time>
+          <h3>Espadas e roupas</h3>
+          <p>As duas espadas pretas como metades de uma lâmina partida, e roupas de rascunho: uma camisa vermelha, uma proteção de peito feita de capas de livro, um maço de papéis, uma calça rasgada e remendada.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="A figura de teste de camisa vermelha, proteção de peito escura e calça larga e escura com remendos, com uma espada preta em cada mão"></div><p>Roupas de rascunho e as duas espadas na figura de teste, ainda sem cabelo</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Três espadas pretas com fissuras douradas e guardas redondas douradas: a metade esquerda, a metade direita e as duas unidas numa só lâmina"></div><p>Um rascunho das espadas: as duas metades e a espada grande unida</p></div>
+            </div>
+            <figcaption>Ambas renderizadas no Blender. Formas, cores e detalhes são rascunhos e ainda podem mudar.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 de dezembro de 2026</time>
+          <h3>O primeiro movimento no Unreal</h3>
+          <p>Um movimento curto feito por nós, no Blender, e reproduzido na figura no Unreal: parado, um passo e um golpe de espada.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Dez quadros da figura em vermelho e preto, de lado e de frente: ela fica parada, dá um passo à frente e brande uma espada"></div>
+            <figcaption>Quadros do teste de movimento de lado e de frente. A figura em movimento ainda não tem cabelo nem o eu sombrio.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

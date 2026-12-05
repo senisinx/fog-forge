@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">senisinx'ten yeni bir oyun · erken geliştirme</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Bir şehre veba yayıldı ve halkı isimlerini kaybetti. Hafızasız uyanıyorsun. Ölüm yaklaştığında közlerden ikinci bir benlik yükselir: parlayan çatlakları ve iki kılıcı olan bir gölge.</p>
-      <p class="lede">Düşmanlarında çatlaklar aç, sonra karar ver: insan olarak onlarla iyileş ya da onları büyük kılıcın tek bir ezici darbesine harca. Düşmanlarının bir zamanlar kim olduğunu ve senin bununla ne ilgin olduğunu öğren.</p>
-      <p class="stamp">Dövüş prototipi · gri test arenası · çıkış tarihi yok</p>
+      <p class="lede">Bir şehirde veba yayıldı ve halkı isimlerini kaybetti. Hafızasız uyanıyorsun. Ölüm yaklaştığında közlerin arasından ikinci bir benlik doğar: parlayan çatlakları ve külden bıçakları olan bir gölge.</p>
+      <p class="lede">Karanlık benlik olarak düşmanlarında çatlaklar aç, sonra insan olarak karar ver: onlarla iyileş ya da büyük kılıçla tek bir ezici darbeye harca. Düşmanlarının bir zamanlar kim olduğunu ve bununla senin ne ilgin olduğunu öğren.</p>
+      <p class="stamp">Dövüş prototipi yazıldı · ana karakter yapımda · çıkış tarihi yok</p>
       <span class="small meta">Tek oyunculu · üçüncü şahıs · karanlık fantastik · PC, oyun kumandası için tasarlandı, fare ve klavye tam destekli</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="Oyuncunun arkasından gri test arenası: kılıçlı koyu bir silindir, sopasını kaldıran açık renkli bir antrenman düşmanının karşısında duruyor; altın bir baklava kilitlenen hedefi işaretliyor."></div>
-      <figcaption>Dövüş prototipinin bugünkü hali: sen, sopasını kaldırmış antrenman düşmanı, hedef kilidi işareti ve can çubukları. Bu sayfa için prototipin kodundan, onun şekilleri, renkleri, boyutları ve ekran yazılarıyla yeniden oluşturuldu; motordan alınmış bir ekran görüntüsü değil.</figcaption>
+      <figcaption>İlk dört adımından sonra dövüş prototipi: sen, sopasını kaldırmış antrenman düşmanı, hedef kilidi işareti ve can çubukları. Bu sayfa için prototipin kodundan, şekilleri, renkleri, boyutları ve ekran yazılarıyla yeniden oluşturuldu; motordan alınmış bir ekran görüntüsü değil.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Üç stil</a>
       <a href="#city">Şehir</a>
       <a href="#status">Erken aşama</a>
+      <a href="#progress">Nasıl büyüdü</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>form: uzun kılıçlı insan, iki kılıçlı ya da büyük kılıçlı karanlık benlik</span></div>
-      <div><b>3</b><span>dövüş stili, dövüşün ortasında serbestçe değiştirilebilir</span></div>
+      <div><b>2</b><span>form: büyük kılıçta birleşen iki kılıçlı insan, külden bıçaklı karanlık benlik</span></div>
+      <div><b>3</b><span>dövüş stili: ikisi insanın, biri karanlık benliğin</span></div>
       <div><b>5</b><span>çatlak, tek bir düşmanda en fazla; beş olunca düşman sendeler</span></div>
       <div><b>1.5–3</b><span>saat oynanış, plana göre</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Tipik bir çarpışma">
         <li><b>Kusursuz savuştur</b><span>insan olarak, son anda</span></li>
-        <li><b>Form değiştir</b><span>karanlık benlik iki kılıçla başlar</span></li>
+        <li><b>Form değiştir</b><span>karanlık benlik külden bıçaklarla dövüşür</span></li>
         <li><b>Çatlak aç</b><span>beşe kadar, düşmanın üzerinde parlar</span></li>
-        <li><b>İyileş ya da kır</b><span>çatlakları cana ya da tek bir ağır darbeye harca</span></li>
+        <li><b>İyileş ya da kır</b><span>yeniden insan olarak çatlakları cana ya da tek bir ağır darbeye harcamak</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>Kusursuz savuşturma</dt><dd>İnsan olarak dayanıklılık harcamadan savuşturursun. Kusursuz bir savuşturma tüm hasarı durdurur ve form değiştirmek için bir an açar; geç kalan bir savuşturma hasarı yalnızca azaltır. Bloğu basılı tutmak mümkün değil ve ıskalanan bir savuşturma seni savunmasız bırakır.</dd></div>
-        <div><dt>İki form, tek risk</dt><dd>Dövüş dışında, isabetlerden sonraki belirli pencerelerde ve kusursuz bir savuşturmanın hemen ardından serbestçe form değiştir. Karanlık benlik hızlı ve güçlüdür ama %50 daha fazla hasar alır ve hiç iyileşemez.</dd></div>
-        <div><dt>Çatlaklar</dt><dd>Karanlık benliğin iki kılıcı düşmanda çatlaklar açar. Beş çatlak onu sendeletir. İsabet olmazsa çatlaklar birkaç saniye sonra söner.</dd></div>
-        <div><dt>Şifa Yarığı ya da Yıkım Yarığı</dt><dd>Çatlakları yalnızca özel saldırılar harcar: uzun kılıç onları cana, büyük kılıç tek bir ağır darbeye dönüştürür. İyileştirme iksirleri yalnızca insan formunda işe yarar.</dd></div>
+        <div><dt>Kusursuz savuşturma</dt><dd>İki kılıçlı insan olarak dayanıklılık harcamadan savuşturursun. Kusursuz savuşturma tüm hasarı durdurur ve form değiştirmek için bir an açar; geç kalan yalnızca hasarı azaltır. Sürekli blok yapılamaz, ıskalanan savuşturma seni açıkta bırakır.</dd></div>
+        <div><dt>İki form, tek risk</dt><dd>Dövüş dışında serbestçe, isabetlerden sonraki belirli pencerelerde ve kusursuz savuşturmanın hemen ardından değiştir. Karanlık benlik hızlıdır ama yarı yarıya fazla hasar alır ve hiç iyileşemez.</dd></div>
+        <div><dt>Çatlaklar</dt><dd>Karanlık benliğin külden bıçakları düşmanda çatlaklar açar. Beş çatlak onu sendeletir. İsabet olmazsa çatlaklar birkaç saniye sonra söner.</dd></div>
+        <div><dt>Şifa Yarığı ya da Yıkım Yarığı</dt><dd>Çatlakları yalnızca insanın özel saldırıları harcar: iki kılıç onları cana, büyük kılıç tek bir ağır darbeye çevirir. İyileştirme iksirleri yalnızca insan formunda işe yarar.</dd></div>
         <div><dt>Gölge sıçraması</dt><dd>Karanlık benlik kaçınma adımı yerine her yöne sıçrar, düşmanların ve boss'ların tam içinden bile geçer ve asla bir duvarın içine ya da uçuruma düşmez.</dd></div>
         <div><dt>Okunabilen tehlike</dt><dd>Savuşturamayacağın saldırılar hareketten, sesten ve ortasından kırılan yuvarlak bir mühürden belli olur. İsabetler kan yerine kül ve köz saçar. Dayanıklılık yok: toparlanma süreleri ve zamanlama, tuşlara rastgele basmayı engeller.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Oyuncunun kılıcı isabet ettiğinde antrenman düşmanı turuncu parlar"></div><p>Bir isabet: düşman kanamak yerine köz gibi parlar</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Antrenman düşmanı sopasını indirirken oyuncu çoktan yana çekilmiş"></div><p>Sopa inerken yana bir kaçınma adımı</p></div>
         </div>
-        <figcaption>Prototipin 3. ve 4. adımları: üç vuruşlu uzun kılıç ve isabette kısa bir duraksama, antrenman düşmanının sabit ritmi, kaçınma adımı. Yukarıdaki resim gibi koddan yeniden oluşturuldu.</figcaption>
+        <figcaption>Silahlar yeniden dağıtılmadan önce prototipin 3. ve 4. adımları: kısa bir vuruş duraklamasıyla üç isabet, antrenman düşmanının sabit ritmi, kaçınma adımı. Yukarıdaki görsel gibi koddan yeniden oluşturuldu.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Stil</th><th>Saldırılar</th><th>Özel</th><th>Savunma</th><th>Güçlü yan / zayıf yan</th></tr></thead>
           <tbody>
-            <tr><td>İnsan: uzun kılıç</td><td>3 net, ritmik vuruş</td><td>Şifa Yarığı: tüm çatlakları harcar, iyileştirir</td><td>Savuşturma, kısa kaçınma adımı</td><td>Daha güvenli / daha az hız ve hasar</td></tr>
-            <tr><td>Karanlık benlik: iki kılıç</td><td>Çatlak açan 4 hızlı vuruş</td><td>Birkaç çatlak açan bir atılma saldırısı</td><td>Gölge sıçraması</td><td>Hızlı / vuruş başına az hasar</td></tr>
-            <tr><td>Karanlık benlik: büyük kılıç</td><td>Savunmayı kıran 2 ağır vuruş; şarj etmek için basılı tut</td><td>Yıkım Yarığı: tüm çatlakları harcar, yüksek hasar</td><td>Daha uzun duraklamalı gölge sıçraması</td><td>Hafif isabetler savuruşlarını durdurmaz / yavaş, ıskalamak risklidir, hasarın tamamı alınır</td></tr>
+            <tr><td>İnsan: iki kılıç</td><td>3 net, ritmik vuruş</td><td>Şifa Yarığı: tüm çatlakları harcar, iyileştirir</td><td>Savuşturma, kısa kaçınma adımı</td><td>Daha güvenli / daha az hız ve hasar</td></tr>
+            <tr><td>İnsan: büyük kılıç, iki kılıç birleşik</td><td>Savunmayı kıran 2 ağır vuruş; şarj etmek için basılı tut</td><td>Yıkım Yarığı: tüm çatlakları harcar, yüksek hasar</td><td>Kısa kaçınma adımı, savuşturma yok</td><td>Hafif isabetler savuruşlarını durdurmaz / yavaş, ıskalamak risklidir, hasarın tamamı alınır</td></tr>
+            <tr><td>Karanlık benlik: külden bıçaklar</td><td>Çatlak açan 4 hızlı vuruş</td><td>Birkaç çatlak açan bir atılma saldırısı</td><td>Gölge sıçraması</td><td>Hızlı / vuruş başına az hasar, daha fazla alınan hasar, iyileşme yok</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Karanlık benliğin iki kılıcı istediğin an büyük kılıçta birleşir; parlayan bir dikiş aralarındaki kırığı kapatır. Kontroller öncelikle oyun kumandası için tasarlandı ve hepsi değiştirilebilir.</p>
+      <p class="small">İnsan iki kılıcını istediği an büyük kılıçta birleştirir; parlayan bir dikiş aralarındaki kırığı kapatır. Form değiştirdiğinde kılıçlar küle dönüşür ve karanlık benliğin ön kollarından kül ve közden bıçaklar çıkar. Kontroller önce oyun kumandası için tasarlandı ve hepsi değiştirilebilir.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Ne durumda</h2>
-        <p>Emberwrit geçici bir isim. Oyun Unreal Engine 5 ve C++ ile küçük adımlarla geliştiriliyor ve her aşama kendi onayını gerektiriyor. Şu anda ilk dövüş prototipi gri bir test arenasında şekilleniyor.</p>
+        <p>Emberwrit bir çalışma adı. Oyun Unreal Engine 5 ve C++ ile adım adım yapılıyor ve her aşama kendi onayını gerektiriyor. Dövüş prototipi tamamen yazıldı; şimdi ana karakter şekilleniyor.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Aşama</th><th>Ne</th><th>Durum</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Proje, motor, araçlar ve yedekler</td><td>tamam</td></tr>
-            <tr class="next"><td>1A</td><td>Temel dövüş: kamera, uzun kılıç, kaçınma ve savuşturma, karanlık benlik, çatlaklar ve iyileşme, büyük kılıç, bir test düşmanı. On adımdan dördü tamam.</td><td>sürüyor</td></tr>
-            <tr><td>1B</td><td>Genişletilmiş dövüş: beş çatlakta sendeleme, şarjlı saldırı, düşmanların içinden sıçrama, gruplar</td><td>planlandı</td></tr>
-            <tr><td>2</td><td>Karakterler, animasyonlar ve gerçekçi görünüm: iki formuyla tek bir karakter ve kısa bir ara sokak parçası</td><td>planlandı</td></tr>
+            <tr><td>1A</td><td>Temel dövüş: kamera, kaçınma ve savuşturmayla iki kılıç, külden bıçaklı karanlık benlik, çatlaklar ve iyileşme, büyük kılıç, kalkanlı bir test düşmanı. On adımın hepsi yazıldı ve gerçek dövüşlerde otomatik testleri geçiyor.</td><td>testte</td></tr>
+            <tr><td>1B</td><td>Genişletilmiş dövüş: beş çatlakta sendeleme, yüklü saldırı, düşmanların içinden sıçrama, kamera mesafesi ve gruplar. Tüm parçalar yazıldı ama henüz oynanmadı.</td><td>testte</td></tr>
+            <tr class="next"><td>2</td><td>Karakterler, animasyonlar ve gerçekçi görünüm: iki formuyla bir karakter ve kısa bir sokak parçası. Ana karakterin insan formuyla başlandı.</td><td>sürüyor</td></tr>
             <tr><td>3</td><td>Bir vertical slice: veba mahallesinin bir kısmı son kalitede, Demirci, izleri ve kurtuluşuyla</td><td>planlandı</td></tr>
             <tr><td>4</td><td>Veba mahallesinin tamamı ve Veba Hekimi</td><td>planlandı</td></tr>
             <tr><td>5</td><td>Oyunun tamamı: arşiv, final ve iki son</td><td>planlandı</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Yukarıdan gri test arenası: duvarlı kare bir zemin, dört sütun, alçak bir blok, oyuncu ve antrenman düşmanı"></div><p>Test arenası: 30'a 30 metre, hızı, mesafeyi ve kamerayı değerlendirmek için dört sütun ve alçak bir blok</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="Oyuncu antrenman düşmanına kilitlenmiş, can çubukları ve sol altta kontroller"></div><p>Ekranda hedef kilidi, can çubukları ve kontroller, oyunun ilk yazıları gibi Almanca</p></div>
         </div>
-        <figcaption>Prototipin 1 Aralık 2026 itibarıyla hali, kodundan yeniden oluşturuldu. Alçak güneş, oyun için planlanan ışığın ta kendisi.</figcaption>
+        <figcaption>İlk dört adımından sonra prototip, kodundan yeniden oluşturuldu. Alçak güneş, oyun için planlanan ışığın ta kendisi.</figcaption>
       </figure>
-      <p class="small">1A'dan sonra bir karar geliyor: Savuşturmak, form değiştirmek ve iyileşme ile hasar arasında seçim yapmak eğlenceli mi? Buna göre oyun devam eder, değişir ya da durur. Gerçekçi karakterler ve mekânlar ancak 2. aşamada gelir; o zamana kadar her şey gri şekillerden ibaret.</p>
+      <p class="small">Ana karakter otuzlarının ortasında, düşmüş bir arşivci: mavi-gri şehirden ayrışan kırmızı giysiler, yüzünde yara izleri ve boynuna dağlanmış on iki küçük lanet işareti. İki siyah kılıcı altın rengi parlar. Taslak giysiler ve kılıçlarla ilk test figürü Unreal'da şimdiden hareket ediyor: duruş, bir adım ve bir kılıç savuruşu.</p>
+      <p class="small">Dövüş prototipi hakkındaki karar hâlâ açık: savuşturmak, form değiştirmek ve iyileşme ile hasar arasında seçim yapmak eğlenceli mi? Karar 2. aşamayla birlikte oynarken verilecek. Ardından oyun devam eder, değişir ya da durur. Karakterler hazır olana kadar arena gri şekillerden oluşuyor.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Nasıl büyüdü</h2>
+        <p>Her adım bir görsel bırakır. Eskileri bu sayfada kalır; böylece Emberwrit'i ilk gri şekillerden bugüne kadar izleyebilirsin.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 Kasım 2026</time>
+          <h3>Kâğıt üzerindeki fikir</h3>
+          <p>Konsept, hikâye, dövüş kuralları ve aşamalı plan yazıya döküldü. Henüz tek satır kod yok.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 Aralık 2026</time>
+          <h3>Dövüş prototipi, 1–4. adımlar</h3>
+          <p>Gri bir arena, kamera ve hedef kilidi, üç vuruşlu ilk kılıç, antrenman düşmanı ve kaçınma adımı. “Savuştur, değiştir, kır” ve “Ne durumda” bölümlerindeki görseller bu durumu gösteriyor.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 Aralık 2026</time>
+          <h3>Dövüş prototipi, 5–10. adımlar ve 1B</h3>
+          <p>Savuşturma, karanlık benlik, çatlaklar ve iyileşme, büyük kılıç ve kalkanlı bir test düşmanı; ardından sendeleme, yüklü saldırı, düşmanların içinden sıçrama ve gruplar. Aynı gün silahlar yeniden dağıtıldı: insana iki kılıç ve büyük kılıç, karanlık benliğe külden bıçaklar.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 Aralık 2026</time>
+          <h3>Ana karakter bir yüz kazanıyor</h3>
+          <p>İnsan formunun yüzü ve saçları, yüzdeki yara izleri ve boynun sağ yanındaki on iki lanet işareti, karakter üzerinde denendi.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="Ana karakterin önden, çaprazdan ve yandan yüzü; omuz hizasında koyu saçlar ve kirli sakal"></div>
+            <figcaption>Kaydedilmiş saç modeliyle yüz, üç taraftan. Unreal Engine'de işlendi.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 Aralık 2026</time>
+          <h3>Kılıçlar ve giysiler</h3>
+          <p>Bölünmüş tek bir bıçağın yarıları olan iki siyah kılıç ve taslak giysiler: kırmızı bir gömlek, kitap kapaklarından bir göğüslük, bir deste kâğıt, yırtık ve yamalı bir pantolon.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Kırmızı gömlekli, koyu göğüslüklü ve yamalı geniş koyu pantolonlu test figürü, iki elinde birer siyah kılıç"></div><p>Test figüründe taslak giysiler ve iki kılıç, henüz saçsız</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Altın çatlaklı ve yuvarlak altın siperli üç siyah kılıç: sol yarı, sağ yarı ve tek bıçakta birleşmiş ikisi"></div><p>Kılıçların bir taslağı: iki yarı ve birleşmiş büyük kılıç</p></div>
+            </div>
+            <figcaption>İkisi de Blender'da işlendi. Şekiller, renkler ve ayrıntılar taslaktır ve hâlâ değişebilir.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 Aralık 2026</time>
+          <h3>Unreal'daki ilk hareket</h3>
+          <p>Blender'da yapılıp Unreal'da figür üzerinde oynatılan kısa, kendi hareketimiz: duruş, bir adım ve bir kılıç savuruşu.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Kırmızı ve siyahlı figürden yandan ve önden on kare: duruyor, öne bir adım atıyor ve kılıç savuruyor"></div>
+            <figcaption>Hareket testinden yandan ve önden kareler. Hareket eden figürde saçlar ve karanlık benlik henüz yok.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

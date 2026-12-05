@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Un nouveau jeu de senisinx · début de développement</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Une peste s'est répandue dans une ville, et ses habitants ont perdu leur nom. Tu te réveilles sans mémoire. Quand la mort approche, un second toi s'élève des braises : une ombre aux fissures luminescentes, armée de deux épées.</p>
-      <p class="lede">Inflige des fissures à tes ennemis, puis décide : soigne-toi avec elles sous forme humaine, ou dépense-les en un seul coup écrasant de l'espadon. Découvre qui étaient autrefois tes ennemis, et ce que tu as à voir avec ça.</p>
-      <p class="stamp">Prototype de combat · arène de test grise · pas de date de sortie</p>
+      <p class="lede">Une peste s'est répandue dans une ville, et ses habitants ont perdu leur nom. Tu te réveilles sans mémoire. Quand la mort approche, un second toi s'élève des braises : une ombre aux fissures luminescentes, armée de lames de cendre.</p>
+      <p class="lede">Inflige des fissures à tes ennemis sous la forme du double sombre, puis décide sous forme humaine : soigne-toi avec elles, ou dépense-les en un seul coup écrasant de l'espadon. Découvre qui étaient autrefois tes ennemis, et ce que tu as à voir avec ça.</p>
+      <p class="stamp">Prototype de combat programmé · personnage principal en cours · pas de date de sortie</p>
       <span class="small meta">Solo · troisième personne · dark fantasy · PC, pensé pour la manette, clavier et souris entièrement pris en charge</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="L&#x27;arène de test grise vue de derrière le joueur : un cylindre sombre armé d&#x27;une épée fait face à un ennemi d&#x27;entraînement clair qui lève sa massue ; un losange doré marque la cible verrouillée."></div>
-      <figcaption>Le prototype de combat tel qu'il est aujourd'hui : toi, l'ennemi d'entraînement massue levée, le marqueur de verrouillage et les barres de vie. Reconstruit pour cette page à partir du code du prototype, avec ses formes, ses couleurs, ses tailles et ses textes à l'écran ; ce n'est pas une capture du moteur.</figcaption>
+      <figcaption>Le prototype de combat après ses quatre premières phases : toi, l'ennemi d'entraînement massue levée, le marqueur de verrouillage et les barres de vie. Reconstruit pour cette page à partir du code du prototype, avec ses formes, ses couleurs, ses tailles et ses textes à l'écran ; ce n'est pas une capture du moteur.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Trois styles</a>
       <a href="#city">La ville</a>
       <a href="#status">Premiers pas</a>
+      <a href="#progress">Comment il a grandi</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>formes : l'humain à l'épée longue, le double sombre aux deux épées ou à l'espadon</span></div>
-      <div><b>3</b><span>styles de combat, à changer librement en plein combat</span></div>
+      <div><b>2</b><span>formes : l'humain aux deux épées qui s'unissent en espadon, le double sombre aux lames de cendre</span></div>
+      <div><b>3</b><span>styles de combat : deux pour l'humain, un pour le double sombre</span></div>
       <div><b>5</b><span>fissures au maximum sur un ennemi ; à cinq, il chancelle</span></div>
       <div><b>1.5–3</b><span>heures de jeu, d'après les plans</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Un échange typique">
         <li><b>Parer parfaitement</b><span>en humain, au dernier moment</span></li>
-        <li><b>Changer de forme</b><span>le double sombre commence avec deux épées</span></li>
+        <li><b>Changer de forme</b><span>le double sombre se bat avec des lames de cendre</span></li>
         <li><b>Infliger des fissures</b><span>jusqu'à cinq, qui brillent sur l'ennemi</span></li>
-        <li><b>Soigner ou briser</b><span>dépenser les fissures en vie ou en un coup lourd</span></li>
+        <li><b>Soigner ou briser</b><span>redevenu humain, dépenser les fissures en vie ou en un coup lourd</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>La parade parfaite</dt><dd>En humain, tu pares sans endurance. Une parade parfaite bloque tous les dégâts et ouvre un instant pour changer de forme ; une parade tardive ne fait que réduire les dégâts. Impossible de garder un blocage, et une parade ratée te laisse à découvert.</dd></div>
-        <div><dt>Deux formes, un risque</dt><dd>Change librement hors combat, dans des fenêtres fixes après des coups, et juste après une parade parfaite. Le double sombre est rapide et fort, mais subit moitié plus de dégâts et ne peut pas du tout se soigner.</dd></div>
-        <div><dt>Fissures</dt><dd>Les deux épées du double sombre infligent des fissures à l'ennemi. À cinq, il chancelle. Sans nouveaux coups, les fissures s'effacent après quelques secondes.</dd></div>
-        <div><dt>Faille guérisseuse ou Faille brisante</dt><dd>Seules les attaques spéciales dépensent les fissures : l'épée longue les change en vie, l'espadon en un coup lourd. Les potions de soin ne marchent qu'en forme humaine.</dd></div>
+        <div><dt>La parade parfaite</dt><dd>En humain aux deux épées, tu pares sans endurance. Une parade parfaite bloque tous les dégâts et ouvre un instant pour changer de forme ; une parade tardive ne fait que réduire les dégâts. Impossible de garder un blocage, et une parade ratée te laisse à découvert.</dd></div>
+        <div><dt>Deux formes, un risque</dt><dd>Change librement hors combat, dans des fenêtres fixes après des coups, et juste après une parade parfaite. Le double sombre est rapide, mais subit moitié plus de dégâts et ne peut pas du tout se soigner.</dd></div>
+        <div><dt>Fissures</dt><dd>Les lames de cendre du double sombre infligent des fissures à l'ennemi. À cinq, il chancelle. Sans nouveaux coups, les fissures s'effacent après quelques secondes.</dd></div>
+        <div><dt>Faille guérisseuse ou Faille brisante</dt><dd>Seules les attaques spéciales de l'humain dépensent les fissures : les deux épées les changent en vie, l'espadon en un coup lourd. Les potions de soin ne marchent qu'en forme humaine.</dd></div>
         <div><dt>Bond d'ombre</dt><dd>Au lieu d'un pas d'esquive, le double sombre bondit dans n'importe quelle direction, même à travers les ennemis et les boss, et n'atterrit jamais dans un mur ni dans un abîme.</dd></div>
         <div><dt>Un danger lisible</dt><dd>Les attaques imparables se voient au mouvement, au son et à un sceau rond qui se brise au milieu. Les coups projettent de la cendre et des braises au lieu du sang. Pas d'endurance : les temps de récupération et le timing empêchent de marteler les boutons.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="L&#x27;ennemi d&#x27;entraînement s&#x27;illumine en orange quand l&#x27;épée du joueur le touche"></div><p>Un coup : l'ennemi rougeoie comme des braises au lieu de saigner</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="L&#x27;ennemi d&#x27;entraînement abat sa massue pendant que le joueur s&#x27;est écarté"></div><p>Un pas d'esquive sur le côté quand la massue s'abat</p></div>
         </div>
-        <figcaption>Phases 3 et 4 du prototype : l'épée longue avec trois coups et un court hit stop, le rythme fixe de l'ennemi d'entraînement, le pas d'esquive. Reconstruit à partir du code comme l'image du dessus.</figcaption>
+        <figcaption>Phases 3 et 4 du prototype, avant la nouvelle répartition des armes : trois coups avec un court hit stop, le rythme fixe de l'ennemi d'entraînement, le pas d'esquive. Reconstruit à partir du code comme l'image du dessus.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Style</th><th>Attaques</th><th>Spécial</th><th>Défense</th><th>Force / faiblesse</th></tr></thead>
           <tbody>
-            <tr><td>Humain : épée longue</td><td>3 coups nets et rythmés</td><td>Faille guérisseuse : dépense toutes les fissures, soigne</td><td>Parade, court pas d'esquive</td><td>Plus sûr / moins de vitesse et de dégâts</td></tr>
-            <tr><td>Double sombre : deux épées</td><td>4 coups rapides qui infligent des fissures</td><td>Une fente qui inflige plusieurs fissures</td><td>Bond d'ombre</td><td>Rapide / peu de dégâts par coup</td></tr>
-            <tr><td>Double sombre : espadon</td><td>2 coups lourds qui brisent les gardes ; maintenir pour charger</td><td>Faille brisante : dépense toutes les fissures, gros dégâts</td><td>Bond d'ombre avec une pause plus longue</td><td>Les coups légers n'interrompent pas ses frappes / lent, un raté est risqué, subit tous les dégâts</td></tr>
+            <tr><td>Humain : deux épées</td><td>3 coups nets et rythmés</td><td>Faille guérisseuse : dépense toutes les fissures, soigne</td><td>Parade, court pas d'esquive</td><td>Plus sûr / moins de vitesse et de dégâts</td></tr>
+            <tr><td>Humain : espadon, les deux épées unies</td><td>2 coups lourds qui brisent les gardes ; maintenir pour charger</td><td>Faille brisante : dépense toutes les fissures, gros dégâts</td><td>Court pas d'esquive, pas de parade</td><td>Les coups légers n'interrompent pas ses frappes / lent, un raté est risqué, subit tous les dégâts</td></tr>
+            <tr><td>Double sombre : lames de cendre</td><td>4 coups rapides qui infligent des fissures</td><td>Une fente qui inflige plusieurs fissures</td><td>Bond d'ombre</td><td>Rapide / peu de dégâts par coup, plus de dégâts subis, aucun soin</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Les deux épées du double sombre s'unissent à tout moment en espadon ; une couture lumineuse referme la cassure entre elles. Les commandes sont pensées d'abord pour la manette et peuvent toutes être modifiées.</p>
+      <p class="small">L'humain unit à tout moment ses deux épées en espadon ; une couture lumineuse referme la cassure entre elles. Quand il change de forme, les épées tombent en cendre, et des lames de cendre et de braise poussent des avant-bras du double sombre. Les commandes sont pensées d'abord pour la manette et peuvent toutes être modifiées.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Où en est le jeu</h2>
-        <p>Emberwrit est un titre provisoire. Le jeu se construit avec Unreal Engine 5 et C++, un petit pas après l'autre, et chaque étape doit recevoir son propre feu vert. En ce moment, le premier prototype de combat prend forme dans une arène de test grise.</p>
+        <p>Emberwrit est un titre provisoire. Le jeu se construit avec Unreal Engine 5 et C++, un petit pas après l'autre, et chaque étape doit recevoir son propre feu vert. Le prototype de combat est entièrement programmé ; c'est maintenant le personnage principal qui prend forme.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Étape</th><th>Quoi</th><th>État</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Projet, moteur, outils et sauvegardes</td><td>terminé</td></tr>
-            <tr class="next"><td>1A</td><td>Combat de base : caméra, épée longue, esquive et parade, le double sombre, fissures et soin, espadon, un ennemi de test. Quatre phases sur dix sont terminées.</td><td>en cours</td></tr>
-            <tr><td>1B</td><td>Combat étendu : le chancellement à cinq fissures, l'attaque chargée, le bond à travers les ennemis, les groupes</td><td>prévu</td></tr>
-            <tr><td>2</td><td>Personnages, animations et rendu réaliste : un personnage sous ses deux formes et un petit bout de ruelle</td><td>prévu</td></tr>
+            <tr><td>1A</td><td>Combat de base : caméra, deux épées avec esquive et parade, le double sombre aux lames de cendre, fissures et soin, l'espadon, un ennemi de test avec une garde. Les dix phases sont programmées et réussissent des tests automatiques en vrais combats.</td><td>en test</td></tr>
+            <tr><td>1B</td><td>Combat étendu : le chancellement à cinq fissures, l'attaque chargée, le bond à travers les ennemis, la distance de caméra et les groupes. Toutes les parties sont programmées, mais pas encore jouées.</td><td>en test</td></tr>
+            <tr class="next"><td>2</td><td>Personnages, animations et rendu réaliste : un personnage sous ses deux formes et un petit bout de ruelle. Commencé avec la forme humaine du personnage principal.</td><td>en cours</td></tr>
             <tr><td>3</td><td>Une vertical slice : une partie du quartier de la peste en qualité finale, avec le Forgeron, ses traces et sa délivrance</td><td>prévu</td></tr>
             <tr><td>4</td><td>Tout le quartier de la peste et la Médecin de peste</td><td>prévu</td></tr>
             <tr><td>5</td><td>Le jeu complet : les archives, le final et les deux fins</td><td>prévu</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="L&#x27;arène de test grise vue d&#x27;en haut : un sol carré entouré de murs, quatre piliers, un bloc bas, le joueur et l&#x27;ennemi d&#x27;entraînement"></div><p>L'arène de test : 30 mètres sur 30, quatre piliers et un bloc bas pour juger la vitesse, la distance et la caméra</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="Le joueur verrouillé sur l&#x27;ennemi d&#x27;entraînement, avec les barres de vie et les commandes en bas à gauche"></div><p>Verrouillage, barres de vie et commandes à l'écran, en allemand comme les premiers textes du jeu</p></div>
         </div>
-        <figcaption>Le prototype au 1er décembre 2026, reconstruit à partir de son code. Le soleil bas est déjà la lumière prévue pour le jeu.</figcaption>
+        <figcaption>Le prototype après ses quatre premières phases, reconstruit à partir de son code. Le soleil bas est déjà la lumière prévue pour le jeu.</figcaption>
       </figure>
-      <p class="small">Après 1A vient une décision : parer, changer de forme et choisir entre soin et dégâts, est-ce amusant ? Ensuite, le jeu continue, change ou s'arrête. Personnages et lieux réalistes n'arrivent qu'à l'étape 2 ; d'ici là, tout n'est que formes grises.</p>
+      <p class="small">Le personnage principal est un archiviste déchu d'environ trente-cinq ans, vêtu de rouge pour se détacher de la ville gris-bleu, avec des cicatrices au visage et douze petites marques de la malédiction gravées au fer dans le cou. Ses deux épées noires brillent d'un éclat doré. Une première figure de test avec des vêtements d'ébauche et les épées bouge déjà dans Unreal : debout, un pas et un coup d'épée.</p>
+      <p class="small">Reste à prendre la décision sur le prototype de combat : parer, changer de forme et choisir entre soin et dégâts, est-ce amusant ? Elle se prend en jouant, en parallèle de l'étape 2. Ensuite, le jeu continue, change ou s'arrête. Tant que les personnages ne sont pas prêts, l'arène reste faite de formes grises.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Comment il a grandi</h2>
+        <p>Chaque étape laisse une image. Les plus anciennes restent sur cette page, pour suivre Emberwrit des premières formes grises jusqu'à aujourd'hui.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 novembre 2026</time>
+          <h3>L'idée sur le papier</h3>
+          <p>Concept, histoire, règles de combat et plan par étapes sont écrits. Pas encore une ligne de code.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1er décembre 2026</time>
+          <h3>Prototype de combat, phases 1 à 4</h3>
+          <p>Une arène grise, la caméra et le verrouillage, une première épée à trois coups, l'ennemi d'entraînement et le pas d'esquive. Les images sous « Parer, changer, briser » et « Où en est le jeu » montrent cet état.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1er décembre 2026</time>
+          <h3>Prototype de combat, phases 5 à 10 et 1B</h3>
+          <p>La parade, le double sombre, les fissures et le soin, l'espadon et un ennemi de test avec une garde, puis le chancellement, l'attaque chargée, le bond à travers les ennemis et les groupes. Le même jour, les armes ont été réparties autrement : deux épées et l'espadon pour l'humain, des lames de cendre pour le double sombre.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1er décembre 2026</time>
+          <h3>Le personnage principal reçoit un visage</h3>
+          <p>Le visage et les cheveux de la forme humaine, des cicatrices au visage et les douze marques de la malédiction sur le côté droit du cou, essayés sur le personnage.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="Le visage du personnage principal de face, de trois quarts et de profil, avec des cheveux sombres mi-longs et une barbe de quelques jours"></div>
+            <figcaption>Le visage avec sa coiffure enregistrée, sous trois angles. Rendu dans Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1er décembre 2026</time>
+          <h3>Épées et vêtements</h3>
+          <p>Les deux épées noires comme moitiés d'une lame fendue, et des vêtements d'ébauche : une chemise rouge, une protection de poitrine en couvertures de livres, une liasse de papiers, un pantalon déchiré et rapiécé.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="La figure de test en chemise rouge, protection de poitrine sombre et large pantalon sombre rapiécé, une épée noire dans chaque main"></div><p>Vêtements d'ébauche et les deux épées sur la figure de test, encore sans cheveux</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Trois épées noires aux fissures dorées et aux gardes rondes dorées : la moitié gauche, la moitié droite et les deux réunies en une seule lame"></div><p>Une ébauche des épées : les deux moitiés et l'espadon réuni</p></div>
+            </div>
+            <figcaption>Les deux rendus dans Blender. Formes, couleurs et détails sont des ébauches et peuvent encore changer.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 décembre 2026</time>
+          <h3>Le premier mouvement dans Unreal</h3>
+          <p>Un court mouvement à nous, fait dans Blender et joué sur la figure dans Unreal : debout, un pas et un coup d'épée.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Dix images de la figure en rouge et noir, de profil et de face : elle se tient debout, fait un pas en avant et brandit une épée"></div>
+            <figcaption>Images du test de mouvement de profil et de face. Les cheveux et le double sombre manquent encore à la figure en mouvement.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Un nuovo gioco di senisinx · primi passi dello sviluppo</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Una peste si è diffusa in una città, e la sua gente ha perso il proprio nome. Ti risvegli senza memoria. Quando la morte si avvicina, un secondo te stesso sorge dalle braci: un'ombra con crepe luminose e due spade.</p>
-      <p class="lede">Apri crepe nei tuoi nemici, poi decidi: curati con esse da umano, o spendile in un unico colpo devastante dello spadone. Scopri chi erano un tempo i tuoi nemici, e che cosa c'entri tu.</p>
-      <p class="stamp">Prototipo di combattimento · arena di prova grigia · nessuna data d'uscita</p>
+      <p class="lede">Una peste si è diffusa in una città, e la sua gente ha perso il proprio nome. Ti risvegli senza memoria. Quando la morte si avvicina, un secondo te stesso sorge dalle braci: un'ombra con crepe luminose e lame di cenere.</p>
+      <p class="lede">Apri crepe nei tuoi nemici come io oscuro, poi decidi da umano: curati con esse o spendile in un solo colpo devastante dello spadone. Scopri chi erano un tempo i tuoi nemici, e che cosa c'entri tu.</p>
+      <p class="stamp">Prototipo di combattimento programmato · personaggio principale in lavorazione · nessuna data d'uscita</p>
       <span class="small meta">Giocatore singolo · terza persona · dark fantasy · PC, pensato per il controller, mouse e tastiera pienamente supportati</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="L&#x27;arena di prova grigia da dietro il giocatore: un cilindro scuro con una spada fronteggia un nemico d&#x27;allenamento chiaro che alza la mazza; un rombo dorato segna il bersaglio agganciato."></div>
-      <figcaption>Il prototipo di combattimento com'è oggi: tu, il nemico d'allenamento con la mazza alzata, l'indicatore di aggancio e le barre della vita. Ricostruito per questa pagina dal codice del prototipo, con le sue forme, i colori, le dimensioni e i testi a schermo; non è uno screenshot del motore.</figcaption>
+      <figcaption>Il prototipo di combattimento dopo i suoi primi quattro passi: tu, il nemico d'allenamento con la clava alzata, l'indicatore di aggancio e le barre della vita. Ricostruito per questa pagina dal codice del prototipo, con le sue forme, colori, dimensioni e testi a schermo; non è uno screenshot del motore.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Tre stili</a>
       <a href="#city">La città</a>
       <a href="#status">Primi passi</a>
+      <a href="#progress">Come è cresciuto</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>forme: l'umano con la spada lunga, l'io oscuro con due spade o uno spadone</span></div>
-      <div><b>3</b><span>stili di combattimento, da cambiare liberamente nel mezzo di uno scontro</span></div>
+      <div><b>2</b><span>forme: l'umano con due spade che si uniscono in uno spadone, l'io oscuro con lame di cenere</span></div>
+      <div><b>3</b><span>stili di combattimento: due per l'umano, uno per l'io oscuro</span></div>
       <div><b>5</b><span>crepe al massimo su un nemico; a cinque barcolla</span></div>
       <div><b>1.5–3</b><span>ore di gioco, secondo i piani</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Uno scambio tipico">
         <li><b>Parare alla perfezione</b><span>da umano, all'ultimo momento</span></li>
-        <li><b>Cambiare forma</b><span>l'io oscuro parte con due spade</span></li>
+        <li><b>Cambiare forma</b><span>l'io oscuro combatte con lame di cenere</span></li>
         <li><b>Aprire crepe</b><span>fino a cinque, luminose sul nemico</span></li>
-        <li><b>Curare o spezzare</b><span>spendere le crepe in vita o in un colpo pesante</span></li>
+        <li><b>Curare o spezzare</b><span>di nuovo umano, spendere le crepe in vita o in un colpo pesante</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>La parata perfetta</dt><dd>Da umano pari senza resistenza. Una parata perfetta blocca tutti i danni e apre un momento per cambiare forma; una tardiva riduce soltanto i danni. Non si può tenere la guardia alzata, e una parata mancata ti lascia scoperto.</dd></div>
-        <div><dt>Due forme, un rischio</dt><dd>Cambia liberamente fuori dagli scontri, in finestre fisse dopo i colpi e subito dopo una parata perfetta. L'io oscuro è veloce e forte, ma subisce il cinquanta per cento di danni in più e non può curarsi affatto.</dd></div>
-        <div><dt>Crepe</dt><dd>Le due spade dell'io oscuro aprono crepe nel nemico. A cinque barcolla. Senza colpi, le crepe svaniscono dopo pochi secondi.</dd></div>
-        <div><dt>Crepa Guaritrice o Crepa Spezzante</dt><dd>Solo gli attacchi speciali spendono crepe: la spada lunga le trasforma in vita, lo spadone in un colpo pesante. Le pozioni curative funzionano solo in forma umana.</dd></div>
+        <div><dt>La parata perfetta</dt><dd>Da umano con due spade pari senza stamina. Una parata perfetta ferma tutti i danni e apre un momento per cambiare forma; una tardiva riduce solo il danno. Non si può tenere la guardia, e una parata mancata ti lascia scoperto.</dd></div>
+        <div><dt>Due forme, un rischio</dt><dd>Cambia liberamente fuori dal combattimento, in finestre fisse dopo i colpi e subito dopo una parata perfetta. L'io oscuro è veloce, ma subisce il cinquanta per cento di danni in più e non può curarsi affatto.</dd></div>
+        <div><dt>Crepe</dt><dd>Le lame di cenere dell'io oscuro aprono crepe nel nemico. A cinque barcolla. Senza colpi, le crepe svaniscono dopo pochi secondi.</dd></div>
+        <div><dt>Crepa Guaritrice o Crepa Spezzante</dt><dd>Solo gli attacchi speciali dell'umano spendono crepe: le due spade le trasformano in vita, lo spadone in un colpo pesante. Le pozioni curative funzionano solo in forma umana.</dd></div>
         <div><dt>Balzo d'ombra</dt><dd>Invece di un passo di schivata, l'io oscuro balza in qualsiasi direzione, perfino attraverso nemici e boss, e non atterra mai dentro un muro o in un abisso.</dd></div>
         <div><dt>Pericolo leggibile</dt><dd>Gli attacchi che non puoi parare si riconoscono da movimento, suono e un sigillo rotondo che si spezza al centro. I colpi sprigionano cenere e braci invece di sangue. Niente resistenza: tempi di recupero e tempismo impediscono di premere i tasti a raffica.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Il nemico d&#x27;allenamento lampeggia d&#x27;arancione quando la spada del giocatore lo colpisce"></div><p>Un colpo: il nemico arde come brace invece di sanguinare</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Il nemico d&#x27;allenamento cala la mazza mentre il giocatore si è spostato di lato"></div><p>Un passo di schivata di lato mentre la mazza scende</p></div>
         </div>
-        <figcaption>Passi 3 e 4 del prototipo: la spada lunga con tre colpi e un breve hit stop, il ritmo fisso del nemico d'allenamento, il passo di schivata. Ricostruito dal codice come l'immagine sopra.</figcaption>
+        <figcaption>Passi 3 e 4 del prototipo, prima della nuova divisione delle armi: tre colpi con un breve hit stop, il ritmo fisso del nemico d'allenamento, il passo di schivata. Ricostruito dal codice come l'immagine sopra.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Stile</th><th>Attacchi</th><th>Speciale</th><th>Difesa</th><th>Forza / debolezza</th></tr></thead>
           <tbody>
-            <tr><td>Umano: spada lunga</td><td>3 colpi netti e ritmati</td><td>Crepa Guaritrice: spende tutte le crepe, cura</td><td>Parata, breve passo di schivata</td><td>Più sicuro / meno velocità e danni</td></tr>
-            <tr><td>Io oscuro: due spade</td><td>4 colpi veloci che aprono crepe</td><td>Un affondo che apre più crepe</td><td>Balzo d'ombra</td><td>Veloce / pochi danni per colpo</td></tr>
-            <tr><td>Io oscuro: spadone</td><td>2 colpi pesanti che rompono la guardia; tieni premuto per caricare</td><td>Crepa Spezzante: spende tutte le crepe, danni elevati</td><td>Balzo d'ombra con una pausa più lunga</td><td>I colpi leggeri non interrompono i suoi fendenti / lento, mancare è rischioso, subisce danni pieni</td></tr>
+            <tr><td>Umano: due spade</td><td>3 colpi netti e ritmati</td><td>Crepa Guaritrice: spende tutte le crepe, cura</td><td>Parata, breve passo di schivata</td><td>Più sicuro / meno velocità e danni</td></tr>
+            <tr><td>Umano: spadone, le due spade unite</td><td>2 colpi pesanti che rompono la guardia; tieni premuto per caricare</td><td>Crepa Spezzante: spende tutte le crepe, danni elevati</td><td>Breve passo di schivata, niente parata</td><td>I colpi leggeri non interrompono i suoi fendenti / lento, mancare è rischioso, subisce danni pieni</td></tr>
+            <tr><td>Io oscuro: lame di cenere</td><td>4 colpi veloci che aprono crepe</td><td>Un affondo che apre più crepe</td><td>Balzo d'ombra</td><td>Veloce / pochi danni per colpo, più danni subiti, nessuna cura</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Le due spade dell'io oscuro si uniscono nello spadone in qualsiasi momento; una cucitura luminosa chiude la frattura tra di esse. I comandi sono pensati prima di tutto per il controller e si possono cambiare tutti.</p>
+      <p class="small">L'umano unisce in qualsiasi momento le sue due spade nello spadone; una cucitura luminosa chiude la frattura tra loro. Quando cambia forma, le spade si sgretolano in cenere, e dagli avambracci dell'io oscuro crescono lame di cenere e brace. I controlli sono pensati prima per il controller e si possono cambiare tutti.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">A che punto è</h2>
-        <p>Emberwrit è un titolo provvisorio. Il gioco nasce in Unreal Engine 5 e C++, un piccolo passo alla volta, e ogni tappa ha bisogno del proprio via libera. In questo momento il primo prototipo di combattimento prende forma in un'arena di prova grigia.</p>
+        <p>Emberwrit è un titolo provvisorio. Il gioco nasce in Unreal Engine 5 e C++, un piccolo passo alla volta, e ogni fase ha bisogno del suo via libera. Il prototipo di combattimento è programmato per intero; ora prende forma il personaggio principale.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Tappa</th><th>Cosa</th><th>Stato</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Progetto, motore, strumenti e backup</td><td>fatto</td></tr>
-            <tr class="next"><td>1A</td><td>Combattimento di base: telecamera, spada lunga, schivata e parata, l'io oscuro, crepe e cura, spadone, un nemico di prova. Quattro passi su dieci sono fatti.</td><td>in corso</td></tr>
-            <tr><td>1B</td><td>Combattimento esteso: il barcollamento a cinque crepe, l'attacco caricato, il balzo attraverso i nemici, i gruppi</td><td>previsto</td></tr>
-            <tr><td>2</td><td>Personaggi, animazioni e l'aspetto realistico: un personaggio in entrambe le forme e un breve tratto di vicolo</td><td>previsto</td></tr>
+            <tr><td>1A</td><td>Combattimento di base: telecamera, due spade con schivata e parata, l'io oscuro con lame di cenere, crepe e cura, lo spadone, un nemico di prova con la guardia. Tutti e dieci i passi sono programmati e superano test automatici in combattimenti veri.</td><td>in prova</td></tr>
+            <tr><td>1B</td><td>Combattimento esteso: il barcollare a cinque crepe, l'attacco caricato, il balzo attraverso i nemici, la distanza della telecamera e i gruppi. Tutte le parti sono programmate, ma non ancora giocate.</td><td>in prova</td></tr>
+            <tr class="next"><td>2</td><td>Personaggi, animazioni e aspetto realistico: un personaggio in entrambe le forme e un breve tratto di vicolo. Iniziata con la forma umana del personaggio principale.</td><td>in corso</td></tr>
             <tr><td>3</td><td>Una vertical slice: parte del quartiere della peste in qualità finale, con il Fabbro, le sue tracce e la sua redenzione</td><td>previsto</td></tr>
             <tr><td>4</td><td>L'intero quartiere della peste e la Medica della peste</td><td>previsto</td></tr>
             <tr><td>5</td><td>Il gioco completo: l'archivio, lo scontro finale e i due finali</td><td>previsto</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="L&#x27;arena di prova grigia dall&#x27;alto: un pavimento quadrato con muri, quattro pilastri, un blocco basso, il giocatore e il nemico d&#x27;allenamento"></div><p>L'arena di prova: 30 metri per 30, quattro pilastri e un blocco basso per valutare velocità, distanza e telecamera</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="Il giocatore agganciato al nemico d&#x27;allenamento, con le barre della vita e i comandi in basso a sinistra"></div><p>Aggancio del bersaglio, barre della vita e comandi a schermo, in tedesco come i primi testi del gioco</p></div>
         </div>
-        <figcaption>Il prototipo al 1° dicembre 2026, ricostruito dal suo codice. Il sole basso è già la luce prevista per il gioco.</figcaption>
+        <figcaption>Il prototipo dopo i suoi primi quattro passi, ricostruito dal suo codice. Il sole basso è già la luce prevista per il gioco.</figcaption>
       </figure>
-      <p class="small">Dopo 1A arriva una decisione: parare, cambiare forma e scegliere tra cura e danni è divertente? Poi il gioco prosegue, cambia o si ferma. Personaggi e luoghi realistici arrivano solo nella tappa 2; fino ad allora è tutto fatto di forme grigie.</p>
+      <p class="small">Il personaggio principale è un archivista caduto sulla trentina abbondante, con abiti rossi che spiccano sulla città grigio-azzurra, cicatrici sul volto e dodici piccoli segni della maledizione impressi a fuoco sul collo. Le sue due spade nere brillano d'oro. Una prima figura di prova con abiti abbozzati e le spade si muove già in Unreal: in piedi, un passo e un fendente.</p>
+      <p class="small">Resta aperta la decisione sul prototipo di combattimento: parare, cambiare forma e scegliere tra cura e danno è divertente? Si prende giocando, accanto alla fase 2. Poi il gioco va avanti, cambia o si ferma. Finché i personaggi non sono pronti, l'arena resta fatta di forme grigie.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Come è cresciuto</h2>
+        <p>Ogni passo lascia un'immagine. Le più vecchie restano su questa pagina, così puoi seguire Emberwrit dalle prime forme grigie fino a oggi.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 novembre 2026</time>
+          <h3>L'idea su carta</h3>
+          <p>Concept, storia, regole di combattimento e piano a fasi sono scritti. Ancora nessuna riga di codice.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 dicembre 2026</time>
+          <h3>Prototipo di combattimento, passi da 1 a 4</h3>
+          <p>Un'arena grigia, la telecamera e l'aggancio, una prima spada con tre colpi, il nemico d'allenamento e il passo di schivata. Le immagini sotto «Parare, cambiare, spezzare» e «A che punto è» mostrano questo stato.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 dicembre 2026</time>
+          <h3>Prototipo di combattimento, passi da 5 a 10 e 1B</h3>
+          <p>La parata, l'io oscuro, le crepe e la cura, lo spadone e un nemico di prova con la guardia, poi il barcollare, l'attacco caricato, il balzo attraverso i nemici e i gruppi. Lo stesso giorno le armi sono state ridistribuite: due spade e lo spadone per l'umano, lame di cenere per l'io oscuro.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 dicembre 2026</time>
+          <h3>Il personaggio principale riceve un volto</h3>
+          <p>Volto e capelli della forma umana, cicatrici sul volto e i dodici segni della maledizione sul lato destro del collo, provati sul personaggio.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="Il volto del personaggio principale di fronte, di tre quarti e di profilo, con capelli scuri lunghi fino alle spalle e barba corta"></div>
+            <figcaption>Il volto con l'acconciatura salvata, da tre lati. Renderizzato in Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 dicembre 2026</time>
+          <h3>Spade e vestiti</h3>
+          <p>Le due spade nere come metà di una lama spaccata, e abiti abbozzati: una camicia rossa, una protezione per il petto fatta di copertine di libri, un fascio di carte, pantaloni strappati e rattoppati.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="La figura di prova con camicia rossa, protezione scura sul petto e ampi pantaloni scuri con toppe, una spada nera in ogni mano"></div><p>Abiti abbozzati ed entrambe le spade sulla figura di prova, ancora senza capelli</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Tre spade nere con crepe dorate e guardie rotonde dorate: la metà sinistra, la metà destra ed entrambe unite in una sola lama"></div><p>Una bozza delle spade: le due metà e lo spadone unito</p></div>
+            </div>
+            <figcaption>Entrambe renderizzate in Blender. Forme, colori e dettagli sono bozze e possono ancora cambiare.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 dicembre 2026</time>
+          <h3>Il primo movimento in Unreal</h3>
+          <p>Un breve movimento nostro, fatto in Blender e riprodotto sulla figura in Unreal: in piedi, un passo e un fendente.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Dieci fotogrammi della figura in rosso e nero, di lato e di fronte: sta in piedi, fa un passo avanti e brandisce una spada"></div>
+            <figcaption>Fotogrammi del test di movimento di lato e di fronte. Alla figura in movimento mancano ancora i capelli e l'io oscuro.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

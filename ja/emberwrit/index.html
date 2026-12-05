@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">senisinx の新作ゲーム · 開発初期</p>
       <h1>Emberwrit</h1>
-      <p class="lede">疫病が街に広がり、人々は自分の名前を失いました。あなたは記憶のないまま目を覚まします。死が迫ると、残り火の中から第二の自分が立ち上がります。光る亀裂をまとい、二刀を手にした影です。</p>
-      <p class="lede">敵に亀裂を刻み、そして選びます。人間として亀裂で回復するか、大剣の重い一撃にすべて注ぎ込むか。敵がかつて何者だったのか、そしてそれがあなたとどう関わるのかを突き止めてください。</p>
-      <p class="stamp">戦闘プロトタイプ · グレーのテストアリーナ · 発売日未定</p>
+      <p class="lede">疫病がある街に広がり、人々は自分の名前を失った。あなたは記憶のないまま目を覚ます。死が迫ると、残り火の中から第二の自分が立ち上がる。光る亀裂と灰の刃を持つ影だ。</p>
+      <p class="lede">闇の自分として敵に亀裂を刻み、人間に戻って決める。亀裂で自分を癒すか、大剣の一撃にすべてを注ぎ込むか。敵がかつて誰だったのか、そしてそれが自分とどう関わるのかを突き止めよう。</p>
+      <p class="stamp">戦闘プロトタイプ実装済み · 主人公を制作中 · 発売日未定</p>
       <span class="small meta">シングルプレイ · 三人称 · ダークファンタジー · PC、コントローラー向けに設計、マウスとキーボードにも完全対応</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="プレイヤーの背後から見たグレーのテストアリーナ：剣を持つ暗い円柱が、棍棒を振り上げる明るい練習用の敵と向き合い、金色のひし形がロックオンした標的を示しています。"></div>
-      <figcaption>現在の戦闘プロトタイプ：あなた、棍棒を振り上げた練習用の敵、ロックオンのマーカー、体力バー。このページのためにプロトタイプのコードから、その形、色、サイズ、画面の文字ごと再現したもので、エンジンのスクリーンショットではありません。</figcaption>
+      <figcaption>最初の四つのステップを終えた戦闘プロトタイプ：あなた、棍棒を振り上げた練習用の敵、ロックオンのマーカー、体力バー。このページのためにプロトタイプのコードから再現したもので、形・色・大きさ・画面の文字も同じです。エンジンのスクリーンショットではありません。</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">三つのスタイル</a>
       <a href="#city">街</a>
       <a href="#status">開発初期</a>
+      <a href="#progress">これまでの歩み</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>種類の姿：長剣を持つ人間と、二刀または大剣を持つ闇の自分</span></div>
-      <div><b>3</b><span>種類の戦闘スタイル。戦闘の最中でも自由に切り替え</span></div>
+      <div><b>2</b><span>種類の姿：大剣に合わさる二刀を持つ人間と、灰の刃を持つ闇の自分</span></div>
+      <div><b>3</b><span>種類の戦闘スタイル：人間に二つ、闇の自分に一つ</span></div>
       <div><b>5</b><span>1体の敵に刻める亀裂の上限。5つで敵がよろめく</span></div>
       <div><b>1.5–3</b><span>時間：予定しているプレイ時間</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="典型的な攻防">
         <li><b>パーフェクトパリィ</b><span>人間の姿で、ぎりぎりの瞬間に</span></li>
-        <li><b>姿を切り替える</b><span>闇の自分は二刀から始まる</span></li>
+        <li><b>姿を切り替える</b><span>闇の自分は灰の刃で戦う</span></li>
         <li><b>亀裂を刻む</b><span>最大五つ、敵の体で光る</span></li>
-        <li><b>回復か破壊か</b><span>亀裂を体力に使うか、一撃の重い攻撃に使うか</span></li>
+        <li><b>回復か破壊か</b><span>人間に戻り、亀裂を体力か重い一撃に使う</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>パーフェクトパリィ</dt><dd>人間の姿ではスタミナなしでパリィできます。パーフェクトパリィはダメージをすべて防ぎ、姿を切り替える隙を作ります。遅れたパリィはダメージを減らすだけです。ガードし続けることはできず、パリィを外すと無防備になります。</dd></div>
-        <div><dt>二つの姿、一つのリスク</dt><dd>戦闘の外では自由に、戦闘中は攻撃が当たった後の決まったタイミングと、パーフェクトパリィの直後に切り替えられます。闇の自分は速くて強い一方、受けるダメージが1.5倍になり、回復はまったくできません。</dd></div>
-        <div><dt>亀裂</dt><dd>闇の自分の二刀は敵に亀裂を刻みます。五つでよろめきます。攻撃が当たらないと、亀裂は数秒で消えていきます。</dd></div>
-        <div><dt>癒しの裂け目か、砕きの裂け目か</dt><dd>亀裂を消費するのは特殊攻撃だけです。長剣はそれを体力に、大剣は一撃の重い攻撃に変えます。回復薬は人間の姿でしか効きません。</dd></div>
+        <div><dt>パーフェクトパリィ</dt><dd>二刀を持つ人間の姿では、スタミナなしでパリィできます。完璧なパリィはダメージをすべて防ぎ、姿を切り替える一瞬を生みます。遅れたパリィはダメージを減らすだけです。ガードし続けることはできず、パリィを外すと無防備になります。</dd></div>
+        <div><dt>二つの姿、一つのリスク</dt><dd>戦闘の外では自由に、ヒット後の決まったタイミングと、完璧なパリィの直後に切り替えられます。闇の自分は素早い反面、受けるダメージが1.5倍になり、回復は一切できません。</dd></div>
+        <div><dt>亀裂</dt><dd>闇の自分の灰の刃は敵に亀裂を刻みます。五つでよろめきます。攻撃が当たらないと、亀裂は数秒で消えていきます。</dd></div>
+        <div><dt>癒しの裂け目か、砕きの裂け目か</dt><dd>亀裂を消費するのは人間の特殊攻撃だけです。二刀は亀裂を体力に、大剣は重い一撃に変えます。回復薬は人間の姿でしか使えません。</dd></div>
         <div><dt>影跳び</dt><dd>闇の自分は回避ステップの代わりにどの方向へも跳び、敵やボスさえすり抜けます。壁の中や奈落に着地することはありません。</dd></div>
         <div><dt>読み取れる危険</dt><dd>パリィできない攻撃は、動き、音、そして中央で割れる丸い封印で分かります。攻撃が当たると、血ではなく灰と残り火が飛び散ります。スタミナはなく、硬直時間とタイミングがボタン連打を防ぎます。</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="プレイヤーの剣が当たり、練習用の敵がオレンジ色に光る"></div><p>命中：敵は血を流す代わりに残り火のように光る</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="練習用の敵が棍棒を振り下ろし、プレイヤーは横に避けている"></div><p>棍棒が振り下ろされる瞬間に横へ回避ステップ</p></div>
         </div>
-        <figcaption>プロトタイプのステップ 3 と 4：三連撃と短いヒットストップのある長剣、練習用の敵の決まったリズム、回避ステップ。上の画像と同じくコードから再現しました。</figcaption>
+        <figcaption>武器の割り当てを変える前のプロトタイプのステップ3と4：短いヒットストップ付きの三連撃、練習用の敵の決まったリズム、回避ステップ。上の画像と同じくコードから再現しました。</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>スタイル</th><th>攻撃</th><th>特殊</th><th>防御</th><th>長所 / 短所</th></tr></thead>
           <tbody>
-            <tr><td>人間：長剣</td><td>明快でリズミカルな 3 連撃</td><td>癒しの裂け目：亀裂をすべて消費して回復</td><td>パリィ、短い回避ステップ</td><td>安全 / 速度と威力は控えめ</td></tr>
-            <tr><td>闇の自分：二刀</td><td>亀裂を刻む素早い 4 連撃</td><td>複数の亀裂を刻む突進突き</td><td>影跳び</td><td>素早い / 一撃のダメージは小さい</td></tr>
-            <tr><td>闇の自分：大剣</td><td>ガードを崩す重い 2 連撃。長押しで溜め</td><td>砕きの裂け目：亀裂をすべて消費して大ダメージ</td><td>硬直の長い影跳び</td><td>弱い攻撃では振りが止まらない / 遅く、空振りは危険、ダメージは軽減なし</td></tr>
+            <tr><td>人間：二刀</td><td>明快でリズミカルな 3 連撃</td><td>癒しの裂け目：亀裂をすべて消費して回復</td><td>パリィ、短い回避ステップ</td><td>安全 / 速度と威力は控えめ</td></tr>
+            <tr><td>人間：大剣（二刀を合わせたもの）</td><td>ガードを崩す重い 2 連撃。長押しで溜め</td><td>砕きの裂け目：亀裂をすべて消費して大ダメージ</td><td>短い回避ステップ、パリィなし</td><td>弱い攻撃では振りが止まらない / 遅く、空振りは危険、ダメージは軽減なし</td></tr>
+            <tr><td>闇の自分：灰の刃</td><td>亀裂を刻む素早い 4 連撃</td><td>複数の亀裂を刻む突進突き</td><td>影跳び</td><td>素早い / 一撃のダメージは小さく、受けるダメージが増え、回復できない</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">闇の自分の二刀はいつでも合わさって大剣になり、光る継ぎ目が両者の間の割れ目を閉じます。操作はまずコントローラー向けに作られていて、すべて変更できます。</p>
+      <p class="small">人間はいつでも二刀を合わせて大剣にできます。光る継ぎ目が二本の間の割れ目を塞ぎます。姿を変えると剣は灰になって崩れ、闇の自分の前腕から灰と残り火の刃が生えます。操作はまずコントローラー向けに作られ、すべて変更できます。</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">現在の進み具合</h2>
-        <p>Emberwrit は仮タイトルです。ゲームは Unreal Engine 5 と C++ で小さな一歩ずつ作られていて、どの段階も個別にゴーサインが必要です。いまはグレーのテストアリーナで、最初の戦闘プロトタイプが形になりつつあります。</p>
+        <p>Emberwrit は仮タイトルです。ゲームは Unreal Engine 5 と C++ で一歩ずつ作られていて、各段階ごとに個別の了承が必要です。戦闘プロトタイプはすべて実装済みで、いまは主人公の形が見えてきたところです。</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>段階</th><th>内容</th><th>状態</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>プロジェクト、エンジン、ツール、バックアップ</td><td>完了</td></tr>
-            <tr class="next"><td>1A</td><td>基本の戦闘：カメラ、長剣、回避とパリィ、闇の自分、亀裂と回復、大剣、テスト用の敵。十のステップのうち四つが完了。</td><td>進行中</td></tr>
-            <tr><td>1B</td><td>戦闘の拡張：亀裂五つでのよろめき、溜め攻撃、敵をすり抜ける跳躍、集団戦</td><td>予定</td></tr>
-            <tr><td>2</td><td>人物、アニメーション、リアルな見た目：二つの姿を持つ一人の人物と、短い路地</td><td>予定</td></tr>
+            <tr><td>1A</td><td>基本の戦闘：カメラ、回避とパリィを備えた二刀、灰の刃を持つ闇の自分、亀裂と回復、大剣、ガードを持つテスト用の敵。十のステップはすべて実装済みで、実際の戦闘での自動テストに合格しています。</td><td>テスト中</td></tr>
+            <tr><td>1B</td><td>拡張した戦闘：亀裂五つでのよろめき、溜め攻撃、敵をすり抜ける跳躍、カメラの距離と集団戦。すべての部分は実装済みですが、まだプレイされていません。</td><td>テスト中</td></tr>
+            <tr class="next"><td>2</td><td>キャラクター、アニメーション、リアルな見た目：両方の姿を持つ一人のキャラクターと短い路地。主人公の人間の姿から始めました。</td><td>進行中</td></tr>
             <tr><td>3</td><td>バーティカルスライス：疫病街区の一部を最終品質で。鍛冶師、その痕跡、その救済を含む</td><td>予定</td></tr>
             <tr><td>4</td><td>疫病街区の全体と疫病医</td><td>予定</td></tr>
             <tr><td>5</td><td>ゲーム全体：書庫、終局、二つのエンディング</td><td>予定</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="上から見たグレーのテストアリーナ：壁に囲まれた正方形の床、四本の柱、低いブロック、プレイヤー、練習用の敵"></div><p>テストアリーナ：30 × 30 メートル、速さ、距離、カメラを確かめるための四本の柱と低いブロック</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="練習用の敵にロックオンしたプレイヤー。体力バーと操作説明は左下"></div><p>画面上のロックオン、体力バー、操作説明。ゲームの最初のテキストと同じくドイツ語</p></div>
         </div>
-        <figcaption>2026 年 12 月 1 日時点のプロトタイプを、コードから再現したもの。低い太陽は、すでにゲーム用に予定している光です。</figcaption>
+        <figcaption>最初の四つのステップを終えたプロトタイプを、コードから再現したもの。低い太陽は、すでにゲームのために計画された光です。</figcaption>
       </figure>
-      <p class="small">1A の後には判断があります。パリィ、姿の切り替え、回復とダメージの選択は面白いか。その結果、ゲームは続くか、変わるか、止まります。リアルな人物と場所は段階 2 からで、それまではすべてグレーの図形です。</p>
+      <p class="small">主人公は三十代半ばの落ちぶれた記録係。青灰色の街から浮かび上がる赤い服をまとい、顔には傷跡があり、首には呪いの小さな印が十二個焼き付けられています。二本の黒い剣は金色に光ります。仮の服と剣を身につけた最初のテスト用フィギュアが、すでに Unreal で動いています：立ち姿、一歩、剣の一振り。</p>
+      <p class="small">戦闘プロトタイプについての判断はまだです：パリィ、姿の切り替え、回復とダメージの選択は楽しいか？ 判断は段階2と並行して、プレイしながら下します。その後、ゲームは続くか、変わるか、止まります。キャラクターが完成するまで、アリーナは灰色の図形のままです。</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">これまでの歩み</h2>
+        <p>一歩ごとに一枚の画像が残ります。古い画像もこのページに残すので、最初の灰色の図形から今日までの Emberwrit をたどれます。</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">2026年11月30日</time>
+          <h3>紙の上のアイデア</h3>
+          <p>コンセプト、物語、戦闘ルール、段階ごとの計画を書き上げました。コードはまだ一行もありません。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>戦闘プロトタイプ、ステップ1〜4</h3>
+          <p>灰色のアリーナ、カメラとロックオン、三連撃の最初の剣、練習用の敵、回避ステップ。「パリィ、切り替え、破壊」と「現在の進み具合」の画像がこの段階を示しています。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>戦闘プロトタイプ、ステップ5〜10と1B</h3>
+          <p>パリィ、闇の自分、亀裂と回復、大剣、ガードを持つテスト用の敵。続いてよろめき、溜め攻撃、敵をすり抜ける跳躍、集団戦。同じ日に武器の割り当てを変えました：人間には二刀と大剣、闇の自分には灰の刃。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>主人公に顔ができる</h3>
+          <p>人間の姿の顔と髪、顔の傷跡、首の右側にある十二個の呪いの印をフィギュアで試しました。</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="主人公の顔を正面・斜め・横から。肩までの暗い髪と無精ひげ"></div>
+            <figcaption>保存した髪型の顔を三方向から。Unreal Engine でレンダリング。</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>剣と服</h3>
+          <p>一本の割れた刃の半分ずつである二本の黒い剣と、仮の服：赤いシャツ、本の表紙でできた胸当て、紙の束、破れて継ぎの当たったズボン。</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="赤いシャツ、暗い色の胸当て、継ぎの当たった幅広の暗いズボン姿のテスト用フィギュア。両手に黒い剣を一本ずつ持っている"></div><p>テスト用フィギュアに仮の服と二本の剣。髪はまだない</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="金色の亀裂と丸い金色の鍔を持つ三本の黒い剣：左半分、右半分、二つを合わせた一本の刃"></div><p>剣の下書き：二つの半分と、合わせた大剣</p></div>
+            </div>
+            <figcaption>どちらも Blender でレンダリング。形・色・細部は下書きで、まだ変わる可能性があります。</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>Unreal での最初の動き</h3>
+          <p>Blender で作り、Unreal でフィギュアに再生した短い自作の動き：立ち姿、一歩、剣の一振り。</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="赤と黒のフィギュアを横と正面から写した十コマ：立ち、一歩踏み出し、剣を振る"></div>
+            <figcaption>動きのテストを横と正面から写したコマ。動くフィギュアには、まだ髪も闇の自分もありません。</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

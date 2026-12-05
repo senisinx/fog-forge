@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">senisinx의 새 게임 · 초기 개발</p>
       <h1>Emberwrit</h1>
-      <p class="lede">역병이 도시에 퍼졌고, 사람들은 자기 이름을 잃었습니다. 당신은 기억 없이 깨어납니다. 죽음이 가까워지면 잿불 속에서 두 번째 자아가 일어섭니다. 빛나는 균열과 쌍검을 지닌 그림자입니다.</p>
-      <p class="lede">적에게 균열을 새긴 뒤 선택하세요. 인간으로서 균열로 회복할지, 대검의 강력한 일격 하나에 모두 쓸지. 적들이 한때 누구였는지, 그리고 그것이 당신과 무슨 관계인지 알아내세요.</p>
-      <p class="stamp">전투 프로토타입 · 회색 테스트 아레나 · 출시일 미정</p>
+      <p class="lede">한 도시에 역병이 퍼졌고, 사람들은 자신의 이름을 잃었다. 당신은 기억 없이 깨어난다. 죽음이 가까워지면 잿불 속에서 두 번째 자아가 일어선다. 빛나는 균열과 재의 칼날을 지닌 그림자다.</p>
+      <p class="lede">어둠의 자아로 적에게 균열을 새기고, 인간으로 돌아와 결정하라. 그 균열로 자신을 치유할지, 대검의 일격 하나에 모두 쏟을지. 적들이 한때 누구였는지, 그리고 그것이 당신과 무슨 관계인지 알아내라.</p>
+      <p class="stamp">전투 프로토타입 구현 완료 · 주인공 제작 중 · 출시일 미정</p>
       <span class="small meta">싱글플레이 · 3인칭 · 다크 판타지 · PC, 컨트롤러 기준으로 설계, 마우스와 키보드 완전 지원</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="플레이어 뒤에서 본 회색 테스트 아레나: 검을 든 어두운 원기둥이 곤봉을 치켜든 밝은 연습용 적과 마주 서 있고, 금색 마름모가 락온한 대상을 표시합니다."></div>
-      <figcaption>현재의 전투 프로토타입: 당신, 곤봉을 치켜든 연습용 적, 락온 표시, 체력 바. 이 페이지를 위해 프로토타입의 코드에서 형태, 색, 크기, 화면 문구까지 그대로 재현했으며, 엔진 스크린샷이 아닙니다.</figcaption>
+      <figcaption>첫 네 단계를 마친 전투 프로토타입: 당신, 곤봉을 치켜든 연습용 적, 록온 표시와 체력 바. 이 페이지를 위해 프로토타입 코드에서 모양, 색, 크기, 화면 문구까지 그대로 재현했으며, 엔진 스크린샷이 아닙니다.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">세 가지 스타일</a>
       <a href="#city">도시</a>
       <a href="#status">초기 단계</a>
+      <a href="#progress">성장 기록</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>가지 형태: 장검을 든 인간, 쌍검이나 대검을 든 어둠의 자아</span></div>
-      <div><b>3</b><span>가지 전투 스타일, 전투 중에도 자유롭게 전환</span></div>
+      <div><b>2</b><span>가지 형태: 대검으로 합쳐지는 쌍검을 든 인간, 재의 칼날을 지닌 어둠의 자아</span></div>
+      <div><b>3</b><span>가지 전투 스타일: 인간에게 둘, 어둠의 자아에게 하나</span></div>
       <div><b>5</b><span>한 적에게 새길 수 있는 균열의 최대치. 다섯 개가 되면 적이 비틀거립니다</span></div>
       <div><b>1.5–3</b><span>시간: 예정된 플레이 타임</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="전형적인 공방">
         <li><b>완벽한 패링</b><span>인간으로, 마지막 순간에</span></li>
-        <li><b>형태 전환</b><span>어둠의 자아는 쌍검으로 시작</span></li>
+        <li><b>형태 전환</b><span>어둠의 자아는 재의 칼날로 싸운다</span></li>
         <li><b>균열 새기기</b><span>최대 다섯 개, 적의 몸에서 빛남</span></li>
-        <li><b>회복 또는 파괴</b><span>균열을 체력에 쓰거나, 묵직한 일격 하나에 쓰기</span></li>
+        <li><b>회복 또는 파괴</b><span>다시 인간이 되어 균열을 체력이나 무거운 일격 하나에 사용</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>완벽한 패링</dt><dd>인간 형태에서는 스태미나 없이 패링합니다. 완벽한 패링은 모든 피해를 막고 형태를 전환할 순간을 엽니다. 늦은 패링은 피해를 줄일 뿐입니다. 방어를 계속 유지할 수는 없고, 패링에 실패하면 빈틈이 생깁니다.</dd></div>
-        <div><dt>두 가지 형태, 하나의 위험</dt><dd>전투 밖에서는 자유롭게, 전투 중에는 공격이 맞은 뒤의 정해진 구간과 완벽한 패링 직후에 전환할 수 있습니다. 어둠의 자아는 빠르고 강하지만 받는 피해가 1.5배이고, 회복은 전혀 할 수 없습니다.</dd></div>
-        <div><dt>균열</dt><dd>어둠의 자아의 쌍검은 적에게 균열을 새깁니다. 다섯 개가 되면 적이 비틀거립니다. 공격이 맞지 않으면 균열은 몇 초 뒤에 사라집니다.</dd></div>
-        <div><dt>치유의 틈 또는 파괴의 틈</dt><dd>균열을 소모하는 것은 특수 공격뿐입니다. 장검은 균열을 체력으로, 대검은 묵직한 일격 하나로 바꿉니다. 회복 물약은 인간 형태에서만 효과가 있습니다.</dd></div>
+        <div><dt>완벽한 패링</dt><dd>쌍검을 든 인간은 스태미나 없이 패링합니다. 완벽한 패링은 모든 피해를 막고 형태를 바꿀 순간을 엽니다. 늦은 패링은 피해만 줄입니다. 계속 막고 있을 수는 없으며, 패링에 실패하면 무방비 상태가 됩니다.</dd></div>
+        <div><dt>두 가지 형태, 하나의 위험</dt><dd>전투 밖에서는 자유롭게, 공격이 맞은 뒤 정해진 구간과 완벽한 패링 직후에 바꿀 수 있습니다. 어둠의 자아는 빠르지만 받는 피해가 1.5배이고 회복은 전혀 할 수 없습니다.</dd></div>
+        <div><dt>균열</dt><dd>어둠의 자아의 재의 칼날은 적에게 균열을 새깁니다. 다섯 개가 되면 적이 비틀거립니다. 공격이 맞지 않으면 균열은 몇 초 뒤에 사라집니다.</dd></div>
+        <div><dt>치유의 틈 또는 파괴의 틈</dt><dd>균열은 인간의 특수 공격만 소모합니다. 쌍검은 균열을 체력으로, 대검은 무거운 일격 하나로 바꿉니다. 회복 물약은 인간 형태에서만 쓸 수 있습니다.</dd></div>
         <div><dt>그림자 도약</dt><dd>어둠의 자아는 회피 스텝 대신 어느 방향으로든 도약하며, 적과 보스도 그대로 통과합니다. 벽 속이나 낭떠러지에 착지하는 일은 없습니다.</dd></div>
         <div><dt>읽을 수 있는 위험</dt><dd>패링할 수 없는 공격은 동작, 소리, 그리고 가운데가 깨지는 둥근 봉인으로 알 수 있습니다. 공격이 맞으면 피 대신 재와 잿불이 튑니다. 스태미나는 없습니다. 경직 시간과 타이밍이 버튼 연타를 막습니다.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="플레이어의 검에 맞아 연습용 적이 주황색으로 번쩍입니다"></div><p>명중: 적이 피를 흘리는 대신 잿불처럼 빛납니다</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="연습용 적이 곤봉을 내리치고, 플레이어는 옆으로 비켜서 있습니다"></div><p>곤봉이 내려오는 순간 옆으로 회피 스텝</p></div>
         </div>
-        <figcaption>프로토타입의 3단계와 4단계: 3연타와 짧은 히트스톱이 있는 장검, 연습용 적의 정해진 리듬, 회피 스텝. 위 그림처럼 코드에서 재현했습니다.</figcaption>
+        <figcaption>무기를 새로 나누기 전의 프로토타입 3단계와 4단계: 짧은 히트 스톱이 있는 세 번의 타격, 연습용 적의 정해진 리듬, 회피 스텝. 위 그림처럼 코드에서 재현했습니다.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>스타일</th><th>공격</th><th>특수</th><th>방어</th><th>강점 / 약점</th></tr></thead>
           <tbody>
-            <tr><td>인간: 장검</td><td>분명하고 리듬감 있는 3연타</td><td>치유의 틈: 균열을 모두 소모해 회복</td><td>패링, 짧은 회피 스텝</td><td>더 안전함 / 속도와 피해가 낮음</td></tr>
-            <tr><td>어둠의 자아: 쌍검</td><td>균열을 새기는 빠른 4연타</td><td>균열을 여러 개 새기는 돌진 찌르기</td><td>그림자 도약</td><td>빠름 / 타격당 피해가 적음</td></tr>
-            <tr><td>어둠의 자아: 대검</td><td>방어를 깨는 무거운 2연타, 길게 눌러 충전</td><td>파괴의 틈: 균열을 모두 소모해 큰 피해</td><td>경직이 더 긴 그림자 도약</td><td>약한 공격으로는 휘두르기가 끊기지 않음 / 느림, 헛치면 위험, 받는 피해 그대로</td></tr>
+            <tr><td>인간: 쌍검</td><td>분명하고 리듬감 있는 3연타</td><td>치유의 틈: 균열을 모두 소모해 회복</td><td>패링, 짧은 회피 스텝</td><td>더 안전함 / 속도와 피해가 낮음</td></tr>
+            <tr><td>인간: 대검, 두 검을 합친 것</td><td>방어를 깨는 무거운 2연타, 길게 눌러 충전</td><td>파괴의 틈: 균열을 모두 소모해 큰 피해</td><td>짧은 회피 스텝, 패링 없음</td><td>약한 공격으로는 휘두르기가 끊기지 않음 / 느림, 헛치면 위험, 받는 피해 그대로</td></tr>
+            <tr><td>어둠의 자아: 재의 칼날</td><td>균열을 새기는 빠른 4연타</td><td>균열을 여러 개 새기는 돌진 찌르기</td><td>그림자 도약</td><td>빠름 / 타격당 피해가 적음, 받는 피해 증가, 회복 불가</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">어둠의 자아의 쌍검은 언제든 합쳐져 대검이 되고, 빛나는 이음매가 둘 사이의 갈라진 틈을 메웁니다. 조작은 컨트롤러를 우선으로 만들었고, 모두 바꿀 수 있습니다.</p>
+      <p class="small">인간은 언제든 두 검을 합쳐 대검으로 만듭니다. 빛나는 이음매가 둘 사이의 깨진 곳을 메웁니다. 형태를 바꾸면 검은 재로 부서지고, 어둠의 자아의 팔뚝에서 재와 잿불로 된 칼날이 자라납니다. 조작은 컨트롤러를 먼저 고려해 만들었고 모두 바꿀 수 있습니다.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">진행 상황</h2>
-        <p>Emberwrit는 가제입니다. 게임은 Unreal Engine 5와 C++로 작은 걸음씩 만들어지고 있으며, 모든 단계는 따로 승인이 필요합니다. 지금은 회색 테스트 아레나에서 첫 전투 프로토타입이 모양을 갖춰 가고 있습니다.</p>
+        <p>Emberwrit는 가제입니다. 게임은 Unreal Engine 5와 C++로 한 걸음씩 만들어지며, 단계마다 따로 승인이 필요합니다. 전투 프로토타입은 모두 구현되었고, 이제 주인공이 모습을 갖춰 가고 있습니다.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>단계</th><th>내용</th><th>상태</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>프로젝트, 엔진, 도구, 백업</td><td>완료</td></tr>
-            <tr class="next"><td>1A</td><td>기본 전투: 카메라, 장검, 회피와 패링, 어둠의 자아, 균열과 회복, 대검, 테스트용 적. 열 단계 중 네 단계가 끝났습니다.</td><td>진행 중</td></tr>
-            <tr><td>1B</td><td>확장 전투: 균열 다섯 개에서의 비틀거림, 충전 공격, 적을 통과하는 도약, 무리</td><td>예정</td></tr>
-            <tr><td>2</td><td>인물, 애니메이션, 사실적인 룩: 두 형태를 가진 하나의 인물과 짧은 골목 한 구간</td><td>예정</td></tr>
+            <tr><td>1A</td><td>기본 전투: 카메라, 회피와 패링이 있는 쌍검, 재의 칼날을 지닌 어둠의 자아, 균열과 회복, 대검, 방어 자세를 갖춘 테스트용 적. 열 단계 모두 구현되었고 실제 전투에서 자동 테스트를 통과합니다.</td><td>테스트 중</td></tr>
+            <tr><td>1B</td><td>확장 전투: 균열 다섯 개에서의 비틀거림, 충전 공격, 적을 뚫고 지나가는 도약, 카메라 거리와 무리. 모든 부분이 구현되었지만 아직 플레이되지 않았습니다.</td><td>테스트 중</td></tr>
+            <tr class="next"><td>2</td><td>캐릭터, 애니메이션, 사실적인 외형: 두 형태를 지닌 캐릭터 하나와 짧은 골목 한 구간. 주인공의 인간 형태부터 시작했습니다.</td><td>진행 중</td></tr>
             <tr><td>3</td><td>버티컬 슬라이스: 최종 품질의 역병 구역 일부, 대장장이와 그의 흔적, 그의 구원 포함</td><td>예정</td></tr>
             <tr><td>4</td><td>역병 구역 전체와 역병 의사</td><td>예정</td></tr>
             <tr><td>5</td><td>완성된 게임: 기록관, 피날레, 두 엔딩</td><td>예정</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="위에서 본 회색 테스트 아레나: 벽이 있는 정사각형 바닥, 기둥 네 개, 낮은 블록, 플레이어와 연습용 적"></div><p>테스트 아레나: 30×30미터, 속도와 거리, 카메라를 가늠하기 위한 기둥 네 개와 낮은 블록</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="연습용 적에게 락온한 플레이어, 왼쪽 아래에 체력 바와 조작 안내"></div><p>화면의 락온, 체력 바, 조작 안내. 게임의 첫 문구들처럼 독일어입니다</p></div>
         </div>
-        <figcaption>2026년 12월 1일 기준 프로토타입을 코드에서 재현했습니다. 낮게 뜬 해는 이미 게임에 계획된 조명입니다.</figcaption>
+        <figcaption>첫 네 단계를 마친 프로토타입을 코드에서 재현한 것. 낮게 뜬 해는 이미 게임에 계획된 조명입니다.</figcaption>
       </figure>
-      <p class="small">1A 다음에는 결정이 있습니다. 패링, 형태 전환, 회복과 피해 사이의 선택이 재미있는가? 그에 따라 게임은 계속되거나, 바뀌거나, 멈춥니다. 사실적인 인물과 장소는 2단계에서야 들어가며, 그전까지는 모두 회색 도형입니다.</p>
+      <p class="small">주인공은 삼십 대 중반의 몰락한 기록관입니다. 청회색 도시에서 도드라지는 붉은 옷을 입었고, 얼굴에는 흉터가, 목에는 저주의 작은 표식 열두 개가 낙인처럼 새겨져 있습니다. 그의 검은 두 검은 금빛으로 빛납니다. 시안 의상과 검을 갖춘 첫 테스트 피규어가 이미 Unreal에서 움직입니다: 서 있기, 한 걸음, 검 한 번 휘두르기.</p>
+      <p class="small">전투 프로토타입에 대한 결정은 아직 남아 있습니다: 패링, 형태 전환, 회복과 피해 사이의 선택이 재미있는가? 결정은 2단계와 함께 플레이하면서 내립니다. 그다음 게임은 계속되거나, 바뀌거나, 멈춥니다. 캐릭터가 준비될 때까지 아레나는 회색 도형으로 남습니다.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">성장 기록</h2>
+        <p>한 걸음마다 그림이 하나씩 남습니다. 예전 그림도 이 페이지에 남겨 두어, 첫 회색 도형부터 오늘까지 Emberwrit를 따라가 볼 수 있습니다.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">2026년 11월 30일</time>
+          <h3>종이 위의 아이디어</h3>
+          <p>콘셉트, 이야기, 전투 규칙, 단계별 계획을 글로 정리했습니다. 아직 코드는 한 줄도 없습니다.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026년 12월 1일</time>
+          <h3>전투 프로토타입, 1~4단계</h3>
+          <p>회색 아레나, 카메라와 록온, 세 번 타격하는 첫 검, 연습용 적과 회피 스텝. “패링, 전환, 파괴”와 “진행 상황”의 그림이 이 단계를 보여 줍니다.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026년 12월 1일</time>
+          <h3>전투 프로토타입, 5~10단계와 1B</h3>
+          <p>패링, 어둠의 자아, 균열과 회복, 대검, 방어 자세를 갖춘 테스트용 적. 이어서 비틀거림, 충전 공격, 적을 뚫고 지나가는 도약, 무리 전투. 같은 날 무기를 새로 나눴습니다: 인간에게 쌍검과 대검, 어둠의 자아에게 재의 칼날.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026년 12월 1일</time>
+          <h3>주인공에게 얼굴이 생기다</h3>
+          <p>인간 형태의 얼굴과 머리카락, 얼굴의 흉터, 목 오른쪽의 저주 표식 열두 개를 캐릭터에 시험해 보았습니다.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="주인공의 얼굴을 정면, 비스듬히, 옆에서 본 모습. 어깨까지 오는 어두운 머리와 짧은 수염"></div>
+            <figcaption>저장한 헤어스타일의 얼굴, 세 방향에서. Unreal Engine에서 렌더링.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026년 12월 1일</time>
+          <h3>검과 옷</h3>
+          <p>갈라진 칼날 하나의 두 반쪽인 검은 두 검과 시안 의상: 붉은 셔츠, 책 표지로 만든 가슴 보호대, 종이 묶음, 찢기고 기운 바지.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="붉은 셔츠, 어두운 가슴 보호대, 덧댄 천이 있는 넓고 어두운 바지 차림의 테스트 피규어. 양손에 검은 검을 하나씩 들고 있다"></div><p>테스트 피규어에 입힌 시안 의상과 두 검, 아직 머리카락은 없음</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="금빛 균열과 둥근 금빛 코등이를 지닌 세 자루의 검은 검: 왼쪽 반쪽, 오른쪽 반쪽, 둘을 합친 하나의 칼날"></div><p>검의 초안: 두 반쪽과 합쳐진 대검</p></div>
+            </div>
+            <figcaption>둘 다 Blender에서 렌더링. 형태, 색, 세부는 초안이며 아직 바뀔 수 있습니다.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026년 12월 2일</time>
+          <h3>Unreal에서의 첫 움직임</h3>
+          <p>Blender로 만들어 Unreal에서 피규어에 재생한 짧은 자체 동작: 서 있기, 한 걸음, 검 한 번 휘두르기.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="붉은색과 검은색 차림의 피규어를 옆과 정면에서 본 열 장면: 서 있다가 앞으로 한 걸음 내딛고 검을 휘두른다"></div>
+            <figcaption>움직임 테스트를 옆과 정면에서 본 장면. 움직이는 피규어에는 아직 머리카락과 어둠의 자아가 없습니다.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

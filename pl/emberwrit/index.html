@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Nowa gra od senisinx · wczesny etap tworzenia</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Zaraza rozprzestrzeniła się po mieście, a jego mieszkańcy stracili imiona. Budzisz się bez pamięci. Gdy śmierć się zbliża, z żaru powstaje drugie ja: cień ze świecącymi pęknięciami i dwoma mieczami.</p>
-      <p class="lede">Nanoś pęknięcia na wrogów, a potem zdecyduj: ulecz się nimi jako człowiek albo wydaj je na jeden miażdżący cios wielkiego miecza. Dowiedz się, kim kiedyś byli twoi wrogowie i co ty masz z tym wspólnego.</p>
-      <p class="stamp">Prototyp walki · szara arena testowa · brak daty premiery</p>
+      <p class="lede">W pewnym mieście szerzy się zaraza, a jego mieszkańcy stracili swoje imiona. Budzisz się bez pamięci. Gdy śmierć jest blisko, z żaru powstaje drugie ja: cień z jarzącymi się pęknięciami i ostrzami z popiołu.</p>
+      <p class="lede">Jako mroczne ja nanoś pęknięcia na wrogów, a potem jako człowiek zdecyduj: ulecz się nimi albo zużyj je na jeden miażdżący cios wielkiego miecza. Odkryj, kim kiedyś byli twoi wrogowie i co masz z tym wspólnego.</p>
+      <p class="stamp">Prototyp walki zaprogramowany · główna postać w pracy · brak daty premiery</p>
       <span class="small meta">Jeden gracz · trzecia osoba · dark fantasy · PC, stworzona z myślą o padzie, pełna obsługa myszy i klawiatury</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="Szara arena testowa zza pleców gracza: ciemny walec z mieczem stoi naprzeciw jasnego przeciwnika treningowego, który unosi maczugę; złoty romb oznacza namierzony cel."></div>
-      <figcaption>Prototyp walki w obecnym stanie: ty, przeciwnik treningowy z uniesioną maczugą, znacznik namierzania i paski życia. Odtworzony na potrzeby tej strony z kodu prototypu, z jego kształtami, kolorami, rozmiarami i tekstami na ekranie; to nie zrzut ekranu z silnika.</figcaption>
+      <figcaption>Prototyp walki po pierwszych czterech krokach: ty, przeciwnik treningowy z uniesioną pałką, znacznik namierzania i paski życia. Odtworzony na potrzeby tej strony z kodu prototypu, z jego kształtami, kolorami, rozmiarami i tekstami na ekranie; to nie zrzut ekranu z silnika.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Trzy style</a>
       <a href="#city">Miasto</a>
       <a href="#status">Wczesny etap</a>
+      <a href="#progress">Jak to rosło</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>formy: człowiek z długim mieczem, mroczne ja z dwoma mieczami lub wielkim mieczem</span></div>
-      <div><b>3</b><span>style walki, zmieniane swobodnie w środku starcia</span></div>
+      <div><b>2</b><span>formy: człowiek z dwoma mieczami, które łączą się w wielki miecz, mroczne ja z ostrzami z popiołu</span></div>
+      <div><b>3</b><span>style walki: dwa dla człowieka, jeden dla mrocznego ja</span></div>
       <div><b>5</b><span>pęknięć najwyżej na jednym przeciwniku; przy pięciu przeciwnik się zatacza</span></div>
       <div><b>1.5–3</b><span>godziny gry według planu</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Typowa wymiana ciosów">
         <li><b>Sparuj perfekcyjnie</b><span>jako człowiek, w ostatniej chwili</span></li>
-        <li><b>Zmień formę</b><span>mroczne ja zaczyna z dwoma mieczami</span></li>
+        <li><b>Zmień formę</b><span>mroczne ja walczy ostrzami z popiołu</span></li>
         <li><b>Nanoś pęknięcia</b><span>do pięciu, świecą na wrogu</span></li>
-        <li><b>Lecz albo łam</b><span>wydaj pęknięcia na życie albo na jeden ciężki cios</span></li>
+        <li><b>Lecz albo łam</b><span>znów jako człowiek zużyć pęknięcia na życie albo jeden ciężki cios</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>Perfekcyjne parowanie</dt><dd>Jako człowiek parujesz bez zużywania wytrzymałości. Perfekcyjne parowanie zatrzymuje wszystkie obrażenia i daje chwilę na zmianę formy; spóźnione tylko je zmniejsza. Nie da się trzymać bloku, a nieudane parowanie zostawia cię odsłoniętym.</dd></div>
-        <div><dt>Dwie formy, jedno ryzyko</dt><dd>Zmieniaj formę swobodnie poza walką, w określonych oknach po trafieniach i tuż po perfekcyjnym parowaniu. Mroczne ja jest szybkie i silne, ale otrzymuje o połowę więcej obrażeń i w ogóle nie może się leczyć.</dd></div>
-        <div><dt>Pęknięcia</dt><dd>Dwa miecze mrocznego ja nanoszą pęknięcia na przeciwnika. Przy pięciu przeciwnik się zatacza. Bez trafień pęknięcia gasną po kilku sekundach.</dd></div>
-        <div><dt>Leczący Rozłam albo Miażdżący Rozłam</dt><dd>Pęknięcia zużywają tylko ataki specjalne: długi miecz zamienia je w życie, wielki miecz w jeden ciężki cios. Mikstury leczące działają tylko w ludzkiej formie.</dd></div>
+        <div><dt>Perfekcyjne parowanie</dt><dd>Jako człowiek z dwoma mieczami parujesz bez wytrzymałości. Idealne parowanie zatrzymuje całe obrażenia i daje chwilę na zmianę formy; spóźnione tylko je zmniejsza. Nie da się trzymać bloku, a nieudane parowanie zostawia cię odsłoniętym.</dd></div>
+        <div><dt>Dwie formy, jedno ryzyko</dt><dd>Zmieniaj swobodnie poza walką, w stałych oknach po trafieniach i tuż po idealnym parowaniu. Mroczne ja jest szybkie, ale otrzymuje o połowę więcej obrażeń i w ogóle nie może się leczyć.</dd></div>
+        <div><dt>Pęknięcia</dt><dd>Ostrza z popiołu mrocznego ja nanoszą pęknięcia na przeciwnika. Przy pięciu przeciwnik się zatacza. Bez trafień pęknięcia gasną po kilku sekundach.</dd></div>
+        <div><dt>Leczący Rozłam albo Miażdżący Rozłam</dt><dd>Tylko ataki specjalne człowieka zużywają pęknięcia: dwa miecze zamieniają je w życie, wielki miecz w jeden ciężki cios. Mikstury lecznicze działają tylko w ludzkiej formie.</dd></div>
         <div><dt>Skok cienia</dt><dd>Zamiast kroku uniku mroczne ja skacze w dowolnym kierunku, nawet prosto przez wrogów i bossów, i nigdy nie ląduje w ścianie ani w przepaści.</dd></div>
         <div><dt>Zagrożenie, które da się odczytać</dt><dd>Ataki, których nie da się sparować, widać po ruchu, dźwięku i okrągłej pieczęci, która pęka pośrodku. Trafienia wyrzucają popiół i żar zamiast krwi. Bez wytrzymałości: czasy odnowienia i wyczucie chwili powstrzymują bezmyślne wciskanie przycisków.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Przeciwnik treningowy błyska na pomarańczowo, gdy trafia go miecz gracza"></div><p>Trafienie: wróg żarzy się jak węgle zamiast krwawić</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Przeciwnik treningowy uderza maczugą w dół, a gracz zdążył już zejść w bok"></div><p>Krok uniku w bok, gdy maczuga spada</p></div>
         </div>
-        <figcaption>Kroki 3 i 4 prototypu: długi miecz z trzema ciosami i krótkim zatrzymaniem przy trafieniu, stały rytm przeciwnika treningowego, krok uniku. Odtworzone z kodu jak obraz powyżej.</figcaption>
+        <figcaption>Kroki 3 i 4 prototypu, zanim broń została na nowo przydzielona: trzy trafienia z krótkim hit stopem, stały rytm przeciwnika treningowego, krok uniku. Odtworzone z kodu jak obraz powyżej.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Styl</th><th>Ataki</th><th>Specjalny</th><th>Obrona</th><th>Siła / słabość</th></tr></thead>
           <tbody>
-            <tr><td>Człowiek: długi miecz</td><td>3 wyraźne, rytmiczne ciosy</td><td>Leczący Rozłam: zużywa wszystkie pęknięcia, leczy</td><td>Parowanie, krótki krok uniku</td><td>Bezpieczniejszy / mniej szybkości i obrażeń</td></tr>
-            <tr><td>Mroczne ja: dwa miecze</td><td>4 szybkie ciosy nanoszące pęknięcia</td><td>Pchnięcie z wypadu nanoszące kilka pęknięć</td><td>Skok cienia</td><td>Szybki / mało obrażeń na cios</td></tr>
-            <tr><td>Mroczne ja: wielki miecz</td><td>2 ciężkie ciosy przełamujące gardę; przytrzymaj, by naładować</td><td>Miażdżący Rozłam: zużywa wszystkie pęknięcia, wysokie obrażenia</td><td>Skok cienia z dłuższą przerwą</td><td>Lekkie trafienia nie przerywają jego zamachów / wolny, chybienie jest ryzykowne, pełne otrzymywane obrażenia</td></tr>
+            <tr><td>Człowiek: dwa miecze</td><td>3 wyraźne, rytmiczne ciosy</td><td>Leczący Rozłam: zużywa wszystkie pęknięcia, leczy</td><td>Parowanie, krótki krok uniku</td><td>Bezpieczniejszy / mniej szybkości i obrażeń</td></tr>
+            <tr><td>Człowiek: wielki miecz, oba miecze połączone</td><td>2 ciężkie ciosy przełamujące gardę; przytrzymaj, by naładować</td><td>Miażdżący Rozłam: zużywa wszystkie pęknięcia, wysokie obrażenia</td><td>Krótki krok uniku, bez parowania</td><td>Lekkie trafienia nie przerywają jego zamachów / wolny, chybienie jest ryzykowne, pełne otrzymywane obrażenia</td></tr>
+            <tr><td>Mroczne ja: ostrza z popiołu</td><td>4 szybkie ciosy nanoszące pęknięcia</td><td>Pchnięcie z wypadu nanoszące kilka pęknięć</td><td>Skok cienia</td><td>Szybki / mało obrażeń na cios, więcej otrzymanych obrażeń, bez leczenia</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Dwa miecze mrocznego ja w każdej chwili łączą się w wielki miecz; świecący szew zamyka szczelinę między nimi. Sterowanie jest projektowane przede wszystkim pod pad i można je całkowicie zmienić.</p>
+      <p class="small">Człowiek w każdej chwili łączy swoje dwa miecze w wielki miecz; jarzący się szew zamyka pęknięcie między nimi. Gdy zmienia formę, miecze rozsypują się w popiół, a z przedramion mrocznego ja wyrastają ostrza z popiołu i żaru. Sterowanie jest pomyślane najpierw pod pada i można je całe zmienić.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Stan prac</h2>
-        <p>Emberwrit to tytuł roboczy. Gra powstaje w Unreal Engine 5 i C++, małymi krokami, a każdy etap wymaga osobnej zgody. Obecnie pierwszy prototyp walki nabiera kształtów na szarej arenie testowej.</p>
+        <p>Emberwrit to tytuł roboczy. Gra powstaje w Unreal Engine 5 i C++, krok po kroku, a każdy etap potrzebuje osobnej zgody. Prototyp walki jest w pełni zaprogramowany; teraz kształtu nabiera główna postać.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Etap</th><th>Co</th><th>Stan</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Projekt, silnik, narzędzia i kopie zapasowe</td><td>gotowe</td></tr>
-            <tr class="next"><td>1A</td><td>Podstawy walki: kamera, długi miecz, unik i parowanie, mroczne ja, pęknięcia i leczenie, wielki miecz, przeciwnik testowy. Cztery z dziesięciu kroków są gotowe.</td><td>w toku</td></tr>
-            <tr><td>1B</td><td>Rozszerzona walka: zataczanie się przy pięciu pęknięciach, atak ładowany, skoki przez wrogów, grupy</td><td>planowane</td></tr>
-            <tr><td>2</td><td>Postacie, animacje i realistyczny wygląd: jedna postać w obu formach i krótki fragment zaułka</td><td>planowane</td></tr>
+            <tr><td>1A</td><td>Podstawy walki: kamera, dwa miecze z unikiem i parowaniem, mroczne ja z ostrzami z popiołu, pęknięcia i leczenie, wielki miecz, przeciwnik testowy z gardą. Wszystkie dziesięć kroków jest zaprogramowanych i przechodzi automatyczne testy w prawdziwych walkach.</td><td>w testach</td></tr>
+            <tr><td>1B</td><td>Rozszerzona walka: zataczanie się przy pięciu pęknięciach, atak ładowany, skok przez przeciwników, odległość kamery i grupy. Wszystkie części są zaprogramowane, ale jeszcze nie były grane.</td><td>w testach</td></tr>
+            <tr class="next"><td>2</td><td>Postacie, animacje i realistyczny wygląd: jedna postać w obu formach i krótki kawałek zaułka. Rozpoczęte od ludzkiej formy głównej postaci.</td><td>w toku</td></tr>
             <tr><td>3</td><td>Vertical slice: część dzielnicy zarazy w finalnej jakości, z Kowalem, jego śladami i jego odkupieniem</td><td>planowane</td></tr>
             <tr><td>4</td><td>Cała dzielnica zarazy i Lekarka Zarazy</td><td>planowane</td></tr>
             <tr><td>5</td><td>Pełna gra: archiwum, finał i oba zakończenia</td><td>planowane</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="Szara arena testowa z góry: kwadratowa podłoga ze ścianami, cztery kolumny, niski blok, gracz i przeciwnik treningowy"></div><p>Arena testowa: 30 na 30 metrów, cztery kolumny i niski blok do oceny szybkości, odległości i kamery</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="Gracz z namierzonym przeciwnikiem treningowym, z paskami życia i sterowaniem w lewym dolnym rogu"></div><p>Namierzanie, paski życia i sterowanie na ekranie, po niemiecku jak pierwsze teksty gry</p></div>
         </div>
-        <figcaption>Prototyp według stanu na 1 grudnia 2026, odtworzony z kodu. Niskie słońce to już światło planowane dla gry.</figcaption>
+        <figcaption>Prototyp po pierwszych czterech krokach, odtworzony z jego kodu. Niskie słońce to już światło zaplanowane dla gry.</figcaption>
       </figure>
-      <p class="small">Po 1A przychodzi decyzja: czy parowanie, zmiana form i wybór między leczeniem a obrażeniami dają frajdę? Wtedy gra idzie dalej, zmienia się albo się kończy. Realistyczne postacie i miejsca pojawią się dopiero na etapie 2; do tego czasu wszystko to szare bryły.</p>
+      <p class="small">Główna postać to upadły archiwista po trzydziestce, w czerwonym stroju, który odcina się od szaroniebieskiego miasta, z bliznami na twarzy i dwunastoma małymi znakami klątwy wypalonymi na szyi. Jego dwa czarne miecze lśnią złotem. Pierwsza postać testowa w szkicowym stroju i z mieczami porusza się już w Unrealu: stoi, robi krok i tnie mieczem.</p>
+      <p class="small">Wciąż otwarta jest decyzja w sprawie prototypu walki: czy parowanie, zmiana formy i wybór między leczeniem a obrażeniami sprawiają frajdę? Zapada ona podczas grania, równolegle z etapem 2. Potem gra idzie dalej, zmienia się albo zostaje wstrzymana. Dopóki postacie nie są gotowe, arena pozostaje z szarych brył.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Jak to rosło</h2>
+        <p>Każdy krok zostawia obraz. Starsze zostają na tej stronie, żeby można było śledzić Emberwrit od pierwszych szarych brył do dziś.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 listopada 2026</time>
+          <h3>Pomysł na papierze</h3>
+          <p>Koncepcja, fabuła, zasady walki i plan w etapach są spisane. Jeszcze ani linijki kodu.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 grudnia 2026</time>
+          <h3>Prototyp walki, kroki 1–4</h3>
+          <p>Szara arena, kamera i namierzanie, pierwszy miecz z trzema trafieniami, przeciwnik treningowy i krok uniku. Obrazy w sekcjach „Paruj, zmieniaj, łam” i „Stan prac” pokazują ten stan.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 grudnia 2026</time>
+          <h3>Prototyp walki, kroki 5–10 i 1B</h3>
+          <p>Parowanie, mroczne ja, pęknięcia i leczenie, wielki miecz i przeciwnik testowy z gardą, potem zataczanie się, atak ładowany, skok przez przeciwników i grupy. Tego samego dnia broń została przydzielona na nowo: dwa miecze i wielki miecz dla człowieka, ostrza z popiołu dla mrocznego ja.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 grudnia 2026</time>
+          <h3>Główna postać dostaje twarz</h3>
+          <p>Twarz i włosy ludzkiej formy, blizny na twarzy i dwanaście znaków klątwy po prawej stronie szyi, wypróbowane na postaci.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="Twarz głównej postaci z przodu, pod kątem i z boku, z ciemnymi włosami do ramion i kilkudniowym zarostem"></div>
+            <figcaption>Twarz z zapisaną fryzurą, z trzech stron. Wyrenderowana w Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 grudnia 2026</time>
+          <h3>Miecze i strój</h3>
+          <p>Dwa czarne miecze jako połówki rozszczepionego ostrza i szkicowy strój: czerwona koszula, ochrona piersi z okładek książek, plik papierów, podarte i połatane spodnie.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Postać testowa w czerwonej koszuli, ciemnej ochronie piersi i szerokich ciemnych spodniach z łatami, z czarnym mieczem w każdej ręce"></div><p>Szkicowy strój i oba miecze na postaci testowej, jeszcze bez włosów</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Trzy czarne miecze ze złotymi pęknięciami i okrągłymi złotymi jelcami: lewa połówka, prawa połówka i obie połączone w jedno ostrze"></div><p>Szkic mieczy: dwie połówki i połączony wielki miecz</p></div>
+            </div>
+            <figcaption>Oba wyrenderowane w Blenderze. Kształty, kolory i szczegóły to szkice i mogą się jeszcze zmienić.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 grudnia 2026</time>
+          <h3>Pierwszy ruch w Unrealu</h3>
+          <p>Krótki własny ruch, zrobiony w Blenderze i odtworzony na postaci w Unrealu: postawa, krok i cięcie mieczem.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Dziesięć klatek postaci w czerwieni i czerni, z boku i z przodu: stoi, robi krok do przodu i wymachuje mieczem"></div>
+            <figcaption>Klatki z testu ruchu z boku i z przodu. Poruszającej się postaci brakuje jeszcze włosów i mrocznego ja.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>

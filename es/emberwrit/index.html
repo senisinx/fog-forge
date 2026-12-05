@@ -79,6 +79,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
 .ms .next td { color: var(--white); }
 .ms .next td:last-child { color: var(--ember); }
 .sec > .small { margin-top: 1.25rem; max-width: 52em; }
+.log { display: grid; gap: clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; }
+.log > li { display: grid; gap: .9rem; padding-left: 1.25rem; border-left: 2px solid var(--line); }
+.log > li:last-child { border-left-color: var(--ember); }
+.log time { font-size: .8125rem; font-weight: 650; letter-spacing: .03em; color: var(--ember); }
+.log h3 { color: var(--white); font-size: 1.125rem; }
+.log p { max-width: 52em; color: var(--mist-2); }
+.pair.tall { max-width: 36rem; }
+.pair.tall .shot img { aspect-ratio: 2 / 3; object-fit: cover; }
 @media (max-width: 46rem) { .flow { flex-direction: column; } .flow li { flex-basis: auto; } .flow li:not(:last-child)::after { content: "↓"; right: auto; left: 1.1rem; top: auto; bottom: -1.05rem; transform: none; } }
 </style>
 </head>
@@ -103,14 +111,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <div>
       <p class="kicker">Un nuevo juego de senisinx · desarrollo temprano</p>
       <h1>Emberwrit</h1>
-      <p class="lede">Una peste se ha extendido por una ciudad, y su gente ha perdido sus nombres. Despiertas sin memoria. Cuando la muerte se acerca, un segundo yo surge de las brasas: una sombra con grietas brillantes y dos espadas.</p>
-      <p class="lede">Abre grietas en tus enemigos y luego decide: cúrate con ellas como humano o gástalas en un solo golpe demoledor del mandoble. Descubre quiénes fueron tus enemigos y qué tienes tú que ver con ello.</p>
-      <p class="stamp">Prototipo de combate · arena de pruebas gris · sin fecha de lanzamiento</p>
+      <p class="lede">Una peste se ha extendido por una ciudad, y su gente ha perdido sus nombres. Despiertas sin memoria. Cuando la muerte se acerca, un segundo yo surge de las brasas: una sombra con grietas brillantes y hojas de ceniza.</p>
+      <p class="lede">Abre grietas en tus enemigos como el yo oscuro y luego decide como humano: cúrate con ellas o gástalas en un solo golpe demoledor del mandoble. Descubre quiénes fueron tus enemigos y qué tienes tú que ver con ello.</p>
+      <p class="stamp">Prototipo de combate programado · personaje principal en desarrollo · sin fecha de lanzamiento</p>
       <span class="small meta">Un jugador · tercera persona · fantasía oscura · PC, pensado para mando, ratón y teclado totalmente compatibles</span>
     </div>
     <figure>
       <div class="shot"><img src="/img/emberwrit-duel.webp" srcset="/img/emberwrit-duel-960.webp 960w, /img/emberwrit-duel.webp 1600w" sizes="(min-width: 64rem) 46rem, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="La arena de pruebas gris desde detrás del jugador: un cilindro oscuro con una espada se enfrenta a un enemigo de práctica claro que levanta su garrote; un rombo dorado marca el objetivo fijado."></div>
-      <figcaption>El prototipo de combate tal como es hoy: tú, el enemigo de práctica con el garrote en alto, el marcador de fijación de objetivo y las barras de vida. Reconstruido para esta página a partir del código del prototipo, con sus formas, colores, tamaños y textos en pantalla; no es una captura del motor.</figcaption>
+      <figcaption>El prototipo de combate tras sus cuatro primeros pasos: tú, el enemigo de práctica con el garrote en alto, el marcador de fijación de objetivo y las barras de vida. Reconstruido para esta página a partir del código del prototipo, con sus formas, colores, tamaños y textos en pantalla; no es una captura del motor.</figcaption>
     </figure>
   </div>
 
@@ -120,13 +128,14 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       <a href="#styles">Tres estilos</a>
       <a href="#city">La ciudad</a>
       <a href="#status">Primeros pasos</a>
+      <a href="#progress">Cómo ha crecido</a>
     </div>
   </nav>
 
   <div class="wrap">
     <div class="meas">
-      <div><b>2</b><span>formas: el humano con espada larga, el yo oscuro con dos espadas o un mandoble</span></div>
-      <div><b>3</b><span>estilos de combate, que se cambian libremente en plena pelea</span></div>
+      <div><b>2</b><span>formas: el humano con dos espadas que se unen en un mandoble, el yo oscuro con hojas de ceniza</span></div>
+      <div><b>3</b><span>estilos de combate: dos para el humano, uno para el yo oscuro</span></div>
       <div><b>5</b><span>grietas como máximo en un enemigo; con cinco se tambalea</span></div>
       <div><b>1.5–3</b><span>horas de juego, según lo previsto</span></div>
     </div>
@@ -139,15 +148,15 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
       </div>
       <ol class="flow" aria-label="Un intercambio típico">
         <li><b>Parar a la perfección</b><span>como humano, en el último momento</span></li>
-        <li><b>Cambiar de forma</b><span>el yo oscuro empieza con dos espadas</span></li>
+        <li><b>Cambiar de forma</b><span>el yo oscuro lucha con hojas de ceniza</span></li>
         <li><b>Abrir grietas</b><span>hasta cinco, brillando en el enemigo</span></li>
-        <li><b>Curar o romper</b><span>gastar las grietas en vida o en un golpe pesado</span></li>
+        <li><b>Curar o romper</b><span>de nuevo humano, gastar las grietas en vida o en un golpe pesado</span></li>
       </ol>
       <dl class="feats">
-        <div><dt>La parada perfecta</dt><dd>Como humano paras sin aguante. Una parada perfecta detiene todo el daño y abre un momento para cambiar de forma; una tardía solo reduce el daño. No se puede mantener un bloqueo, y una parada fallida te deja expuesto.</dd></div>
-        <div><dt>Dos formas, un riesgo</dt><dd>Cambia libremente fuera del combate, en ventanas fijas tras los golpes y justo después de una parada perfecta. El yo oscuro es rápido y fuerte, pero recibe un cincuenta por ciento más de daño y no puede curarse en absoluto.</dd></div>
-        <div><dt>Grietas</dt><dd>Las dos espadas del yo oscuro abren grietas en el enemigo. Con cinco se tambalea. Sin golpes, las grietas se desvanecen tras unos segundos.</dd></div>
-        <div><dt>Grieta Sanadora o Grieta Quebrantadora</dt><dd>Solo los ataques especiales gastan grietas: la espada larga las convierte en vida, el mandoble en un golpe pesado. Las pociones de curación solo funcionan en forma humana.</dd></div>
+        <div><dt>La parada perfecta</dt><dd>Como humano con dos espadas paras sin aguante. Una parada perfecta detiene todo el daño y abre un momento para cambiar de forma; una tardía solo reduce el daño. No se puede mantener un bloqueo, y una parada fallida te deja expuesto.</dd></div>
+        <div><dt>Dos formas, un riesgo</dt><dd>Cambia libremente fuera del combate, en ventanas fijas tras los golpes y justo después de una parada perfecta. El yo oscuro es rápido, pero recibe un cincuenta por ciento más de daño y no puede curarse en absoluto.</dd></div>
+        <div><dt>Grietas</dt><dd>Las hojas de ceniza del yo oscuro abren grietas en el enemigo. Con cinco se tambalea. Sin golpes, las grietas se desvanecen tras unos segundos.</dd></div>
+        <div><dt>Grieta Sanadora o Grieta Quebrantadora</dt><dd>Solo los ataques especiales del humano gastan grietas: las dos espadas las convierten en vida, el mandoble en un golpe pesado. Las pociones de curación solo funcionan en forma humana.</dd></div>
         <div><dt>Salto de sombra</dt><dd>En lugar de un paso de esquiva, el yo oscuro salta en cualquier dirección, incluso a través de enemigos y jefes, y nunca cae dentro de una pared ni en un abismo.</dd></div>
         <div><dt>Peligro que se puede leer</dt><dd>Los ataques que no puedes parar se notan en el movimiento, el sonido y un sello redondo que se rompe por la mitad. Los golpes sueltan ceniza y brasas en lugar de sangre. Sin aguante: los tiempos de recuperación y el ritmo impiden machacar botones.</dd></div>
       </dl>
@@ -156,7 +165,7 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-strike.webp" loading="lazy" decoding="async" width="1280" height="720" alt="El enemigo de práctica destella en naranja cuando la espada del jugador lo golpea"></div><p>Un golpe: el enemigo brilla como las brasas en lugar de sangrar</p></div>
           <div><div class="shot"><img src="/img/emberwrit-dodge.webp" loading="lazy" decoding="async" width="1280" height="720" alt="El enemigo de práctica baja de golpe su garrote mientras el jugador se ha apartado"></div><p>Un paso de esquiva hacia un lado mientras cae el garrote</p></div>
         </div>
-        <figcaption>Pasos 3 y 4 del prototipo: la espada larga con tres golpes y un breve hit stop, el ritmo fijo del enemigo de práctica, el paso de esquiva. Reconstruido a partir del código como la imagen de arriba.</figcaption>
+        <figcaption>Pasos 3 y 4 del prototipo, antes de que se repartieran de nuevo las armas: tres golpes con un breve hit stop, el ritmo fijo del enemigo de práctica, el paso de esquiva. Reconstruido a partir del código como la imagen de arriba.</figcaption>
       </figure>
     </section>
 
@@ -169,13 +178,13 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
         <table>
           <thead><tr><th>Estilo</th><th>Ataques</th><th>Especial</th><th>Defensa</th><th>Fuerza / debilidad</th></tr></thead>
           <tbody>
-            <tr><td>Humano: espada larga</td><td>3 golpes claros y rítmicos</td><td>Grieta Sanadora: gasta todas las grietas, cura</td><td>Parada, paso de esquiva corto</td><td>Más seguro / menos velocidad y daño</td></tr>
-            <tr><td>Yo oscuro: dos espadas</td><td>4 golpes rápidos que abren grietas</td><td>Una estocada que abre varias grietas</td><td>Salto de sombra</td><td>Rápido / poco daño por golpe</td></tr>
-            <tr><td>Yo oscuro: mandoble</td><td>2 golpes pesados que rompen la guardia; mantén para cargar</td><td>Grieta Quebrantadora: gasta todas las grietas, mucho daño</td><td>Salto de sombra con una pausa más larga</td><td>Los golpes ligeros no detienen sus tajos / lento, fallar es arriesgado, recibe todo el daño</td></tr>
+            <tr><td>Humano: dos espadas</td><td>3 golpes claros y rítmicos</td><td>Grieta Sanadora: gasta todas las grietas, cura</td><td>Parada, paso de esquiva corto</td><td>Más seguro / menos velocidad y daño</td></tr>
+            <tr><td>Humano: mandoble, las dos espadas unidas</td><td>2 golpes pesados que rompen la guardia; mantén para cargar</td><td>Grieta Quebrantadora: gasta todas las grietas, mucho daño</td><td>Paso de esquiva corto, sin parada</td><td>Los golpes ligeros no detienen sus tajos / lento, fallar es arriesgado, recibe todo el daño</td></tr>
+            <tr><td>Yo oscuro: hojas de ceniza</td><td>4 golpes rápidos que abren grietas</td><td>Una estocada que abre varias grietas</td><td>Salto de sombra</td><td>Rápido / poco daño por golpe, recibe más daño, sin curación</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small">Las dos espadas del yo oscuro se unen en el mandoble en cualquier momento; una costura brillante cierra la rotura entre ellas. Los controles están pensados primero para mando y se pueden cambiar todos.</p>
+      <p class="small">El humano une sus dos espadas en el mandoble en cualquier momento; una costura brillante cierra la rotura entre ellas. Cuando cambia de forma, las espadas se deshacen en ceniza y de los antebrazos del yo oscuro brotan hojas de ceniza y brasas. Los controles están pensados primero para mando y se pueden cambiar todos.</p>
     </section>
 
     <section class="sec" id="city" aria-labelledby="h-city">
@@ -197,16 +206,16 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
     <section class="sec" id="status" aria-labelledby="h-status">
       <div class="sec-head">
         <h2 id="h-status">Dónde está</h2>
-        <p>Emberwrit es un título provisional. El juego se construye en Unreal Engine 5 y C++, un pequeño paso tras otro, y cada etapa necesita su propio visto bueno. Ahora mismo, el primer prototipo de combate toma forma en una arena de pruebas gris.</p>
+        <p>Emberwrit es un título provisional. El juego se construye en Unreal Engine 5 y C++, un pequeño paso tras otro, y cada etapa necesita su propio visto bueno. El prototipo de combate está programado por completo; ahora toma forma el personaje principal.</p>
       </div>
       <div class="scroll">
         <table class="ms">
           <thead><tr><th>Etapa</th><th>Qué</th><th>Estado</th></tr></thead>
           <tbody>
             <tr class="done"><td>0</td><td>Proyecto, motor, herramientas y copias de seguridad</td><td>listo</td></tr>
-            <tr class="next"><td>1A</td><td>Combate básico: cámara, espada larga, esquiva y parada, el yo oscuro, grietas y curación, mandoble, un enemigo de prueba. Cuatro de diez pasos están listos.</td><td>en curso</td></tr>
-            <tr><td>1B</td><td>Combate ampliado: el tambaleo con cinco grietas, el ataque cargado, saltar a través de enemigos, grupos</td><td>previsto</td></tr>
-            <tr><td>2</td><td>Personajes, animaciones y el aspecto realista: un personaje en ambas formas y un tramo corto de callejón</td><td>previsto</td></tr>
+            <tr><td>1A</td><td>Combate básico: cámara, dos espadas con esquiva y parada, el yo oscuro con hojas de ceniza, grietas y curación, el mandoble, un enemigo de prueba con guardia. Los diez pasos están programados y superan pruebas automáticas en combates reales.</td><td>en pruebas</td></tr>
+            <tr><td>1B</td><td>Combate ampliado: el tambaleo con cinco grietas, el ataque cargado, saltar a través de enemigos, la distancia de cámara y los grupos. Todas las partes están programadas, pero aún no se han jugado.</td><td>en pruebas</td></tr>
+            <tr class="next"><td>2</td><td>Personajes, animaciones y el aspecto realista: un personaje en ambas formas y un tramo corto de callejón. Empezado con la forma humana del personaje principal.</td><td>en curso</td></tr>
             <tr><td>3</td><td>Un vertical slice: parte del barrio de la peste con calidad final, con el Herrero, sus huellas y su redención</td><td>previsto</td></tr>
             <tr><td>4</td><td>Todo el barrio de la peste y la Médica de la Peste</td><td>previsto</td></tr>
             <tr><td>5</td><td>El juego completo: el archivo, el tramo final y los dos finales</td><td>previsto</td></tr>
@@ -218,9 +227,64 @@ figure + .feats, .scroll + .feats, .feats + figure, .scroll + figure, figure + f
           <div><div class="shot"><img src="/img/emberwrit-arena.webp" loading="lazy" decoding="async" width="1280" height="720" alt="La arena de pruebas gris desde arriba: un suelo cuadrado con paredes, cuatro pilares, un bloque bajo, el jugador y el enemigo de práctica"></div><p>La arena de pruebas: 30 por 30 metros, cuatro pilares y un bloque bajo para medir la velocidad, la distancia y la cámara</p></div>
           <div><div class="shot"><img src="/img/emberwrit-duel.webp" loading="lazy" decoding="async" width="1600" height="900" alt="El jugador con el objetivo fijado en el enemigo de práctica, con las barras de vida y los controles abajo a la izquierda"></div><p>Fijación de objetivo, barras de vida y los controles en pantalla, en alemán como los primeros textos del juego</p></div>
         </div>
-        <figcaption>El prototipo a 1 de diciembre de 2026, reconstruido a partir de su código. El sol bajo ya es la luz prevista para el juego.</figcaption>
+        <figcaption>El prototipo tras sus cuatro primeros pasos, reconstruido a partir de su código. El sol bajo ya es la luz prevista para el juego.</figcaption>
       </figure>
-      <p class="small">Después de 1A llega una decisión: ¿son divertidos parar, cambiar de forma y elegir entre curación y daño? Según la respuesta, el juego sigue, cambia o se detiene. Los personajes y lugares realistas no llegan hasta la etapa 2; hasta entonces todo son formas grises.</p>
+      <p class="small">El personaje principal es un archivero caído de unos treinta y cinco años, con ropa roja que destaca sobre la ciudad gris azulada, cicatrices en la cara y doce pequeñas marcas de la maldición grabadas a fuego en el cuello. Sus dos espadas negras brillan en dorado. Una primera figura de prueba con ropa de borrador y las espadas ya se mueve en Unreal: de pie, un paso y un tajo de espada.</p>
+      <p class="small">Sigue pendiente la decisión sobre el prototipo de combate: ¿son divertidos parar, cambiar de forma y elegir entre curación y daño? Se toma jugando, junto a la etapa 2. Según la respuesta, el juego sigue, cambia o se detiene. Hasta que los personajes estén listos, la arena sigue hecha de formas grises.</p>
+    </section>
+
+    <section class="sec" id="progress" aria-labelledby="h-progress">
+      <div class="sec-head">
+        <h2 id="h-progress">Cómo ha crecido</h2>
+        <p>Cada paso deja una imagen. Las más antiguas se quedan en esta página, para que puedas seguir Emberwrit desde las primeras formas grises hasta hoy.</p>
+      </div>
+      <ol class="log">
+        <li>
+          <time datetime="2026-11-30">30 de noviembre de 2026</time>
+          <h3>La idea sobre el papel</h3>
+          <p>El concepto, la historia, las reglas de combate y el plan por etapas están escritos. Todavía ninguna línea de código.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 de diciembre de 2026</time>
+          <h3>Prototipo de combate, pasos 1 a 4</h3>
+          <p>Una arena gris, la cámara y la fijación de objetivo, una primera espada con tres golpes, el enemigo de práctica y el paso de esquiva. Las imágenes de «Parar, cambiar, romper» y «Dónde está» muestran este estado.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 de diciembre de 2026</time>
+          <h3>Prototipo de combate, pasos 5 a 10 y 1B</h3>
+          <p>La parada, el yo oscuro, las grietas y la curación, el mandoble y un enemigo de prueba con guardia; después el tambaleo, el ataque cargado, el salto a través de enemigos y los grupos. Ese mismo día se repartieron de nuevo las armas: dos espadas y el mandoble para el humano, hojas de ceniza para el yo oscuro.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 de diciembre de 2026</time>
+          <h3>El personaje principal recibe un rostro</h3>
+          <p>La cara y el pelo de la forma humana, cicatrices en la cara y las doce marcas de la maldición en el lado derecho del cuello, probadas sobre el personaje.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-face.webp" loading="lazy" decoding="async" width="1600" height="503" alt="La cara del personaje principal de frente, en diagonal y de perfil, con el pelo oscuro hasta los hombros y barba de pocos días"></div>
+            <figcaption>La cara con el peinado guardado, desde tres lados. Renderizada en Unreal Engine.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-01">1 de diciembre de 2026</time>
+          <h3>Espadas y ropa</h3>
+          <p>Las dos espadas negras como mitades de una hoja partida, y ropa de borrador: una camisa roja, una protección de pecho hecha de tapas de libro, un fajo de papeles y unos pantalones rotos y remendados.</p>
+          <figure>
+            <div class="pair tall">
+              <div><div class="shot"><img src="/img/emberwrit-outfit.webp" loading="lazy" decoding="async" width="800" height="1200" alt="La figura de prueba con camisa roja, protección de pecho oscura y pantalones anchos y oscuros con remiendos, con una espada negra en cada mano"></div><p>Ropa de borrador y las dos espadas en la figura de prueba, todavía sin pelo</p></div>
+              <div><div class="shot"><img src="/img/emberwrit-swords.webp" loading="lazy" decoding="async" width="800" height="1200" alt="Tres espadas negras con grietas doradas y guardas redondas doradas: la mitad izquierda, la mitad derecha y ambas unidas en una sola hoja"></div><p>Un borrador de las espadas: las dos mitades y el mandoble unido</p></div>
+            </div>
+            <figcaption>Ambas renderizadas en Blender. Formas, colores y detalles son borradores y aún pueden cambiar.</figcaption>
+          </figure>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2 de diciembre de 2026</time>
+          <h3>El primer movimiento en Unreal</h3>
+          <p>Un movimiento corto propio, hecho en Blender y reproducido sobre la figura en Unreal: de pie, un paso y un tajo de espada.</p>
+          <figure>
+            <div class="shot"><img src="/img/emberwrit-motion.webp" loading="lazy" decoding="async" width="1600" height="640" alt="Diez fotogramas de la figura en rojo y negro, de perfil y de frente: está de pie, da un paso adelante y blande una espada"></div>
+            <figcaption>Fotogramas de la prueba de movimiento de perfil y de frente. A la figura en movimiento aún le faltan el pelo y el yo oscuro.</figcaption>
+          </figure>
+        </li>
+      </ol>
     </section>
   </div>
 </main>
