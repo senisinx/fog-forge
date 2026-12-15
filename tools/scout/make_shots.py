@@ -53,6 +53,10 @@ def fill(root: str, n: int = 320):
                        "load": rnd.uniform(35, 80), "est": rnd.uniform(60, 240)})
         if not role:
             continue
+        if len(rounds) > n - 3:           # the newest rounds: not on the stats page yet, read from the survivor list
+            ends = ["dead", "hooked", "dead", "healthy"] if role == "killer" else ["healthy", "dead", "injured", "dead"]
+            rounds[-1]["hud"] = {"dead": 2, "escaped": 0, "looks": 240, "own": ends[0], "rows": ends}
+            continue
         m = {"t": t - 38, "map": label, "role": role, "seconds": secs, "custom": False}
         if role == "killer":
             k = rnd.choices([0, 1, 2, 3, 4], [5, 10, 22, 33, 30])[0]
@@ -93,6 +97,15 @@ def fake_net():
         c: {"ms": float(PINGS[c]), "how": "tcp", "ip": "", "error": ""} for c in (codes or PINGS)}
 
 
+def fake_pc(game=None):
+    """Never this PC's values: system values are Fog Scout's own samples, and no DBD window is looked up
+    (``game`` = a made-up one; None = none, the overlay page then shows its 21:9 example)."""
+    from fogscout import app as app_mod, preview, sysinfo
+    mon = next(c for c in vars(sysinfo).values() if isinstance(c, type) and "Monitor" in c.__name__)
+    mon.snapshot = property(lambda self: preview.sample_snapshot(), lambda self, value: None)
+    app_mod.find_game_window = lambda known=None: game
+
+
 def fake_recordings(folder: str):
     """Index of 14 recorded rounds and 6 clips with sizes like real ones; the files themselves are tiny."""
     from fogscout import obsrec
@@ -131,6 +144,7 @@ def main():
     if rec:
         fake_recordings(rec)
     fake_net()
+    fake_pc()
     path = os.path.join(root, "settings.json")
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)

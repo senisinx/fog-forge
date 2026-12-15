@@ -83,7 +83,9 @@
       .then(function (rel) {
         var asset = (rel.assets || []).filter(function (x) { return /setup.*\.exe$/i.test(x.name); })[0]; if (!asset) return;
         as.forEach(function (a) { a.href = asset.browser_download_url; });
-        var line = S.version.replace("%s", String(rel.tag_name).replace(/^v/i, "")) + " · " + fmtDate(rel.published_at) + " · " + (asset.size / 1048576).toFixed(0) + " MB · " + S.installer;
+        /* the setup's name carries the version; Fog Scout's tag is only a build number */
+        var num = (/(\d+(?:\.\d+)+)\.exe$/i.exec(asset.name) || [])[1] || String(rel.tag_name).replace(/^v/i, "");
+        var line = S.version.replace("%s", num) + " · " + fmtDate(rel.published_at) + " · " + (asset.size / 1048576).toFixed(0) + " MB · " + S.installer;
         metas.forEach(function (m) { m.textContent = line; });
       })
       .catch(function () { /* keep the release-page link */ });

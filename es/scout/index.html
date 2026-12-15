@@ -98,6 +98,7 @@
   <nav class="subnav" aria-label="En esta página">
     <div class="wrap">
       <a href="#match">En la partida</a>
+      <a href="#place">Dónde se muestra</a>
       <a href="#timers">Temporizadores de perks</a>
       <a href="#duel">1v1</a>
       <a href="#events">Ganchos y eventos de juego</a>
@@ -122,8 +123,8 @@
           <div><dt>Temporizador y avisos</dt><dd>Un temporizador bajo el mapa durante la ronda, el tiempo de búsqueda mientras esperas y un sonido cuando se encuentra el lobby o tus puntos de sangre dejan de subir en el límite.</dd></div>
           <div><dt>Contador de puntuación</dt><dd>Cuenta los score events de arriba a la derecha mientras juegas y suma cada categoría: en anillos, barras o una línea junto al mapa. Una categoría llena muestra MAX.</dd></div>
           <div><dt>Loadouts de tus compañeros</dt><dd>Como superviviente, pulsa Esc una vez en la partida: Fog Scout lee los perks, el objeto, los accesorios y la ofrenda de los demás supervivientes en el menú de pausa y los muestra junto a cada uno. Opcional.</dd></div>
-          <div><dt>Rachas en pantalla</dt><dd>Una ronda de asesino cuenta como victoria a partir de 3 muertes. Junto al mapa, el overlay puede mostrar tu racha y tu récord con el asesino que juegas o como superviviente. Dos atajos cuentan una ronda como ganada o perdida hasta que la página de estadísticas tenga el resultado.</dd></div>
-          <div><dt>Tarjetas alrededor del juego</dt><dd>Junto al mapa, tarjetas opcionales muestran los valores del sistema, las rondas de hoy y la música que suena. Colócalas en el editor de overlay, una disposición por tamaño de pantalla.</dd></div>
+          <div><dt>Rachas en pantalla</dt><dd>Una ronda de asesino cuenta como victoria a partir de 3 muertes. Junto al mapa, el overlay puede mostrar tu racha y tu récord con el asesino que juegas o como superviviente. Hasta que la página de estadísticas tenga el resultado, Fog Scout lo toma de la lista de supervivientes, o lo marcas tú con un atajo.</dd></div>
+          <div><dt>Tarjetas alrededor del juego</dt><dd>Junto al mapa, tarjetas opcionales muestran los valores del sistema, las rondas de hoy y la música que suena. Colócalas en el editor de overlay.</dd></div>
           <div><dt>Teclas y mando en pantalla</dt><dd>Opcional: muestra qué teclas de movimiento, botones del ratón y del mando mantienes pulsados. Con una grabación se guardan junto al vídeo y vuelven a verse en el editor de clips.</dd></div>
           <div><dt>Notas por mapa y asesino</dt><dd>Una nota corta propia para cada mapa y cada asesino, visible en la tarjeta del mapa durante la ronda.</dd></div>
         </dl>
@@ -144,6 +145,43 @@
         <div><b>0</b><span>de 120 nombres de mapa desconocidos asignados a un mapa equivocado</span></div>
       </div>
       <p class="small">Probado con capturas reales y carteles reconstruidos sobre fondos reales del juego. Las pruebas sintéticas no sustituyen a una ronda real.</p>
+    </section>
+
+    <section class="sec" id="place" aria-labelledby="h-place">
+      <div class="sec-head">
+        <h2 id="h-place">Dónde se muestra el overlay</h2>
+        <p>En el juego, en un segundo monitor o en una ventana propia. Cada parte se puede desactivar, mover y cambiar de tamaño.</p>
+      </div>
+      <figure>
+        <div class="shot"><img src="/img/second-screen.webp" loading="lazy" decoding="async" width="1800" height="550" alt="Dos pantallas una al lado de la otra. A la izquierda, una partida de Dead by Daylight sin ningún overlay. A la derecha, el mapa de callouts de Mother&#x27;s Dwelling de Fog Scout llena la segunda pantalla, con el nombre del mapa encima y el temporizador de ronda debajo."></div>
+        <figcaption>El mapa en una segunda pantalla: el juego queda libre. Fog Scout dibuja el mapa, el nombre y el temporizador; las dos pantallas son solo un esquema.</figcaption>
+      </figure>
+      <dl class="feats" style="margin-top:2.5rem">
+          <div><dt>El mapa en otra pantalla</dt><dd>Muestra el mapa con su temporizador y sus líneas de información en el monitor que elijas, tan grande como quepa. Todo lo demás se queda con el juego.</dd></div>
+          <div><dt>El overlay en su propia ventana</dt><dd>Todos los elementos en una ventana normal que puedes mover, cambiar de tamaño y capturar en OBS. Entonces no aparece nada en el juego. Ciérrala y el overlay vuelve al juego.</dd></div>
+          <div><dt>Ajustes por resolución</dt><dd>Disposiciones listas para 1920×1080, 2560×1440, 3440×1440 y 3840×2160. Cuando DBD se abre por primera vez en un nuevo tipo de ventana, Fog Scout elige la adecuada por sí solo. Una disposición que hayas configurado nunca se sobrescribe.</dd></div>
+          <div><dt>Todos los mapas del mismo tamaño</dt><dd>Un solo tamaño para todos los mapas, así uno ancho ya no es más grande que uno cuadrado. El nombre del mapa se puede ocultar.</dd></div>
+          <div><dt>Gráficos</dt><dd>Opcional: hasta seis gráficos pequeños junto al juego, como el ping durante la ronda, los puntos por categoría, las muertes de hoy, tus últimas 10 rondas, los FPS o la temperatura de la GPU.</dd></div>
+          <div><dt>Una disposición por tamaño de ventana</dt><dd>Fog Scout recuerda dónde está todo para cada tamaño de la ventana de DBD y lo vuelve a cargar por sí solo.</dd></div>
+      </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <figure>
+          <div class="shot"><img src="/img/own-window.webp" loading="lazy" decoding="async" width="1000" height="900" alt="El overlay de Fog Scout en una ventana propia sobre negro: el mapa de callouts de Coal Tower con el temporizador de ronda, el marcador 1v1, los valores del sistema, las rondas de hoy, la tarjeta de temporizadores y la tarjeta de música."></div>
+          <figcaption>El overlay en su propia ventana, con valores inventados.</figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="/img/charts-card.webp" loading="lazy" decoding="async" width="1064" height="726" alt="Dos tarjetas de gráficos. A la izquierda, el ping durante la ronda, los puntos por categoría y las muertes de hoy como gráficos grandes. A la derecha, la vista compacta con el tiempo de ronda, las últimas 10 rondas, el balance en este mapa, los puntos de sangre, los FPS y la temperatura de la GPU, una fila cada uno."></div>
+          <figcaption>La tarjeta de gráficos en vista normal y compacta, con valores inventados.</figcaption>
+        </figure>
+      </div>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/presets.webp" loading="lazy" decoding="async" width="1800" height="466" alt="Dos disposiciones en la vista previa de Fog Scout. A 1920×1080, el mapa está en pequeño arriba a la izquierda de la imagen del juego. A 3440×1440, el mapa está en la barra negra izquierda, y los valores del sistema, los temporizadores y la música en la derecha."></div>
+        <figcaption>Dos de los ajustes en la vista previa de la aplicación: 1920×1080 a la izquierda, 3440×1440 a la derecha.</figcaption>
+      </figure>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/map-sizes.webp" loading="lazy" decoding="async" width="1293" height="474" alt="Mapas de callouts de Coal Tower, Dead Dawg Saloon y Mother&#x27;s Dwelling del mismo tamaño uno junto a otro, cada uno con el temporizador de ronda debajo. El cuarto es Mother&#x27;s Dwelling sin su nombre."></div>
+        <figcaption>Todos los mapas del mismo tamaño en una ventana de 1920×1080. En el extremo derecho, el nombre del mapa está oculto.</figcaption>
+      </figure>
     </section>
 
     <section class="sec" id="timers" aria-labelledby="h-timers">
@@ -174,7 +212,7 @@
       <div class="split">
         <dl class="feats">
           <div><dt>Reloj de persecución</dt><dd>Inicia y detén una persecución con un atajo y pasa el reloj al otro lado con otro. Opcional: un derribo detiene el reloj solo.</dd></div>
-          <div><dt>Marcador arriba</dt><dd>Ambos tiempos, el marcador y el balance de cada lado en un tablero sobre la imagen del juego, cada lado con su propio color. Tras cada pareja, el ganador muestra WIN y el otro LOSE.</dd></div>
+          <div><dt>Marcador arriba</dt><dd>Ambos tiempos, el marcador y el balance de cada lado en un tablero sobre la imagen del juego, cada lado con su propio color. Tras cada pareja, el ganador muestra WIN y el otro LOSE. Sigue visible mientras su interruptor esté activado, también en el lobby y en los menús.</dd></div>
           <div><dt>Persecución media</dt><dd>Cada persecución detenida se guarda con su ronda, y las estadísticas muestran tu persecución media.</dd></div>
           <div><dt>Una página propia</dt><dd>El interruptor para el juego, los dos nombres, las teclas y los botones para iniciar, cambiar y reiniciar, en la página 1v1 de la app.</dd></div>
         </dl>
@@ -195,8 +233,8 @@
           <div><dt>Fases de gancho en la tarjeta</dt><dd>Como asesino, la tarjeta de temporizadores muestra la fase de gancho de los cuatro supervivientes en una fila.</dd></div>
           <div><dt>Temporizadores que arrancan solos</dt><dd>Un desenganche inicia los temporizadores de desenganche, y un derribo detiene el reloj de persecución 1v1 en marcha.</dd></div>
           <div><dt>Eventos de juego en las grabaciones</dt><dd>Ganchos, desenganches, derribos, golpes, muertes, escapes y finales de persecución se guardan con su hora junto a cada ronda grabada.</dd></div>
-          <div><dt>Eventos en el editor de clips</dt><dd>Cada tipo de evento tiene su forma y su color en la línea de tiempo. N y Mayús+N saltan al siguiente y al anterior, y puedes mostrar un solo tipo.</dd></div>
-          <div><dt>Resultado de la ronda desde la lista</dt><dd>Al final de una ronda, Fog Scout anota quién murió y quién escapó, y lo compara con la página de estadísticas.</dd></div>
+          <div><dt>Eventos en el editor de clips</dt><dd>Cada tipo de evento tiene su forma y su color en la línea de tiempo. Una lista muestra cada evento con su tiempo, y un clic te lleva allí. N y Mayús+N van al siguiente y al anterior, y puedes mostrar un solo tipo.</dd></div>
+          <div><dt>Resultado de la ronda desde la lista</dt><dd>Justo después de la ronda, tu historial muestra cómo acabó, por ejemplo 3K o escapado, marcado como leído de la lista. En cuanto la página de estadísticas tiene el resultado, cuenta ese.</dd></div>
       </dl>
     </section>
 
@@ -207,28 +245,34 @@
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Grabación con OBS</dt><dd>Inicia y nombra las grabaciones por partida, con un editor de clips para los mejores momentos. Cada marca que pongas en una ronda puede convertirse en un clip propio, y Fog Scout muestra cuántas rondas más caben en el disco.</dd></div>
           <div><dt>La escena de OBS sigue al juego</dt><dd>Opcional: OBS cambia a tu escena de partida cuando empieza la partida y vuelve a tu escena de lobby tras la ronda.</dd></div>
-          <div><dt>Editor de clips</dt><dd>Corta, oculta nombres, añade subtítulos, música y tu propia voz, une clips de varias rondas o crea un short vertical.</dd></div>
+          <div><dt>Editor de clips</dt><dd>Corta, oculta nombres, añade subtítulos, música y tu propia voz, une clips de varias rondas o crea un short vertical. Un clic en la línea de tiempo muestra ese momento al instante.</dd></div>
           <div><dt>Momentos</dt><dd>Encuentra tramos tranquilos y pantallas de carga oscuras en una grabación y ofrece recortarlos. Los ganchos, derribos y golpes de la ronda también se convierten en momentos.</dd></div>
           <div><dt>Capturas de Steam</dt><dd>Tus capturas F12 en una galería: recorta, dibuja encima y oculta nombres. Fog Scout guarda una copia editada y nunca toca el original.</dd></div>
           <div><dt>Subida a YouTube</dt><dd>Opcional: sube una ronda o un clip a tu canal y se pausa mientras estás en un lobby.</dd></div>
           </dl>
         </div>
-        <figure><div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Grabaciones de Fog Scout: el estado de la grabación y una lista de rondas grabadas con mapa, rol, resultado, duración y tamaño."></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Grabaciones de Fog Scout: el estado de la grabación y una lista de rondas grabadas con mapa, rol, resultado, duración y tamaño."></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/clip-editor.webp" loading="lazy" decoding="async" width="1560" height="1000" alt="El editor de clips de Fog Scout: la biblioteca de grabaciones a la izquierda, la imagen de la partida en el centro, una lista de eventos del juego con sus tiempos a la derecha y, debajo, la línea de tiempo con una forma de color para cada gancho, derribo y golpe."></div>
+          <figcaption>Rondas grabadas y el editor de clips con su lista de eventos del juego. Grabaciones y eventos inventados.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
         <figure>
-          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Estadísticas de Fog Scout: rondas, media de muertes, porcentaje de escapes, puntos de sangre y los mapas más jugados."></div>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Página Estadísticas de Fog Scout: rondas, media de muertes, porcentaje de escapes, rachas de victorias y de escapes, puntos de sangre y los mapas más jugados."></div>
           <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Estadísticas de Fog Scout, Récords: racha de victorias como asesino, racha de escapes, mejor racha con un asesino, mejor semana como asesino y como superviviente, más rondas en un día, sesión más larga, ronda más larga y 4K más rápido."></div>
-          <figcaption>Estadísticas y récords con rondas inventadas.</figcaption>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-killer.webp" loading="lazy" decoding="async" width="1316" height="188" alt="Estadísticas de Fog Scout, Asesino: una tabla con rondas, media de muertes, 4K, mejor racha, racha actual, duración media y mapa más frecuente para Nurse, Blight, Huntress y Hillbilly."></div>
+          <figcaption>Estadísticas, récords y rachas por asesino con rondas inventadas.</figcaption>
         </figure>
         <div>
           <h2 id="h-stats">Estadísticas</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Estadísticas de partidas</dt><dd>Rol, asesino, muertes, escapes y puntos de sangre por ronda, tu forma por día de la semana y hora, parejas de perks y tiempos de espera. Guardados en tu PC.</dd></div>
-          <div><dt>Récords y sesiones</dt><dd>Rachas, tu mejor semana y cada sesión, con un breve resumen al cerrar DBD.</dd></div>
+          <div><dt>Rachas de victorias y de escapes</dt><dd>Tu racha más larga y la actual como asesino y como superviviente, y con cada asesino que juegas. La tabla se ordena por cualquier columna.</dd></div>
+          <div><dt>Récords y sesiones</dt><dd>Tu mejor semana y cada sesión, con un breve resumen al cerrar DBD.</dd></div>
           <div><dt>Puntos de sangre y farming</dt><dd>Puntos de sangre por hora, y las rondas de farming contadas aparte u ocultas con un interruptor.</dd></div>
           <div><dt>Detección comprobada</dt><dd>Con qué frecuencia Fog Scout acertó el mapa, el rol y el asesino, medido con la página de estadísticas oficial.</dd></div>
           <div><dt>Recordatorio de sincronización</dt><dd>La página de estadísticas solo guarda tus últimas 30 partidas. Fog Scout cuenta las rondas aún no guardadas y te lo recuerda a tiempo.</dd></div>
@@ -246,12 +290,18 @@
           <div><dt>Sorteo</dt><dd>Sortea un asesino al azar, ninguno dos veces hasta que todos hayan salido, y cuatro perks al azar de asesino o de superviviente.</dd></div>
           <div><dt>¿Ya lo probaste?</dt><dd>El resumen te presenta una a una las funciones que aún no usas, con «Show me», «Hide» y «No more tips».</dd></div>
           <div><dt>Discord y Spotify</dt><dd>Opcional: muestra el mapa y el rol como estado de Discord y ve tu cola de Spotify.</dd></div>
+          <div><dt>Conexiones guiadas</dt><dd>OBS, Discord, Spotify, YouTube y Claude tienen cada uno una ventana de configuración con sus propios pasos. Los botones y campos están en el propio paso, y Fog Scout marca lo que ya está hecho.</dd></div>
           <div><dt>Buscar en todo</dt><dd>Ctrl+F encuentra cada página, ajuste, mapa y ronda.</dd></div>
           <div><dt>Preguntar a Claude</dt><dd>Opcional, con tu propia clave API: preguntas sobre tus estadísticas y sugerencias en el editor de clips. Solo se envían cifras y textos fijos, nunca nombres de jugadores.</dd></div>
           <div><dt>Detecta el idioma del juego</dt><dd>Nombres de mapas en inglés, alemán, francés, español, italiano, polaco, portugués, turco, ruso, chino, japonés y coreano. Fog Scout detecta solo el idioma del juego.</dd></div>
           <div><dt>Siete idiomas</dt><dd>La app en alemán, inglés, italiano, ruso, chino, japonés y coreano. Sigue el idioma de Windows; se puede cambiar en los ajustes.</dd></div>
           <div><dt>Actualizaciones seguras y copias</dt><dd>Las actualizaciones vienen de la release de GitHub y se comprueban con SHA-256 antes de instalarse. Ajustes y rondas caben en un solo archivo de copia.</dd></div>
       </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/guide-youtube.webp" loading="lazy" decoding="async" width="640" height="661" alt="La ventana de Fog Scout para conectar YouTube: cinco pasos, desde el proyecto en la Google Cloud Console hasta activar la subida, con sus botones y marcados como pendientes."></div>
+        <div class="shot"><img src="/img/guide-spotify.webp" loading="lazy" decoding="async" width="646" height="590" alt="La ventana de Fog Scout para conectar Spotify: cuatro pasos con el botón al panel de desarrolladores, la dirección de redirección para copiar, el campo del Client ID y el botón para conectar."></div>
+      </div>
+      <p class="small" style="margin-top:.7rem">Las ventanas de configuración de YouTube y Spotify.</p>
     </section>
 
     <section class="sec" id="app" aria-labelledby="h-app">
@@ -263,11 +313,11 @@
         <div class="tabs" id="tabs" role="group" aria-label="Dentro de la app">
           <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Página Resumen de Fog Scout: estado de la detección y la grabación, interruptores de funciones, un consejo sobre una función aún sin usar y las rondas de hoy.">Resumen<span>Estado, interruptores de funciones, tu día y tu semana, y consejos sobre funciones que aún no has probado.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Página Mapas de Fog Scout: todos los mapas de callouts agrupados por reino, con rondas y media de muertes por mapa.">Mapas<span>Los 57 mapas de callouts en seis estilos, con tus rondas y muertes por mapa y tus favoritos.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Página Overlay de Fog Scout: la lista de elementos a la izquierda y una vista previa con el mapa, los valores del sistema, el día de hoy, los temporizadores, el marcador 1v1 y la música alrededor de la imagen del juego.">Overlay<span>Coloca el mapa, los temporizadores, el marcador 1v1, los valores del sistema, la música y los loadouts de tus compañeros donde quieras, en una vista previa del juego.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Página Overlay de Fog Scout: la lista de elementos a la izquierda y una vista previa con el mapa, los valores del sistema, el día de hoy, los temporizadores, el marcador 1v1 y la música alrededor de la imagen del juego.">Overlay<span>Coloca el mapa, los temporizadores, el marcador 1v1, los valores del sistema, los gráficos, la música y los loadouts de tus compañeros donde quieras, en una vista previa del juego.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Página Overlay de Fog Scout con la tarjeta Valores del sistema seleccionada: filas de CPU, GPU, punto caliente, VRAM, RAM y FPS, arriba a la derecha en la franja negra.">Valores del sistema<span>Temperatura y carga de CPU y GPU, VRAM y RAM junto al juego, FPS mediante HWiNFO. Tú eliges las filas.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Página Temporizadores de Fog Scout: cuatro huecos de cuenta atrás con los símbolos de los perks y sus teclas, el temporizador propio e interruptores para el sonido, los temporizadores de desenganche automáticos y las fases de gancho de los supervivientes.">Temporizadores<span>Cuentas atrás de perks tras un desenganche: elige cuatro, asigna sus teclas y activa lo que arranca solo.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Página 1v1 de Fog Scout: el interruptor del marcador con ambos tiempos y el resultado, botones para iniciar, cambiar y reiniciar la persecución, los dos nombres, las teclas y la parada automática con un derribo.">1v1<span>El reloj de persecución para 1v1 con un amigo: nombres, teclas y botones en un solo lugar.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Página Estadísticas de Fog Scout: rondas, media de muertes, porcentaje de escapes, puntos de sangre y los mapas más jugados.">Estadísticas<span>Rondas, muertes, escapes y puntos de sangre, guardados solo en este PC.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Página Estadísticas de Fog Scout: rondas, media de muertes, porcentaje de escapes, rachas de victorias y de escapes, puntos de sangre y los mapas más jugados.">Estadísticas<span>Rondas, muertes, escapes y puntos de sangre, guardados solo en este PC.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Estadísticas de Fog Scout, Últimas rondas: una tabla con fecha, mapa, duración, espera, rol o asesino y región del servidor con ping.">Historial de rondas<span>Cada ronda con mapa, duración, espera, rol y servidor. Corrige una ronda, cuéntala como ganada o perdida o reproduce su grabación.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Estadísticas de Fog Scout, Récords: racha de victorias como asesino, racha de escapes, mejor racha con un asesino, mejor semana como asesino y como superviviente, más rondas en un día, sesión más larga, ronda más larga y 4K más rápido.">Récords<span>Rachas, tu mejor semana, la sesión más larga y el 4K más rápido.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Estadísticas de Fog Scout, Tiempo de espera: media, mediana, espera más corta y más larga, una tabla por día de la semana y un gráfico por semana para asesino y superviviente.">Tiempos de espera<span>Cuánto dura la búsqueda, por día de la semana y rol, comparado con la estimación del juego.</span></button>
@@ -289,6 +339,7 @@
           <div><dt>¿Necesito Overwolf o una cuenta?</dt><dd>No. Fog Scout es un instalador de Windows independiente. La detección del mapa y el overlay funcionan sin conexión y sin iniciar sesión en ningún sitio.</dd></div>
           <div><dt>¿Tengo que elegir el mapa yo?</dt><dd>No. Fog Scout lee el nombre del mapa en el banner al inicio de la partida y muestra solo el mapa de callouts correcto. Aun así puedes mostrar cualquier mapa a mano en la página Mapas.</dd></div>
           <div><dt>¿Funciona en pantalla completa, pantalla completa en ventana y en ventana?</dt><dd>Sí, en todos los modos de pantalla de Dead by Daylight. En ventana, el mapa se coloca junto a la ventana del juego si hay sitio en el monitor.</dd></div>
+          <div><dt>¿Puedo mostrar el mapa en mi segundo monitor?</dt><dd>Sí. En la aplicación, en «Overlay», «Map», «Show on», elige la pantalla para el mapa o una ventana aparte para todo el overlay. Así el mapa no tapa la imagen del juego.</dd></div>
           <div><dt>¿Me pueden banear por usarlo?</dt><dd>Fog Scout solo lee píxeles de la pantalla: nada de entradas al juego, nada de leer memoria, nada de archivos del juego. Aun así no es oficial ni está aprobado por Behaviour Interactive, así que lo usas bajo tu propio riesgo. <a href="#fair-play">Qué hace y qué no →</a></dd></div>
           <div><dt>¿En qué se diferencia de otros overlays de callouts?</dt><dd>Fog Companion, por ejemplo, funciona dentro de Overwolf con inicio de sesión de Discord. Fog Scout es un programa propio: encuentra el mapa solo, funciona sin Overwolf ni cuenta, y además trae temporizador de ronda, estadísticas y grabaciones con OBS.</dd></div>
       </dl>
@@ -316,7 +367,7 @@
         <div><h3>Fog Scout</h3><p class="small" data-meta="fog-scout">Instalador para Windows de la última versión en GitHub</p></div>
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Descargar Fog Scout</a>
       </div>
-      <p class="small">Sin firmar: SmartScreen muestra «Más información» y luego «Ejecutar de todas formas». Pide permisos de administrador una vez. Funciona en todos los modos de pantalla de DBD.</p>
+      <p class="small">Eliges la carpeta durante la instalación. Sin firmar: SmartScreen muestra «Más información» y luego «Ejecutar de todas formas». Pide permisos de administrador una vez. Funciona en todos los modos de pantalla de DBD.</p>
     </section>
   </div>
 </main>

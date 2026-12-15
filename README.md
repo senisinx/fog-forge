@@ -30,13 +30,19 @@ The HTML in the repository root and in the language folders (`de/`, `fr/`, …) 
   screenshot, make both sizes (WebP, quality 80). It is also the picture at the top of `/scout/`. The other
   `img/match-*.webp` are not shown at the moment.
 - Pictures of the programs (`img/maps.webp`, `overlay`, `statistics`, `recordings`, `calculator`, `overview`, `server`,
-  `overlay-system`, `stats-rounds`, `stats-waiting`, `stats-records`, `timers`, `duel`, `match-data`, `settings`, `setup`,
+  `overlay-system`, `stats-rounds`, `stats-waiting`, `stats-records`, `stats-killer`, `timers`, `duel`, `match-data`, `settings`, `setup`,
   `translate-app`): screenshots of the real windows with made-up data, 1560×1180 for Fog Scout. No real rounds, pings
   or keys may be in them. Fog Scout's come from `tools/scout/make_shots.py <fog-scout checkout> <out folder>`: its
   `tools/screenshots.py` offscreen (dark, English, zoom 1.0) on a throw-away root with made-up rounds and stats-page
   matches, a made-up hosts file and pings (never this PC's), and the calculator example. For the recordings, map a
   folder as a drive first (`subst R: <folder>`, set `SHOTS_REC=R:\Videos\Fog Scout`, afterwards `subst R: /D`) so no
   user path shows. Needs a venv with Fog Scout's `requirements.txt`. Pick the pages, save as WebP (quality 80).
+- Pictures of where the overlay shows, the connection guide and the clip editor (`img/second-screen.webp`, `own-window`,
+  `charts-card`, `presets`, `map-sizes`, `guide-youtube`, `guide-spotify`, `clip-editor`): drawn by Fog Scout's own code
+  with made-up data by `tools/scout/make_extras.py <fog-scout checkout> <out folder> img/match-mothers-dwelling.webp
+  [parts]` (parts: `sizes,presets,stage,screen,guide,charts,editor`). The same venv, drive and `SHOTS_REC` as above.
+  System values are made up too, never this PC's. Save as WebP (quality 80); if a size changes, change `width` and
+  `height` in `src/scout/index.html`.
 - `img/timer-card.webp` and `img/duel-board.webp`: the timers card (8 seconds after an unhook) and the 1v1
   scoreboard of Fog Scout, drawn by `tools/scout/draw_cards.py <fog-scout checkout> <out folder>`
   (`app_timers.picture`, `duel.picture`) with made-up times. The perk symbols of the timers are pictures from the Dead by Daylight Wiki that Fog Scout ships.

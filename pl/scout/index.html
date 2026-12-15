@@ -98,6 +98,7 @@
   <nav class="subnav" aria-label="Na tej stronie">
     <div class="wrap">
       <a href="#match">W meczu</a>
+      <a href="#place">Gdzie się wyświetla</a>
       <a href="#timers">Liczniki perków</a>
       <a href="#duel">1v1</a>
       <a href="#events">Haki i zdarzenia z gry</a>
@@ -122,8 +123,8 @@
           <div><dt>Licznik rundy i alerty</dt><dd>Licznik pod mapą w trakcie rundy, czas szukania, gdy czekasz, i dźwięk, gdy lobby zostanie znalezione albo twoje punkty krwi przestaną rosnąć na limicie.</dd></div>
           <div><dt>Licznik punktów</dt><dd>Liczy score eventy w prawym górnym rogu podczas gry i sumuje każdą kategorię: jako pierścienie, paski lub jedną linię obok mapy. Pełna kategoria pokazuje MAX.</dd></div>
           <div><dt>Loadouty współgraczy</dt><dd>Jako ocalały wystarczy raz nacisnąć Esc w meczu: Fog Scout odczytuje z menu pauzy perki, przedmiot, dodatki i ofiarę pozostałych ocalałych i pokazuje je obok każdego z nich. Opcjonalnie.</dd></div>
-          <div><dt>Serie na ekranie</dt><dd>Runda zabójcy liczy się jako wygrana od 3 zabójstw. Obok mapy nakładka może pokazać twoją serię i rekord z zabójcą, którym grasz, albo jako ocalały. Dwa skróty liczą rundę jako wygraną lub przegraną, dopóki strona statystyk nie ma wyniku.</dd></div>
-          <div><dt>Karty wokół gry</dt><dd>Obok mapy opcjonalne karty pokazują wartości systemu, dzisiejsze rundy i grającą muzykę. Ustawiasz je w edytorze overlaya, jeden układ na rozmiar ekranu.</dd></div>
+          <div><dt>Serie na ekranie</dt><dd>Runda zabójcy liczy się jako wygrana od 3 zabójstw. Obok mapy nakładka może pokazać twoją serię i rekord z zabójcą, którym grasz, albo jako ocalały. Dopóki strona statystyk nie ma wyniku, Fog Scout bierze go z listy ocalałych albo ustawiasz go skrótem.</dd></div>
+          <div><dt>Karty wokół gry</dt><dd>Obok mapy opcjonalne karty pokazują wartości systemu, dzisiejsze rundy i grającą muzykę. Ustawiasz je w edytorze overlaya.</dd></div>
           <div><dt>Klawisze i pad na ekranie</dt><dd>Opcjonalnie: pokazuje, które klawisze ruchu, przyciski myszy i pada trzymasz. Przy nagraniu zapisują się obok wideo i pojawiają się znowu w edytorze klipów.</dd></div>
           <div><dt>Notatki do map i zabójców</dt><dd>Krótka własna notatka do każdej mapy i każdego zabójcy, widoczna na karcie mapy w rundzie.</dd></div>
         </dl>
@@ -144,6 +145,43 @@
         <div><b>0</b><span>ze 120 nieznanych nazw map przypisanych do złej mapy</span></div>
       </div>
       <p class="small">Testowane na prawdziwych zrzutach ekranu i odtworzonych banerach na prawdziwym tle gry. Testy syntetyczne nie zastąpią prawdziwej rundy.</p>
+    </section>
+
+    <section class="sec" id="place" aria-labelledby="h-place">
+      <div class="sec-head">
+        <h2 id="h-place">Gdzie wyświetla się nakładka</h2>
+        <p>W grze, na drugim monitorze albo we własnym oknie. Każdą część można wyłączyć, przesunąć i zmienić jej rozmiar.</p>
+      </div>
+      <figure>
+        <div class="shot"><img src="/img/second-screen.webp" loading="lazy" decoding="async" width="1800" height="550" alt="Dwa ekrany obok siebie. Po lewej mecz Dead by Daylight bez żadnej nakładki. Po prawej mapa calloutów Mother&#x27;s Dwelling z Fog Scout wypełnia drugi ekran, z nazwą mapy u góry i licznikiem rundy u dołu."></div>
+        <figcaption>Mapa na drugim ekranie: gra zostaje odsłonięta. Mapę, nazwę i licznik rysuje Fog Scout, oba ekrany są tylko naszkicowane.</figcaption>
+      </figure>
+      <dl class="feats" style="margin-top:2.5rem">
+          <div><dt>Mapa na innym ekranie</dt><dd>Pokazuje mapę z licznikiem i wierszami informacji na wybranym monitorze, tak dużą, jak się zmieści. Cała reszta zostaje przy grze.</dd></div>
+          <div><dt>Nakładka we własnym oknie</dt><dd>Wszystkie elementy w zwykłym oknie, które możesz przesuwać, skalować i przechwytywać w OBS. W grze nic się wtedy nie pojawia. Zamknij je, a nakładka wróci do gry.</dd></div>
+          <div><dt>Szablony dla rozdzielczości</dt><dd>Gotowe układy dla 1920×1080, 2560×1440, 3440×1440 i 3840×2160. Gdy DBD działa po raz pierwszy w nowym rodzaju okna, Fog Scout sam wybiera pasujący. Układ ustawiony przez ciebie nigdy nie zostaje nadpisany.</dd></div>
+          <div><dt>Wszystkie mapy tej samej wielkości</dt><dd>Jeden rozmiar dla wszystkich map, więc szeroka mapa nie jest już większa od kwadratowej. Nazwę mapy można ukryć.</dd></div>
+          <div><dt>Wykresy</dt><dd>Opcjonalnie: do sześciu małych wykresów obok gry, na przykład ping w trakcie rundy, punkty w kategoriach, dzisiejsze zabójstwa, ostatnie 10 rund, FPS albo temperatura GPU.</dd></div>
+          <div><dt>Jeden układ na rozmiar okna</dt><dd>Fog Scout pamięta położenie wszystkiego dla każdego rozmiaru okna DBD i sam je wczytuje.</dd></div>
+      </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <figure>
+          <div class="shot"><img src="/img/own-window.webp" loading="lazy" decoding="async" width="1000" height="900" alt="Nakładka Fog Scout we własnym oknie na czarnym tle: mapa calloutów Coal Tower z licznikiem rundy, tablica 1v1, wartości systemu, dzisiejsze rundy, karta liczników i karta muzyki."></div>
+          <figcaption>Nakładka we własnym oknie, ze zmyślonymi wartościami.</figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="/img/charts-card.webp" loading="lazy" decoding="async" width="1064" height="726" alt="Dwie karty wykresów. Po lewej ping w trakcie rundy, punkty w kategoriach i dzisiejsze zabójstwa jako duże wykresy. Po prawej widok zwarty z czasem rundy, ostatnimi 10 rundami, bilansem na tej mapie, punktami krwi, FPS i temperaturą GPU, każde w jednym wierszu."></div>
+          <figcaption>Karta wykresów w widoku zwykłym i zwartym, ze zmyślonymi wartościami.</figcaption>
+        </figure>
+      </div>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/presets.webp" loading="lazy" decoding="async" width="1800" height="466" alt="Dwa układy w podglądzie Fog Scout. Przy 1920×1080 mapa jest mała, w lewym górnym rogu obrazu gry. Przy 3440×1440 mapa jest na lewym czarnym pasku, a wartości systemu, liczniki i muzyka na prawym."></div>
+        <figcaption>Dwa z szablonów w podglądzie aplikacji: 1920×1080 po lewej, 3440×1440 po prawej.</figcaption>
+      </figure>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/map-sizes.webp" loading="lazy" decoding="async" width="1293" height="474" alt="Mapy calloutów Coal Tower, Dead Dawg Saloon i Mother&#x27;s Dwelling tej samej wielkości obok siebie, każda z licznikiem rundy pod spodem. Czwarta to Mother&#x27;s Dwelling bez nazwy mapy."></div>
+        <figcaption>Wszystkie mapy tej samej wielkości w oknie 1920×1080. Na mapie z prawej strony nazwa jest ukryta.</figcaption>
+      </figure>
     </section>
 
     <section class="sec" id="timers" aria-labelledby="h-timers">
@@ -174,7 +212,7 @@
       <div class="split">
         <dl class="feats">
           <div><dt>Zegar pościgu</dt><dd>Uruchamiaj i zatrzymuj pościg jednym skrótem, a drugim przekazuj zegar drugiej stronie. Opcjonalnie powalenie samo zatrzymuje zegar.</dd></div>
-          <div><dt>Tablica wyników na górze</dt><dd>Oba czasy, wynik i bilans każdej strony na jednej tablicy nad obrazem gry, każda strona we własnym kolorze. Po każdej parze zwycięzca pokazuje WIN, a drugi LOSE.</dd></div>
+          <div><dt>Tablica wyników na górze</dt><dd>Oba czasy, wynik i bilans każdej strony na jednej tablicy nad obrazem gry, każda strona we własnym kolorze. Po każdej parze zwycięzca pokazuje WIN, a drugi LOSE. Zostaje na ekranie, dopóki jej przełącznik jest włączony, także w lobby i w menu.</dd></div>
           <div><dt>Średni pościg</dt><dd>Każdy zatrzymany pościg zostaje przy swojej rundzie, a statystyki pokazują twój średni pościg.</dd></div>
           <div><dt>Własna strona</dt><dd>Przełącznik dla gry, obie nazwy, klawisze i przyciski do startu, zamiany i resetu na stronie 1v1 w aplikacji.</dd></div>
         </dl>
@@ -195,8 +233,8 @@
           <div><dt>Etapy haka na karcie</dt><dd>Jako zabójca karta liczników pokazuje etap haka wszystkich czterech ocalałych w jednym wierszu.</dd></div>
           <div><dt>Liczniki, które startują same</dt><dd>Zdjęcie z haka uruchamia liczniki po zdjęciu, a powalenie zatrzymuje trwający zegar pościgu 1v1.</dd></div>
           <div><dt>Zdarzenia z gry w nagraniach</dt><dd>Haki, zdjęcia z haka, powalenia, trafienia, zgony, ucieczki i końce pościgów są zapisywane z czasem obok każdej nagranej rundy.</dd></div>
-          <div><dt>Zdarzenia w edytorze klipów</dt><dd>Każdy rodzaj zdarzenia ma na osi czasu własny kształt i kolor. N i Shift+N przeskakują do następnego i poprzedniego, a można też pokazać tylko jeden rodzaj.</dd></div>
-          <div><dt>Wynik rundy z listy</dt><dd>Na koniec rundy Fog Scout zapisuje, kto zginął, a kto uciekł, i porównuje to ze stroną statystyk.</dd></div>
+          <div><dt>Zdarzenia w edytorze klipów</dt><dd>Każdy rodzaj zdarzenia ma na osi czasu własny kształt i kolor. Lista pokazuje każde zdarzenie z jego czasem, a kliknięcie od razu tam przenosi. N i Shift+N przechodzą do następnego i poprzedniego, a można też pokazać tylko jeden rodzaj.</dd></div>
+          <div><dt>Wynik rundy z listy</dt><dd>Zaraz po rundzie twoja historia pokazuje, jak się skończyła, na przykład 3K albo ucieczka, z oznaczeniem, że to odczyt z listy. Gdy strona statystyk ma wynik, liczy się właśnie on.</dd></div>
       </dl>
     </section>
 
@@ -207,28 +245,34 @@
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Nagrywanie z OBS</dt><dd>Uruchamia i nazywa nagrania dla każdego meczu, z edytorem klipów do najlepszych momentów. Każdy znacznik ustawiony w rundzie może stać się osobnym klipem, a Fog Scout pokazuje, ile jeszcze rund zmieści się na dysku.</dd></div>
           <div><dt>Scena OBS podąża za grą</dt><dd>Opcjonalnie: OBS przełącza się na twoją scenę meczu, gdy mecz się zaczyna, i wraca do sceny lobby po rundzie.</dd></div>
-          <div><dt>Edytor klipów</dt><dd>Przycinaj, zasłaniaj nazwy, dodawaj napisy, muzykę i własny głos, łącz klipy z kilku rund albo zrób pionowy short.</dd></div>
+          <div><dt>Edytor klipów</dt><dd>Przycinaj, zasłaniaj nazwy, dodawaj napisy, muzykę i własny głos, łącz klipy z kilku rund albo zrób pionowy short. Kliknięcie osi czasu od razu pokazuje ten moment.</dd></div>
           <div><dt>Momenty</dt><dd>Znajduje spokojne fragmenty i ciemne ekrany ładowania w nagraniu i proponuje je wyciąć. Haki, powalenia i trafienia z rundy również stają się momentami.</dd></div>
           <div><dt>Zrzuty ze Steama</dt><dd>Twoje zrzuty F12 w jednej galerii: przycinaj, rysuj i zasłaniaj nazwy. Fog Scout zapisuje edytowaną kopię i nigdy nie rusza oryginału.</dd></div>
           <div><dt>Wysyłanie na YouTube</dt><dd>Opcjonalnie: wysyła rundę lub klip na twój kanał i robi pauzę, gdy jesteś w lobby.</dd></div>
           </dl>
         </div>
-        <figure><div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Strona Nagrania w Fog Scout: stan nagrywania i lista nagranych rund z mapą, rolą, wynikiem, długością i rozmiarem."></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Strona Nagrania w Fog Scout: stan nagrywania i lista nagranych rund z mapą, rolą, wynikiem, długością i rozmiarem."></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/clip-editor.webp" loading="lazy" decoding="async" width="1560" height="1000" alt="Edytor klipów Fog Scout: po lewej biblioteka nagrań, w środku obraz meczu, po prawej lista zdarzeń z gry z ich czasami, a niżej oś czasu z kolorowym kształtem dla każdego haka, powalenia i trafienia."></div>
+          <figcaption>Nagrane rundy i edytor klipów z listą zdarzeń z gry. Nagrania i zdarzenia są zmyślone.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
         <figure>
-          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Strona Statystyki w Fog Scout: rundy, średnia zabójstw, odsetek ucieczek, punkty krwi i najczęściej grane mapy."></div>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Strona Statystyki w Fog Scout: rundy, średnia zabójstw, odsetek ucieczek, serie wygranych i ucieczek, punkty krwi i najczęściej grane mapy."></div>
           <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Statystyki Fog Scout, Rekordy: seria zwycięstw jako zabójca, seria ucieczek, najlepsza seria jednym zabójcą, najlepszy tydzień jako zabójca i jako ocalały, najwięcej rund w ciągu dnia, najdłuższa sesja, najdłuższa runda i najszybsze 4K."></div>
-          <figcaption>Statystyki i rekordy ze zmyślonymi rundami.</figcaption>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-killer.webp" loading="lazy" decoding="async" width="1316" height="188" alt="Statystyki Fog Scout, Zabójca: tabela z rundami, średnią zabójstw, 4K, najlepszą serią, obecną serią, średnią długością i najczęstszą mapą dla Nurse, Blight, Huntress i Hillbilly."></div>
+          <figcaption>Statystyki, rekordy i serie dla każdego zabójcy ze zmyślonymi rundami.</figcaption>
         </figure>
         <div>
           <h2 id="h-stats">Statystyki</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Statystyki meczów</dt><dd>Rola, zabójca, zabójstwa, ucieczki i punkty krwi na rundę, twoja forma według dnia tygodnia i pory dnia, pary perków i czasy oczekiwania. Zapisane na twoim PC.</dd></div>
-          <div><dt>Rekordy i sesje</dt><dd>Serie, twój najlepszy tydzień i każda sesja, z krótkim podsumowaniem po zamknięciu DBD.</dd></div>
+          <div><dt>Serie wygranych i ucieczek</dt><dd>Twoja najdłuższa i obecna seria jako zabójca i jako ocalały, a także z każdym zabójcą, którym grasz. Tabelę można sortować według dowolnej kolumny.</dd></div>
+          <div><dt>Rekordy i sesje</dt><dd>Twój najlepszy tydzień i każda sesja, z krótkim podsumowaniem po zamknięciu DBD.</dd></div>
           <div><dt>Punkty krwi i farming</dt><dd>Punkty krwi na godzinę, a rundy farmingu liczone osobno lub ukryte jednym przełącznikiem.</dd></div>
           <div><dt>Wykrywanie sprawdzone</dt><dd>Jak często Fog Scout poprawnie rozpoznał mapę, rolę i zabójcę, w porównaniu z oficjalną stroną statystyk.</dd></div>
           <div><dt>Przypomnienie o synchronizacji</dt><dd>Strona statystyk przechowuje tylko twoje ostatnie 30 meczów. Fog Scout liczy rundy jeszcze niezapisane i przypomina ci o tym na czas.</dd></div>
@@ -246,12 +290,18 @@
           <div><dt>Losowanie</dt><dd>Losuje zabójcę, żadnego dwa razy, zanim wszyscy nie wypadną, oraz cztery losowe perki zabójcy lub ocalałego.</dd></div>
           <div><dt>Już próbowałeś?</dt><dd>Przegląd przedstawia ci po kolei funkcje, z których jeszcze nie korzystasz, z przyciskami „Show me”, „Hide” i „No more tips”.</dd></div>
           <div><dt>Discord i Spotify</dt><dd>Opcjonalnie: pokaż mapę i rolę jako status na Discordzie, zobacz swoją kolejkę w Spotify.</dd></div>
+          <div><dt>Łączenie krok po kroku</dt><dd>OBS, Discord, Spotify, YouTube i Claude mają własne okna konfiguracji z osobnymi krokami. Przyciski i pola są od razu w danym kroku, a Fog Scout oznacza, co jest już zrobione.</dd></div>
           <div><dt>Szukaj wszędzie</dt><dd>Ctrl+F znajduje każdą stronę, ustawienie, mapę i rundę.</dd></div>
           <div><dt>Zapytaj Claude’a</dt><dd>Opcjonalnie, z własnym kluczem API: pytania o twoje statystyki i propozycje w edytorze klipów. Wysyłane są tylko liczby i stałe teksty, nigdy nazwy graczy.</dd></div>
           <div><dt>Rozpoznaje język gry</dt><dd>Nazwy map po angielsku, niemiecku, francusku, hiszpańsku, włosku, polsku, portugalsku, turecku, rosyjsku, chińsku, japońsku i koreańsku. Fog Scout sam rozpoznaje język gry.</dd></div>
           <div><dt>Siedem języków</dt><dd>Aplikacja po niemiecku, angielsku, włosku, rosyjsku, chińsku, japońsku i koreańsku. Używa języka Windows, można go zmienić w ustawieniach.</dd></div>
           <div><dt>Bezpieczne aktualizacje i kopie</dt><dd>Aktualizacje pochodzą z wydania na GitHubie i przed instalacją są sprawdzane sumą SHA-256. Ustawienia i rundy trafiają do jednego pliku kopii.</dd></div>
       </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/guide-youtube.webp" loading="lazy" decoding="async" width="640" height="661" alt="Okno Fog Scout do łączenia z YouTube: pięć kroków, od projektu w Google Cloud Console po włączenie wysyłania, z przyciskami i oznaczeniem „do zrobienia”."></div>
+        <div class="shot"><img src="/img/guide-spotify.webp" loading="lazy" decoding="async" width="646" height="590" alt="Okno Fog Scout do łączenia ze Spotify: cztery kroki z przyciskiem do panelu dewelopera, adresem przekierowania do skopiowania, polem na Client ID i przyciskiem łączenia."></div>
+      </div>
+      <p class="small" style="margin-top:.7rem">Okna konfiguracji dla YouTube i Spotify.</p>
     </section>
 
     <section class="sec" id="app" aria-labelledby="h-app">
@@ -263,11 +313,11 @@
         <div class="tabs" id="tabs" role="group" aria-label="Wewnątrz aplikacji">
           <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Strona Przegląd w Fog Scout: stan wykrywania i nagrywania, przełączniki funkcji, wskazówka o jeszcze nieużywanej funkcji i dzisiejsze rundy.">Przegląd<span>Stan, przełączniki funkcji, twój dzień i tydzień oraz wskazówki o funkcjach, których jeszcze nie próbowałeś.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Strona Maps w Fog Scout: wszystkie mapy calloutów pogrupowane według krain, z rundami i średnią zabójstw na mapę.">Mapy<span>Wszystkie 57 map calloutów w sześciu stylach, z twoimi rundami i zabójstwami na mapę oraz ulubionymi.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Strona Overlay w Fog Scout: lista elementów po lewej i podgląd z mapą, wartościami systemu, dniem dzisiejszym, licznikami, tablicą 1v1 i muzyką wokół obrazu gry.">Nakładka<span>Umieść mapę, liczniki, tablicę 1v1, wartości systemu, muzykę i loadouty współgraczy tam, gdzie chcesz, w podglądzie gry.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Strona Overlay w Fog Scout: lista elementów po lewej i podgląd z mapą, wartościami systemu, dniem dzisiejszym, licznikami, tablicą 1v1 i muzyką wokół obrazu gry.">Nakładka<span>Umieść mapę, liczniki, tablicę 1v1, wartości systemu, wykresy, muzykę i loadouty współgraczy tam, gdzie chcesz, w podglądzie gry.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Strona Overlay w Fog Scout z wybraną kartą Wartości systemu: wiersze CPU, GPU, hot spot, VRAM, RAM i FPS, w prawym górnym rogu czarnego pasa.">Wartości systemu<span>Temperatura i obciążenie CPU i GPU, VRAM i RAM obok gry, FPS przez HWiNFO. Sam wybierasz wiersze.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Strona Liczniki w Fog Scout: cztery miejsca na odliczania z symbolami perków i ich klawiszami, własny licznik oraz przełączniki dźwięku, automatycznych liczników po zdjęciu z haka i etapów haka ocalałych.">Liczniki<span>Odliczania perków po zdjęciu z haka: wybierz cztery, ustaw ich klawisze i włącz to, co ma startować samo.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Strona 1v1 w Fog Scout: przełącznik tablicy z oboma czasami i wynikiem, przyciski do startu, zamiany i resetu pościgu, dwie nazwy, klawisze i automatyczne zatrzymanie przy powaleniu.">1v1<span>Zegar pościgu do 1v1 ze znajomym: nazwy, klawisze i przyciski w jednym miejscu.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Strona Statystyki w Fog Scout: rundy, średnia zabójstw, odsetek ucieczek, punkty krwi i najczęściej grane mapy.">Statystyki<span>Rundy, zabójstwa, ucieczki i punkty krwi, zapisane tylko na tym PC.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Strona Statystyki w Fog Scout: rundy, średnia zabójstw, odsetek ucieczek, serie wygranych i ucieczek, punkty krwi i najczęściej grane mapy.">Statystyki<span>Rundy, zabójstwa, ucieczki i punkty krwi, zapisane tylko na tym PC.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Statystyki Fog Scout, Ostatnie rundy: tabela rund z datą, mapą, długością, czasem oczekiwania, rolą lub zabójcą i regionem serwera z pingiem.">Historia rund<span>Każda runda z mapą, długością, czasem oczekiwania, rolą i serwerem. Popraw rundę, policz ją jako wygraną lub przegraną albo odtwórz jej nagranie.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Statystyki Fog Scout, Rekordy: seria zwycięstw jako zabójca, seria ucieczek, najlepsza seria jednym zabójcą, najlepszy tydzień jako zabójca i jako ocalały, najwięcej rund w ciągu dnia, najdłuższa sesja, najdłuższa runda i najszybsze 4K.">Rekordy<span>Serie, twój najlepszy tydzień, najdłuższa sesja i najszybsze 4K.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Statystyki Fog Scout, Czas oczekiwania: średnia, mediana, najkrótsze i najdłuższe oczekiwanie, tabela według dnia tygodnia i wykres na tydzień dla zabójcy i ocalałego.">Czasy oczekiwania<span>Jak długo trwa szukanie, według dnia tygodnia i roli, w porównaniu z szacunkiem gry.</span></button>
@@ -289,6 +339,7 @@
           <div><dt>Czy potrzebuję Overwolfa albo konta?</dt><dd>Nie. Fog Scout to samodzielny instalator na Windows. Rozpoznawanie mapy i nakładka działają offline, bez logowania gdziekolwiek.</dd></div>
           <div><dt>Czy muszę sam wybierać mapę?</dt><dd>Nie. Fog Scout odczytuje nazwę mapy z banera na początku meczu i sam pokazuje właściwą mapę calloutów. Mimo to możesz ręcznie pokazać dowolną mapę na stronie Mapy.</dd></div>
           <div><dt>Czy działa w pełnym ekranie, pełnym ekranie w oknie i w oknie?</dt><dd>Tak, w każdym trybie wyświetlania Dead by Daylight. W trybie okna mapa pojawia się obok okna gry, jeśli na monitorze jest miejsce.</dd></div>
+          <div><dt>Czy mogę wyświetlić mapę na drugim monitorze?</dt><dd>Tak. W aplikacji, w „Overlay”, „Map”, „Show on”, wybierz ekran dla mapy albo osobne okno dla całej nakładki. Mapa nie zasłania wtedy obrazu gry.</dd></div>
           <div><dt>Czy mogę za to dostać bana?</dt><dd>Fog Scout czyta tylko piksele ekranu: żadnych wejść do gry, żadnego czytania pamięci, żadnych plików gry. Nadal jest jednak nieoficjalny i niezatwierdzony przez Behaviour Interactive, więc używasz go na własne ryzyko. <a href="#fair-play">Co robi, a czego nie →</a></dd></div>
           <div><dt>Czym różni się od innych nakładek z calloutami?</dt><dd>Fog Companion działa na przykład w Overwolfie z logowaniem przez Discorda. Fog Scout to osobny program: sam znajduje mapę, działa bez Overwolfa i konta, a do tego ma timer rundy, statystyki i nagrywanie z OBS.</dd></div>
       </dl>
@@ -316,7 +367,7 @@
         <div><h3>Fog Scout</h3><p class="small" data-meta="fog-scout">Instalator Windows z najnowszego wydania na GitHubie</p></div>
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Pobierz Fog Scout</a>
       </div>
-      <p class="small">Bez podpisu: SmartScreen pokaże „Więcej informacji”, potem „Uruchom mimo to”. Raz prosi o uprawnienia administratora. Działa w każdym trybie wyświetlania DBD.</p>
+      <p class="small">Folder wybierasz podczas instalacji. Bez podpisu: SmartScreen pokaże „Więcej informacji”, potem „Uruchom mimo to”. Raz prosi o uprawnienia administratora. Działa w każdym trybie wyświetlania DBD.</p>
     </section>
   </div>
 </main>
