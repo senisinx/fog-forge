@@ -98,6 +98,7 @@
   <nav class="subnav" aria-label="Bu sayfada">
     <div class="wrap">
       <a href="#match">Maçta</a>
+      <a href="#place">Nerede görünür</a>
       <a href="#timers">Perk sayaçları</a>
       <a href="#duel">1v1</a>
       <a href="#events">Kancalar ve oyun olayları</a>
@@ -122,8 +123,8 @@
           <div><dt>Tur sayacı ve uyarılar</dt><dd>Tur sürerken haritanın altında bir sayaç, beklerken arama süresi, lobi bulunduğunda ya da kan puanların sınırda artmayı bıraktığında bir ses.</dd></div>
           <div><dt>Skor takibi</dt><dd>Oynarken sağ üstteki score event'leri sayar ve her kategoriyi toplar: haritanın yanında halka, çubuk ya da tek satır olarak. Dolan bir kategori MAX gösterir.</dd></div>
           <div><dt>Takım arkadaşlarının loadout'ları</dt><dd>Hayatta kalan olarak maçta bir kez Esc'ye basman yeterli: Fog Scout diğer hayatta kalanların perklerini, eşyasını, eklentilerini ve adağını duraklatma menüsünden okur ve her birinin yanında gösterir. İsteğe bağlı.</dd></div>
-          <div><dt>Ekranda seriler</dt><dd>Bir katil turu 3 öldürmeden itibaren galibiyet sayılır. Haritanın yanında overlay, oynadığın katille ya da hayatta kalan olarak serini ve rekorunu gösterebilir. İki kısayol, istatistik sayfasında sonuç olana kadar bir turu kazanılmış ya da kaybedilmiş sayar.</dd></div>
-          <div><dt>Oyunun etrafındaki kartlar</dt><dd>Haritanın yanında isteğe bağlı kartlar sistem değerlerini, bugünkü turları ve çalan müziği gösterir. Onları overlay düzenleyicisinde yerleştirirsin, her ekran boyutu için bir düzen.</dd></div>
+          <div><dt>Ekranda seriler</dt><dd>Bir katil turu 3 öldürmeden itibaren galibiyet sayılır. Haritanın yanında overlay, oynadığın katille ya da hayatta kalan olarak serini ve rekorunu gösterebilir. İstatistik sayfasında sonuç olana kadar Fog Scout sonucu hayatta kalan listesinden alır ya da sen bir kısayolla belirlersin.</dd></div>
+          <div><dt>Oyunun etrafındaki kartlar</dt><dd>Haritanın yanında isteğe bağlı kartlar sistem değerlerini, bugünkü turları ve çalan müziği gösterir. Onları overlay düzenleyicisinde yerleştirirsin.</dd></div>
           <div><dt>Ekranda tuşlar ve kontrolcü</dt><dd>İsteğe bağlı: hangi hareket tuşlarını, fare tuşlarını ve kontrolcü düğmelerini basılı tuttuğunu gösterir. Kayıt varsa videonun yanına kaydedilir ve klip düzenleyicide yeniden gösterilir.</dd></div>
           <div><dt>Harita ve katil başına notlar</dt><dd>Her harita ve her katil için kısa bir notun; turda harita kartında görünür.</dd></div>
         </dl>
@@ -144,6 +145,43 @@
         <div><b>0</b><span>bilinmeyen 120 harita adından yanlış haritaya atanan</span></div>
       </div>
       <p class="small">Gerçek ekran görüntüleri ve gerçek oyun arka planlarına yeniden oluşturulmuş bannerlarla test edildi. Sentetik testler gerçek bir turun yerini tutmaz.</p>
+    </section>
+
+    <section class="sec" id="place" aria-labelledby="h-place">
+      <div class="sec-head">
+        <h2 id="h-place">Overlay nerede görünür</h2>
+        <p>Oyunda, ikinci bir monitörde ya da kendi penceresinde. Her parça kapatılabilir, taşınabilir ve yeniden boyutlandırılabilir.</p>
+      </div>
+      <figure>
+        <div class="shot"><img src="/img/second-screen.webp" loading="lazy" decoding="async" width="1800" height="550" alt="Yan yana iki ekran. Solda hiç overlay olmayan bir Dead by Daylight maçı. Sağda Fog Scout&#x27;un Mother&#x27;s Dwelling callout haritası ikinci ekranı dolduruyor; üstünde harita adı, altında tur sayacı var."></div>
+        <figcaption>Harita ikinci ekranda: oyun açık kalır. Haritayı, adı ve sayacı Fog Scout çizer; iki ekran yalnızca temsilidir.</figcaption>
+      </figure>
+      <dl class="feats" style="margin-top:2.5rem">
+          <div><dt>Harita başka bir ekranda</dt><dd>Haritayı sayacı ve bilgi satırlarıyla birlikte seçtiğin monitörde, sığdığı kadar büyük gösterir. Geri kalan her şey oyunda kalır.</dd></div>
+          <div><dt>Overlay kendi penceresinde</dt><dd>Tüm öğeler, taşıyabileceğin, boyutlandırabileceğin ve OBS'te yakalayabileceğin sıradan bir pencerede. O zaman oyunda hiçbir şey görünmez. Pencereyi kapatınca overlay oyuna döner.</dd></div>
+          <div><dt>Çözünürlüğe göre şablonlar</dt><dd>1920×1080, 2560×1440, 3440×1440 ve 3840×2160 için hazır düzenler. DBD ilk kez yeni bir pencere türünde çalıştığında Fog Scout uygun olanı kendisi seçer. Senin ayarladığın bir düzenin üzerine asla yazılmaz.</dd></div>
+          <div><dt>Tüm haritalar aynı boyutta</dt><dd>Tüm haritalar için tek boyut; geniş bir harita artık kare olandan büyük görünmez. Harita adı gizlenebilir.</dd></div>
+          <div><dt>Grafikler</dt><dd>İsteğe bağlı: oyunun yanında en fazla altı küçük grafik, örneğin tur boyunca ping, kategoriye göre puanlar, bugünkü öldürmeler, son 10 turun, FPS ya da GPU sıcaklığı.</dd></div>
+          <div><dt>Her pencere boyutu için bir düzen</dt><dd>Fog Scout, DBD penceresinin her boyutu için her şeyin yerini hatırlar ve kendiliğinden yeniden yükler.</dd></div>
+      </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <figure>
+          <div class="shot"><img src="/img/own-window.webp" loading="lazy" decoding="async" width="1000" height="900" alt="Fog Scout overlay&#x27;i siyah zeminde kendi penceresinde: tur sayacıyla Coal Tower callout haritası, 1v1 skor tabelası, sistem değerleri, bugünkü turlar, sayaç kartı ve müzik kartı."></div>
+          <figcaption>Overlay kendi penceresinde, uydurma değerlerle.</figcaption>
+        </figure>
+        <figure>
+          <div class="shot"><img src="/img/charts-card.webp" loading="lazy" decoding="async" width="1064" height="726" alt="İki grafik kartı. Solda tur boyunca ping, kategoriye göre puanlar ve bugünkü öldürmeler büyük grafikler halinde. Sağda tur süresi, son 10 tur, bu haritadaki karne, kan puanı, FPS ve GPU sıcaklığıyla her biri tek satırlık sıkışık görünüm."></div>
+          <figcaption>Grafik kartı normal ve sıkışık görünümde, uydurma değerlerle.</figcaption>
+        </figure>
+      </div>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/presets.webp" loading="lazy" decoding="async" width="1800" height="466" alt="Fog Scout önizlemesinde iki düzen. 1920×1080&#x27;de harita oyun görüntüsünün sol üstünde küçük durur. 3440×1440&#x27;ta harita soldaki siyah bantta, sistem değerleri, sayaçlar ve müzik sağdaki banttadır."></div>
+        <figcaption>Uygulama önizlemesinde şablonlardan ikisi: solda 1920×1080, sağda 3440×1440.</figcaption>
+      </figure>
+      <figure style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/map-sizes.webp" loading="lazy" decoding="async" width="1293" height="474" alt="Coal Tower, Dead Dawg Saloon ve Mother&#x27;s Dwelling callout haritaları aynı boyutta yan yana, her birinin altında tur sayacı var. Dördüncüsü harita adı olmadan Mother&#x27;s Dwelling."></div>
+        <figcaption>1920×1080 pencerede tüm haritalar aynı boyutta. En sağda harita adı gizli.</figcaption>
+      </figure>
     </section>
 
     <section class="sec" id="timers" aria-labelledby="h-timers">
@@ -174,7 +212,7 @@
       <div class="split">
         <dl class="feats">
           <div><dt>Kovalama saati</dt><dd>Bir kovalamayı bir kısayolla başlat ve durdur, saati başka bir kısayolla diğer tarafa ver. İsteğe bağlı: bir yere düşürme saati kendiliğinden durdurur.</dd></div>
-          <div><dt>Üstte skor tabelası</dt><dd>İki süre, skor ve her tarafın karnesi oyun görüntüsünün üstünde tek bir tabelada, her taraf kendi renginde. Bir çiftten sonra kazanan WIN, diğeri LOSE gösterir.</dd></div>
+          <div><dt>Üstte skor tabelası</dt><dd>İki süre, skor ve her tarafın karnesi oyun görüntüsünün üstünde tek bir tabelada, her taraf kendi renginde. Bir çiftten sonra kazanan WIN, diğeri LOSE gösterir. Anahtarı açık olduğu sürece lobide ve menülerde de görünür kalır.</dd></div>
           <div><dt>Ortalama kovalama</dt><dd>Durdurulan her kovalama kendi turuyla saklanır ve istatistikler ortalama kovalamanı gösterir.</dd></div>
           <div><dt>Kendi sayfası</dt><dd>Oyun için anahtar, iki ad, tuşlar ve başlatma, değiştirme ve sıfırlama düğmeleri uygulamanın 1v1 sayfasında.</dd></div>
         </dl>
@@ -195,8 +233,8 @@
           <div><dt>Kartta kanca aşamaları</dt><dd>Katil olarak sayaç kartı, dört hayatta kalanın da kanca aşamasını tek satırda gösterir.</dd></div>
           <div><dt>Kendiliğinden başlayan sayaçlar</dt><dd>Kancadan indirme, indirme sayaçlarını başlatır; yere düşürme ise çalışan 1v1 kovalama saatini durdurur.</dd></div>
           <div><dt>Kayıtlarda oyun olayları</dt><dd>Kancalar, kancadan indirmeler, yere düşürmeler, vuruşlar, ölümler, kaçışlar ve kovalama sonları, kaydedilen her turun yanına zamanlarıyla birlikte kaydedilir.</dd></div>
-          <div><dt>Klip düzenleyicide olaylar</dt><dd>Her olay türünün zaman çizelgesinde kendi şekli ve rengi var. N ve Shift+N sonrakine ve öncekine atlar; yalnızca bir türü de gösterebilirsin.</dd></div>
-          <div><dt>Listeden tur sonucu</dt><dd>Bir turun sonunda Fog Scout kimin öldüğünü ve kimin kaçtığını not eder ve bunu istatistik sayfasıyla karşılaştırır.</dd></div>
+          <div><dt>Klip düzenleyicide olaylar</dt><dd>Her olay türünün zaman çizelgesinde kendi şekli ve rengi var. Bir liste her olayı zamanıyla gösterir, tıklayınca oraya gidersin. N ve Shift+N sonrakine ve öncekine geçer; yalnızca bir türü de gösterebilirsin.</dd></div>
+          <div><dt>Listeden tur sonucu</dt><dd>Turdan hemen sonra geçmişinde turun nasıl bittiği görünür, örneğin 3K ya da kaçtı; listeden okunduğu işaretlenir. İstatistik sayfasında sonuç çıkınca o geçerli olur.</dd></div>
       </dl>
     </section>
 
@@ -207,28 +245,34 @@
           <dl class="feats" style="margin-top:2rem">
           <div><dt>OBS ile kayıt</dt><dd>Kayıtları maç başına başlatır ve adlandırır, öne çıkan anlar için bir klip düzenleyici içerir. Bir turda koyduğun her işaret ayrı bir klip olabilir; Fog Scout diske kaç tur daha sığacağını da gösterir.</dd></div>
           <div><dt>OBS sahnesi oyunu izler</dt><dd>İsteğe bağlı: OBS, maç başladığında maç sahnene geçer ve turdan sonra lobi sahnene döner.</dd></div>
-          <div><dt>Klip düzenleyici</dt><dd>Kes, isimleri gizle, altyazı, müzik ve kendi sesini ekle, birkaç turun kliplerini birleştir ya da dikey bir short yap.</dd></div>
+          <div><dt>Klip düzenleyici</dt><dd>Kes, isimleri gizle, altyazı, müzik ve kendi sesini ekle, birkaç turun kliplerini birleştir ya da dikey bir short yap. Zaman çizelgesine tıklayınca o an hemen görünür.</dd></div>
           <div><dt>Anlar</dt><dd>Bir kayıttaki sakin bölümleri ve karanlık yükleme ekranlarını bulur ve kesip atmayı önerir. Turun kancaları, yere düşürmeleri ve vuruşları da birer an olur.</dd></div>
           <div><dt>Steam ekran görüntüleri</dt><dd>F12 ekran görüntülerin tek bir galeride: kırp, üzerine çiz ve isimleri gizle. Fog Scout düzenlenmiş bir kopya kaydeder, orijinale asla dokunmaz.</dd></div>
           <div><dt>YouTube'a yükleme</dt><dd>İsteğe bağlı: bir turu ya da klibi kanalına yükler ve lobideyken duraklar.</dd></div>
           </dl>
         </div>
-        <figure><div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout Kayıtlar sayfası: kayıt durumu ve harita, rol, sonuç, süre ve boyutla kaydedilmiş turların listesi."></div></figure>
+        <figure>
+          <div class="shot"><img src="/img/recordings.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout Kayıtlar sayfası: kayıt durumu ve harita, rol, sonuç, süre ve boyutla kaydedilmiş turların listesi."></div>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/clip-editor.webp" loading="lazy" decoding="async" width="1560" height="1000" alt="Fog Scout klip düzenleyicisi: solda kayıt kitaplığı, ortada maç görüntüsü, sağda zamanlarıyla oyun olayları listesi, altta her kanca, yere düşme ve vuruş için renkli bir şekil taşıyan zaman çizelgesi."></div>
+          <figcaption>Kaydedilmiş turlar ve oyun olayları listesiyle klip düzenleyicisi. Kayıtlar ve olaylar uydurma.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="sec" id="statistics" aria-labelledby="h-stats">
       <div class="split">
         <figure>
-          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout İstatistikler sayfası: turlar, ortalama öldürme, kaçış oranı, kan puanı ve en çok oynanan haritalar."></div>
+          <div class="shot"><img src="/img/statistics.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout İstatistikler sayfası: turlar, ortalama öldürme, kaçış oranı, galibiyet ve kaçış serisi, kan puanı ve en çok oynanan haritalar."></div>
           <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-records.webp" loading="lazy" decoding="async" width="1560" height="1180" alt="Fog Scout İstatistikleri, Rekorlar: katil olarak galibiyet serisi, kaçış serisi, tek katille en iyi seri, katil ve hayatta kalan olarak en iyi hafta, bir günde en çok tur, en uzun oturum, en uzun tur ve en hızlı 4K."></div>
-          <figcaption>Uydurma turlarla istatistikler ve rekorlar.</figcaption>
+          <div class="shot" style="margin-top:1.5rem"><img src="/img/stats-killer.webp" loading="lazy" decoding="async" width="1316" height="188" alt="Fog Scout İstatistikler, Katil: Nurse, Blight, Huntress ve Hillbilly için turlar, ortalama öldürme, 4K, en iyi seri, güncel seri, ortalama süre ve en sık harita içeren bir tablo."></div>
+          <figcaption>Uydurma turlarla istatistikler, rekorlar ve katil başına seriler.</figcaption>
         </figure>
         <div>
           <h2 id="h-stats">İstatistikler</h2>
           <dl class="feats" style="margin-top:2rem">
           <div><dt>Maç istatistikleri</dt><dd>Tur başına rol, katil, öldürmeler, kaçışlar ve kan puanı; haftanın gününe ve saate göre formun, perk çiftleri ve bekleme süreleri. Senin bilgisayarında saklanır.</dd></div>
-          <div><dt>Rekorlar ve oturumlar</dt><dd>Seriler, en iyi haftan ve her oturum; DBD'yi kapattığında kısa bir özetle.</dd></div>
+          <div><dt>Galibiyet ve kaçış serileri</dt><dd>Katil ve hayatta kalan olarak en uzun ve güncel serin, ayrıca oynadığın her katil için. Tabloyu istediğin sütuna göre sıralayabilirsin.</dd></div>
+          <div><dt>Rekorlar ve oturumlar</dt><dd>En iyi haftan ve her oturum; DBD'yi kapattığında kısa bir özetle.</dd></div>
           <div><dt>Kan puanı ve farming</dt><dd>Saat başına kan puanı; farming turları ayrı sayılır ya da tek bir anahtarla gizlenir.</dd></div>
           <div><dt>Algılama denetlendi</dt><dd>Fog Scout'un haritayı, rolü ve katili ne sıklıkla doğru bildiği, resmi istatistik sayfasıyla ölçülür.</dd></div>
           <div><dt>Eşitleme hatırlatıcısı</dt><dd>İstatistik sayfası yalnızca son 30 maçını tutar. Fog Scout henüz kaydedilmemiş turları sayar ve sana zamanında hatırlatır.</dd></div>
@@ -246,12 +290,18 @@
           <div><dt>Kura</dt><dd>Rastgele bir katil çeker, hepsinin sırası gelmeden hiçbirini iki kez seçmez, ve dört rastgele katil ya da hayatta kalan perki çeker.</dd></div>
           <div><dt>Denedin mi?</dt><dd>Genel bakış, henüz kullanmadığın özellikleri birer birer "Show me", "Hide" ve "No more tips" ile tanıtır.</dd></div>
           <div><dt>Discord ve Spotify</dt><dd>İsteğe bağlı: harita ve rolünü Discord durumu olarak göster, Spotify sıranı gör.</dd></div>
+          <div><dt>Adım adım bağlantı</dt><dd>OBS, Discord, Spotify, YouTube ve Claude'un her birinin kendi adımlarıyla bir kurulum penceresi var. Düğmeler ve alanlar doğrudan adımın içinde, Fog Scout da tamamlananları işaretler.</dd></div>
           <div><dt>Her şeyde ara</dt><dd>Ctrl+F her sayfayı, ayarı, haritayı ve turu bulur.</dd></div>
           <div><dt>Claude'a sor</dt><dd>İsteğe bağlı, kendi API anahtarınla: istatistiklerin hakkında sorular ve klip düzenleyicide öneriler. Yalnızca sayılar ve sabit metinler gönderilir, oyuncu adları asla.</dd></div>
           <div><dt>Oyun dilini tanır</dt><dd>İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Lehçe, Portekizce, Türkçe, Rusça, Çince, Japonca ve Korece harita adları. Fog Scout oyun dilini kendisi tanır.</dd></div>
           <div><dt>Yedi dil</dt><dd>Uygulama Almanca, İngilizce, İtalyanca, Rusça, Çince, Japonca ve Korece. Windows dilini izler, ayarlardan değiştirilebilir.</dd></div>
           <div><dt>Güvenli güncellemeler ve yedekler</dt><dd>Güncellemeler GitHub sürümünden gelir ve kurulmadan önce SHA-256 ile kontrol edilir. Ayarlar ve turlar tek bir yedek dosyasına girer.</dd></div>
       </dl>
+      <div class="pair" style="margin-top:2.5rem">
+        <div class="shot"><img src="/img/guide-youtube.webp" loading="lazy" decoding="async" width="640" height="661" alt="Fog Scout&#x27;un YouTube bağlantı penceresi: Google Cloud Console&#x27;daki projeden yüklemeyi açmaya kadar beş adım, düğmeleriyle ve yapılmadı olarak işaretli."></div>
+        <div class="shot"><img src="/img/guide-spotify.webp" loading="lazy" decoding="async" width="646" height="590" alt="Fog Scout&#x27;un Spotify bağlantı penceresi: geliştirici paneline giden düğme, kopyalanacak yönlendirme adresi, Client ID alanı ve bağlanma düğmesiyle dört adım."></div>
+      </div>
+      <p class="small" style="margin-top:.7rem">YouTube ve Spotify kurulum pencereleri.</p>
     </section>
 
     <section class="sec" id="app" aria-labelledby="h-app">
@@ -263,11 +313,11 @@
         <div class="tabs" id="tabs" role="group" aria-label="Uygulamanın içi">
           <button type="button" aria-pressed="true" data-src="/img/overview.webp" data-alt="Fog Scout Genel Bakış sayfası: algılama ve kayıt durumu, özellik anahtarları, henüz kullanılmamış bir özellik için bir ipucu ve bugünün turları.">Genel bakış<span>Durum, özellik anahtarları, günün ve haftan, ve henüz denemediğin özellikler için ipuçları.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/maps.webp" data-alt="Fog Scout Haritalar sayfası: diyara göre gruplanmış tüm callout haritaları, harita başına tur sayısı ve ortalama öldürme.">Haritalar<span>Altı stilde 57 callout haritasının tamamı, harita başına turların ve öldürmelerin ve favorilerinle.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout Overlay sayfası: solda öğe listesi, yanında harita, sistem değerleri, bugün, sayaçlar, 1v1 skor tabelası ve müziğin oyun görüntüsünün çevresinde yer aldığı bir önizleme.">Overlay<span>Haritayı, sayaçları, 1v1 skor tabelasını, sistem değerlerini, müziği ve takım arkadaşlarının loadout'larını oyunun bir önizlemesinde istediğin yere koy.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/overlay.webp" data-alt="Fog Scout Overlay sayfası: solda öğe listesi, yanında harita, sistem değerleri, bugün, sayaçlar, 1v1 skor tabelası ve müziğin oyun görüntüsünün çevresinde yer aldığı bir önizleme.">Overlay<span>Haritayı, sayaçları, 1v1 skor tabelasını, sistem değerlerini, grafikleri, müziği ve takım arkadaşlarının loadout'larını oyunun bir önizlemesinde istediğin yere koy.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/overlay-system.webp" data-alt="Fog Scout Overlay sayfası, Sistem değerleri kartı seçili: siyah şeridin sağ üstünde CPU, GPU, sıcak nokta, VRAM, RAM ve FPS satırları.">Sistem değerleri<span>Oyunun yanında CPU ve GPU sıcaklığı ve yükü, VRAM ve RAM, HWiNFO üzerinden FPS. Satırları sen seçersin.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/timers.webp" data-alt="Fog Scout Sayaçlar sayfası: perk simgeleri ve tuşlarıyla dört geri sayım yuvası, kendi sayacın ve ses, otomatik kancadan indirme sayaçları ve hayatta kalanların kanca aşamaları için anahtarlar.">Sayaçlar<span>Kancadan indirmeden sonra perk geri sayımları: dördünü seç, tuşlarını ata ve kendiliğinden başlayacakları aç.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/duel.webp" data-alt="Fog Scout 1v1 sayfası: iki süre ve skorla tabela anahtarı, kovalamayı başlatma, değiştirme ve sıfırlama düğmeleri, iki ad, tuşlar ve yere düşürmede otomatik durdurma.">1v1<span>Bir arkadaşınla 1v1 için kovalama saati: adlar, tuşlar ve düğmeler tek yerde.</span></button>
-          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Fog Scout İstatistikler sayfası: turlar, ortalama öldürme, kaçış oranı, kan puanı ve en çok oynanan haritalar.">İstatistikler<span>Turlar, öldürmeler, kaçışlar ve kan puanı; yalnızca bu bilgisayarda saklanır.</span></button>
+          <button type="button" aria-pressed="false" data-src="/img/statistics.webp" data-alt="Fog Scout İstatistikler sayfası: turlar, ortalama öldürme, kaçış oranı, galibiyet ve kaçış serisi, kan puanı ve en çok oynanan haritalar.">İstatistikler<span>Turlar, öldürmeler, kaçışlar ve kan puanı; yalnızca bu bilgisayarda saklanır.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-rounds.webp" data-alt="Fog Scout İstatistikleri, Son turlar: tarih, harita, süre, bekleme, rol veya katil ve pingli sunucu bölgesiyle bir tur tablosu.">Tur geçmişi<span>Her tur harita, süre, bekleme, rol ve sunucuyla. Bir turu düzelt, kazanılmış ya da kaybedilmiş say veya kaydını oynat.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-records.webp" data-alt="Fog Scout İstatistikleri, Rekorlar: katil olarak galibiyet serisi, kaçış serisi, tek katille en iyi seri, katil ve hayatta kalan olarak en iyi hafta, bir günde en çok tur, en uzun oturum, en uzun tur ve en hızlı 4K.">Rekorlar<span>Seriler, en iyi haftan, en uzun oturum ve en hızlı 4K.</span></button>
           <button type="button" aria-pressed="false" data-src="/img/stats-waiting.webp" data-alt="Fog Scout İstatistikleri, Bekleme süresi: ortalama, medyan, en kısa ve en uzun bekleme, güne göre bir tablo ve katil ile hayatta kalan için haftalık bir grafik.">Bekleme süreleri<span>Aramanın ne kadar sürdüğü, haftanın gününe ve role göre, oyunun tahminiyle karşılaştırmalı.</span></button>
@@ -289,6 +339,7 @@
           <div><dt>Overwolf'a veya bir hesaba ihtiyacım var mı?</dt><dd>Hayır. Fog Scout bağımsız bir Windows yükleyicisidir. Harita algılama ve overlay çevrimdışı çalışır, hiçbir yere giriş yapmadan.</dd></div>
           <div><dt>Haritayı kendim mi seçmeliyim?</dt><dd>Hayır. Fog Scout maç başındaki banner'dan harita adını okur ve doğru callout haritasını kendisi gösterir. Yine de Haritalar sayfasından istediğin haritayı elle gösterebilirsin.</dd></div>
           <div><dt>Tam ekran, pencereli tam ekran ve pencereli modda çalışır mı?</dt><dd>Evet, Dead by Daylight'ın her ekran modunda. Pencereli modda, monitörde yer varsa harita oyun penceresinin yanında durur.</dd></div>
+          <div><dt>Haritayı ikinci monitörümde gösterebilir miyim?</dt><dd>Evet. Uygulamada "Overlay", "Map", "Show on" altında harita için ekranı ya da tüm overlay için ayrı bir pencere seç. Böylece harita oyun görüntüsünü kapatmaz.</dd></div>
           <div><dt>Bunun için ban yiyebilir miyim?</dt><dd>Fog Scout yalnızca ekran piksellerini okur: oyuna girdi yok, bellek okuma yok, oyun dosyası yok. Yine de resmî değildir ve Behaviour Interactive tarafından onaylanmamıştır, kullanım riski sana aittir. <a href="#fair-play">Ne yapar, ne yapmaz →</a></dd></div>
           <div><dt>Diğer callout overlay'lerinden farkı ne?</dt><dd>Örneğin Fog Companion, Discord girişiyle Overwolf içinde çalışır. Fog Scout ise kendi başına bir programdır: haritayı kendisi bulur, Overwolf ve hesap olmadan çalışır, ayrıca raunt zamanlayıcısı, istatistikler ve OBS ile kayıt sunar.</dd></div>
       </dl>
@@ -316,7 +367,7 @@
         <div><h3>Fog Scout</h3><p class="small" data-meta="fog-scout">GitHub'daki son sürümden Windows yükleyicisi</p></div>
         <a class="btn solid" data-dl="fog-scout" href="https://github.com/senisinx/fog-scout/releases/latest"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 7l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Fog Scout'u indir</a>
       </div>
-      <p class="small">İmzasız: SmartScreen önce "Ek bilgi", sonra "Yine de çalıştır" gösterir. Bir kez yönetici izni ister. DBD'nin her ekran modunda çalışır.</p>
+      <p class="small">Klasörü kurulum sırasında sen seçersin. İmzasız: SmartScreen önce "Ek bilgi", sonra "Yine de çalıştır" gösterir. Bir kez yönetici izni ister. DBD'nin her ekran modunda çalışır.</p>
     </section>
   </div>
 </main>
