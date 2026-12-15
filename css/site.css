@@ -281,6 +281,7 @@ footer p + p { margin-top: .7rem; }
 footer p a:hover { color: var(--white); }
 
 @media (max-width: 64rem) {
+  html { scroll-padding-top: 7.5rem; }  /* the header has two rows here */
   .top .wrap { flex-wrap: wrap; height: auto; padding-block: .7rem; row-gap: .5rem; }
   .top nav { order: 5; width: 100%; overflow-x: auto; scrollbar-width: none; gap: 1.25rem; }
   .subnav { top: 6.3rem; }
